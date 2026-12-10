@@ -1,0 +1,72 @@
+# Магазин и наборы
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Buy Supporter Pack (with price)
+# en: Buy
+58829021782044672	Купить
+
+# Buy Supporter Pack (without price)
+# en: Buy {0}
+58829054615056384	Купить {0}
+
+# IAP/Supporter Pack
+# en: Supporter Pack
+110310952562159616	Набор поддержки
+
+# IAP/Supporter Pack Desc
+# en: Show your support for the game and get a pile of bonus cosmetics!
+110310965220569088	Поддержи игру и получи кучу бонусной косметики!
+
+# IAP/Earth Pack
+# en: Earth Pack
+110311080547151872	Набор земли
+
+# IAP/Earth Pack Desc
+# en: Show your dedication to Earth with these Metal and Lava cosmetics!
+110311115213074432	Покажи преданность Земле с косметикой Металла и Лавы!
+
+# IAP/Water Pack
+# en: Water Pack
+110311137816178688	Набор воды
+
+# IAP/Water Pack Desc
+# en: Show your dedication to Water with these Blood and Plants cosmetics!
+110311152882118656	Покажи преданность Воде с косметикой Крови и Растений!
+
+# Already Bought
+# en: Bought
+111326792489201664	Куплено
+
+# Code Redeemed
+# en: Code successfully redeemed!
+111661292393512960	Код успешно активирован!
+
+# Ends Immediately
+# en: Ends Immediately
+112848421518143488	Заканчивается сразу
+
+# IAP/Air Pack
+# en: Air Pack
+113511171080679424	Набор воздуха
+
+# IAP/Air Pack Desc
+# en: Show your dedication to Air with these Spirit and Storm cosmetics!
+113511421384159232	Покажи преданность Воздуху с косметикой Духа и Шторма!
+
+# IAP/Fire Pack
+# en: Fire Pack
+125441299071201280	Набор огня
+
+# IAP/Fire Pack Desc
+# en: Show your dedication to Fire with these Explosion and Lightning cosmetics!
+125441333812621312	Покажи преданность Огню с косметикой Взрыва и Молнии!
+
+# IAP/United Pack
+# en: United Bundle
+130628959301627904	Набор единства
+
+# IAP/United Pack Desc
+# en: Master all four elements with this bundle of the Earth, Water, Fire, and Air packs!
+130629044131426304	Овладей всеми четырьмя стихиями с комплектом из наборов земли, воды, огня и воздуха!

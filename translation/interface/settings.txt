@@ -1,0 +1,476 @@
+# Настройки: управление, звук, графика, значения пунктов
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Invincibility Cheat
+# en: Invincibility Cheat
+1150083748249600	Чит: неуязвимость
+
+# Flight Cheat
+# en: Flight Cheat
+1151101059907584	Чит: полёт
+
+# Enable Combat in Hub World
+# en: Enable Combat in Hub World
+1155005566861312	Включить бой в лобби
+
+# Health Display
+# en: Health Display
+1155061648900096	Отображение здоровья
+
+# Show Debug UI
+# en: Show Debug UI
+1155126669000704	Отладочный интерфейс
+
+# Bow Hand
+# en: Bow Hand
+1155158872866816	Рука для лука
+
+# Sword Hand
+# en: Sword Hand
+1155236119363584	Рука для меча
+
+# Walk Hand/Turn Hand
+# en: Walk Hand/Turn Hand
+1155580975038464	Ходьба/Поворот
+
+# Ice Dagger Controls
+# en: Ice Dagger Controls
+1155752517877760	Жест ледяного кинжала
+
+# Fire Dagger Controls
+# en: Fire Dagger Controls
+1155908273356800	Жест огненного кинжала
+
+# Primary Element Button
+# en: Primary Element Button
+1156123097219072	Кнопка основной стихии
+
+# Secondary Element Button
+# en: Secondary Element Button
+1156279607672832	Кнопка второй стихии
+
+# Turning Mode
+# en: Turning Mode
+1156671452135424	Режим поворота
+
+# Smooth Turn Speed
+# en: Smooth Turn Speed
+1156783737847808	Скорость плавного поворота
+
+# Snap Turn Increment
+# en: Snap Turn Increment
+1157000696610816	Шаг резкого поворота
+
+# Controller Vibration
+# en: Controller Vibration
+1157304854953984	Вибрация контроллеров
+
+# Fix Angular Velocity
+# en: Fix Controller Rotation Speed (Oculus PCVR)
+1157507825713152	Фикс вращения (Oculus PCVR)
+
+# Master Volume
+# en: Master Volume
+1158066251153408	Общая громкость
+
+# Sound Effects Volume
+# en: Sound Effects Volume
+1158167916888064	Громкость эффектов
+
+# Music Volume
+# en: Music Volume
+1158294467428352	Громкость музыки
+
+# Announcer Voice Volume
+# en: Announcer Voice Volume
+1158494229544960	Громкость комментатора
+
+# Voice Chat Enabled
+# en: Voice Chat Enabled
+1159140991221760	Голосовой чат
+
+# Microphone Input Volume
+# en: Microphone Input Volume
+1159301842780160	Громкость микрофона
+
+# Player Voice Volume
+# en: Player Voice Volume
+1159397108006912	Громкость голосов игроков
+
+# Voice Input Device
+# en: Voice Input Device
+1162369279901696	Устройство ввода голоса
+
+# Voice Output Device
+# en: Voice Output Device
+1162470949830656	Устройство вывода голоса
+
+# Quality
+# en: Quality
+1162684620259328	Качество
+
+# Prediction Quality
+# en: Prediction Quality
+1162811359543296	Качество предсказания
+
+# Streamer Camera
+# en: Streamer Camera
+1163334171148288	Камера стримера
+
+# Streamer Camera Tilt
+# en: Streamer Camera Tilt
+1163602694684672	Наклон камеры стримера
+
+# Wind Simulation
+# en: Wind Simulation
+1163749566627840	Симуляция ветра
+
+# Camera Shake
+# en: Camera Shake
+1163949441990656	Тряска камеры
+
+# Refresh Rate
+# en: Refresh Rate
+1164052747698176	Частота обновления
+
+# Application Space Warp
+# en: Application Space Warp
+1164183052140544	Application Space Warp
+
+# SettingsUI/Canvas (Environment)/SettingsUI/Setting Buttons/Game Button/Text
+# en: Game
+1207355853684736	Игра
+
+# SettingsUI/Canvas (Environment)/SettingsUI/Setting Buttons/Controls Button/Text
+# en: Controls
+1207367799062528	Управление
+
+# SettingsUI/Canvas (Environment)/SettingsUI/Setting Buttons/Audio Button/Text
+# en: Audio
+1207381132754944	Звук
+
+# SettingsUI/Canvas (Environment)/SettingsUI/Setting Buttons/Graphics Button/Text
+# en: Graphics
+1207389932404736	Графика
+
+# SettingsUI/Canvas (Environment)/SettingsUI/Settings Title
+# en: Settings
+1207689762226176	Настройки
+
+# Language
+# en: Language
+1881778042617856	Язык
+
+# Only Hand
+# en: Only Hand
+2163107074326528	Только на руке
+
+# Waist
+# en: Waist
+2163490907668480	На поясе
+
+# Head
+# en: Head
+2163520586563584	Голова
+
+# English
+# en: English
+2163567143337984	English
+
+# French
+# en: Français
+2163595245174784	Français
+
+# Spanish
+# en: Español
+2164687848783872	Русский
+
+# Latin American Spanish
+# en: Español Latinoamericano
+2164736771145728	Español Latinoamericano
+
+# Italian
+# en: Italiano
+2164775409074176	Italiano
+
+# German
+# en: Deutsch
+2164815494037504	Deutsch
+
+# Japanese
+# en: 日本語
+2164858418544640	日本語
+
+# Korean
+# en: 한국어
+2164897618509824	한국어
+
+# Left Hand
+# en: Left Hand
+2166067653165056	Левая рука
+
+# Right Hand
+# en: Right Hand
+2166116730716160	Правая рука
+
+# Left/Right
+# en: Left/Right
+2166213124210688	Левая/Правая
+
+# Right/Left
+# en: Right/Left
+2166237862215680	Правая/Левая
+
+# Cross Arms
+# en: Cross Arms
+2166272901431296	Скрестить руки
+
+# Hand Near Shoulder
+# en: Hand Near Shoulder
+2166299161968640	Рука у плеча
+
+# Normal
+# en: Normal
+2166997605859328	Стандарт
+
+# Reverse Grip
+# en: Reverse Grip
+2167056057679872	Обратный хват
+
+# Trigger Button
+# en: Trigger Button
+2167098957021184	Курок
+
+# Grip Button
+# en: Grip Button
+2167120280862720	Хват
+
+# B/Y Button
+# en: B/Y Button
+2167138719023104	Кнопка B/Y
+
+# B Button
+# en: B Button
+2167188450885632	Кнопка B
+
+# Smooth Turning
+# en: Smooth Turning
+2167215663529984	Плавный поворот
+
+# Snap Turning
+# en: Snap Turning
+2167225868271616	Резкий поворот
+
+# Low
+# en: Low
+2167261742153728	Низко
+
+# Fast
+# en: Fast
+2167294952652800	Быстро
+
+# Very Fast
+# en: Very Fast
+2167368902426624	Очень быстро
+
+# 30
+# en: 30
+2167402825957376	30
+
+# 45
+# en: 45
+2167435981930496	45
+
+# 60
+# en: 60
+2167470392000512	60
+
+# 90
+# en: 90
+2167500419022848	90
+
+# 180
+# en: 180
+2167532203458560	180
+
+# Auto
+# en: Auto
+2167671932502016	Авто
+
+# Yes
+# en: Yes
+2167758268055552	Да
+
+# No
+# en: No
+2167777419247616	Нет
+
+# Very Low
+# en: Very Low
+2169707998658560	Очень низко
+
+# High
+# en: High
+2169806678048768	Высоко
+
+# Max
+# en: Max
+2169994511564800	Макс.
+
+# None
+# en: None
+2170043324874752	Нет
+
+# First Person
+# en: First Person
+2170081627258880	От первого лица
+
+# Third Person
+# en: Third Person
+2170101806055424	От третьего лица
+
+# Off
+# en: Off
+2170164590592000	Выкл.
+
+# More
+# en: More
+2170201693405184	Ещё
+
+# AAAAAAA
+# en: AAAAAAA
+2170225642881024	AAAAAAA
+
+# 72
+# en: 72
+2170286237990912	72
+
+# 120
+# en: 120
+2170325114994688	120
+
+# Show Health Bars
+# en: Show Health Bars
+6525250477408256	Полоски здоровья
+
+# Cloth Simulation
+# en: Cloth Simulation
+6526112465600512	Симуляция ткани
+
+# Hide Distant UI
+# en: Hide Distant UI
+7280443838525440	Скрыть дальний интерфейс
+
+# LIV
+# en: LIV
+17151683789156352	LIV
+
+# Settings Panel/Prefab Mode in Context/Settings Panel/Setting Buttons/Height Button/Text
+# en: Height
+17728990064590848	Рост
+
+# Send Analytics
+# en: Send Analytics
+18287412455587840	Отправлять аналитику
+
+# Vignette Strength
+# en: Vignette Strength
+21501327129886720	Сила виньетки
+
+# Loading shaders
+# en: Loading shaders...
+24953956564647936	Загрузка шейдеров...
+
+# Ghost Filter
+# en: Ghost Filter
+25141784250597376	Фильтр призрака
+
+# Animal Radar
+# en: Animal Radar
+35145021850566656	Радар животных
+
+# Seated Mode
+# en: Seated Mode
+35271363020025856	Сидячий режим
+
+# 40
+# en: 40
+35288493954265088	40
+
+# 50
+# en: 50
+35288563168669696	50
+
+# 70
+# en: 70
+35288572459053056	70
+
+# 80
+# en: 80
+35288584509288448	80
+
+# 100
+# en: 100
+35288619598835712	100
+
+# 110
+# en: 110
+35288639236567040	110
+
+# Streamer Camera FOV
+# en: Streamer Camera FOV
+35289206071586816	Угол обзора камеры стримера
+
+# Preload Shaders
+# en: Preload Shaders
+60700533576876032	Предзагрузка шейдеров
+
+# Randomize Avatars
+# en: Randomize Avatars
+88084270375858176	Случайные аватары
+
+# Hide Own Avatar
+# en: Hide Own Avatar
+88084275526463488	Скрыть свой аватар
+
+# Show Move Cursors
+# en: Show Move Cursors
+89877914250035200	Курсоры приёмов
+
+# Flamethrower Controls
+# en: Flamethrower Controls
+112849464394084352	Управление огнемётом
+
+# Microgestures
+# en: Microgestures
+145735970678730752	Микрожесты
+
+# Pointing
+# en: Pointing
+145736018791591936	Указание
+
+# Both
+# en: Both
+145736038601289728	Оба
+
+# Hand Control Mode
+# en: Hand Control Mode
+145736256856092672	Режим управления руками
+
+# Microgesture Taps Cancel Movement
+# en: Microgesture Taps Cancel Movement
+145736419917246464	Тап отменяет движение
+
+# Show Level
+# en: Show Level
+194676724968374272	Показывать уровень
+
+# Show Ranked Rating
+# en: Show Ranked Rating
+194676754282364928	Показывать рейтинг
+
+# Spectator Flight Follows Look Direction
+# en: Spectator Flight Follows Look Direction
+228335746287665152	Полёт зрителя по взгляду

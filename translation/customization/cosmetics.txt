@@ -1,0 +1,1152 @@
+# Косметика: названия частей облика
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Antlers
+# en: Antlers
+1627778097528832	Оленьи рога
+
+# Backstab
+# en: Backstab
+1627860737900544	Нож в спине
+
+# Bandit Mask
+# en: Bandit Mask
+1627911845494784	Маска бандита
+
+# Bat
+# en: Bat
+1627937422360576	Летучая мышь
+
+# Cape 1
+# en: Cape 1
+1627960033853440	Плащ 1
+
+# Cat Ears
+# en: Cat Ears
+1628053910765568	Кошачьи ушки
+
+# Clown Nose
+# en: Clown Nose
+1628078225145856	Клоунский нос
+
+# Crown
+# en: Crown
+1628096998850560	Корона
+
+# Dark Helmet
+# en: Dark Helmet
+1628118117171200	Тёмный шлем
+
+# Greek Helmet
+# en: Greek Helmet
+1628220823093248	Греческий шлем
+
+# Halo
+# en: Halo
+1628263902789632	Нимб
+
+# Heart Eyes
+# en: Heart Eyes
+1628281850216448	Глаза-сердечки
+
+# Horns
+# en: Horns
+1628302842707968	Рога
+
+# Layered Cape
+# en: Layered Cape
+1628327727513600	Многослойный плащ
+
+# Mech Chicken Head
+# en: Mech Chicken Head
+1628350322229248	Голова мехакурицы
+
+# Oni Mask
+# en: Oni Mask
+1628390243614720	Маска они
+
+# Pumpkin Head
+# en: Pumpkin Head
+1628441950994432	Тыквенная голова
+
+# Robot
+# en: Robot
+1628462792491008	Робот
+
+# Royal Crown
+# en: Royal Crown
+1628483160031232	Королевская корона
+
+# Santa Hat
+# en: Santa Hat
+1628504668422144	Новогодний колпак
+
+# Skull
+# en: Skull
+1628671924682752	Череп
+
+# Sword 1
+# en: Sword 1
+1628690916491264	Меч 1
+
+# Tattered Cape
+# en: Tattered Cape
+1628721434247168	Рваный плащ
+
+# Tengu Mask
+# en: Tengu Mask
+1628748168740864	Маска тэнгу
+
+# Traveler Pack
+# en: Traveler Pack
+1628786987024384	Рюкзак путника
+
+# Trimmed Cape
+# en: Trimmed Cape
+1628809820815360	Плащ с оторочкой
+
+# Uberstache
+# en: Uberstache
+1628831304040448	Усищи
+
+# Wiz Hat
+# en: Wiz Hat
+1628860131491840	Шляпа мага
+
+# Tall
+# en: Tall
+6932767028199424	Высокий
+
+# Ice Golem Head
+# en: Ice Golem Head
+6932843058348032	Голова ледяного голема
+
+# Elite Helmet
+# en: Elite Helmet
+6932962390491136	Элитный шлем
+
+# Earth Shaker
+# en: Earth Shaker
+6933131567742976	Сотрясатель земли
+
+# Devil Wings
+# en: Devil Wings
+6933220382130176	Крылья дьявола
+
+# Rock Armor
+# en: Rock Armor
+6956250915323904	Скальная броня
+
+# Top Hat
+# en: Top Hat
+11613128969150464	Цилиндр
+
+# Water Elite
+# en: Water Elite
+11613869796483072	Элита воды
+
+# Jester Mask
+# en: Jester Mask
+11613905527758848	Маска шута
+
+# Fairy Wings
+# en: Fairy Wings
+11614178820218880	Крылья феи
+
+# Back Scarves
+# en: Back Scarves
+11614399331557376	Шарфы на спине
+
+# Back Arms
+# en: Back Arms
+18585678217682944	Руки на спине
+
+# Jetpack
+# en: Jetpack
+18585719921647616	Джетпак
+
+# Tail
+# en: Tail
+25128906021847040	Хвост
+
+# MeshPart/Air Arms
+# en: Air
+25183683464753152	Воздух
+
+# MeshPart/Air Legs
+# en: Air
+25183683489918976	Воздух
+
+# MeshPart/Air Torso
+# en: Air
+25183683489918977	Воздух
+
+# MeshPart/Antlers Headgear
+# en: Antlers
+25183683489918978	Оленьи рога
+
+# MeshPart/Back Arms Back
+# en: Back Arms
+25183683489918979	Руки на спине
+
+# MeshPart/Back Scarves Back
+# en: Back Scarves
+25183683489918980	Шарфы на спине
+
+# MeshPart/Backstab Back
+# en: Backstab
+25183683489918981	Нож в спине
+
+# MeshPart/Bandit Mask Headgear
+# en: Bandit Mask
+25183683489918982	Маска бандита
+
+# MeshPart/Bat Head Headgear
+# en: Bat Head Headgear
+25183683489918983	Шлем-летучая мышь
+
+# MeshPart/Cape 1 Back
+# en: Cape 1
+25183683489918984	Плащ 1
+
+# MeshPart/Cat Ears Headgear
+# en: Cat Ears
+25183683489918985	Кошачьи ушки
+
+# MeshPart/Clown Nose Headgear
+# en: Clown Nose
+25183683489918986	Клоунский нос
+
+# MeshPart/Crown Headgear
+# en: Crown
+25183683489918987	Корона
+
+# MeshPart/Dark Helmet Headgear
+# en: Dark Helmet
+25183683489918988	Тёмный шлем
+
+# MeshPart/Default Arms
+# en: Default
+25183683489918989	Стандарт
+
+# MeshPart/Default Head
+# en: Default
+25183683489918990	Стандарт
+
+# MeshPart/Default Legs
+# en: Default
+25183683489918991	Стандарт
+
+# MeshPart/Default Torso
+# en: Default
+25183683489918992	Стандарт
+
+# MeshPart/Devil Wings Back
+# en: Devil Wings
+25183683489918993	Крылья дьявола
+
+# MeshPart/Earth Arms
+# en: Earth
+25183683489918994	Земля
+
+# MeshPart/Earth Legs
+# en: Earth
+25183683489918995	Земля
+
+# MeshPart/Earth Torso
+# en: Earth
+25183683489918996	Земля
+
+# MeshPart/Earth Shaker Back
+# en: Earth Shaker
+25183683489918997	Сотрясатель земли
+
+# MeshPart/Elite Air Arms
+# en: Elite Air
+25183683489918998	Элитный воздух
+
+# MeshPart/Elite Air Headgear
+# en: Elite Air
+25183683489918999	Элитный воздух
+
+# MeshPart/Elite Air Legs
+# en: Elite Air
+25183683489919000	Элитный воздух
+
+# MeshPart/Elite Air Torso
+# en: Elite Air
+25183683489919001	Элитный воздух
+
+# MeshPart/Elite Earth Arms
+# en: Elite Earth
+25183683489919002	Элитная земля
+
+# MeshPart/Elite Earth Headgear
+# en: Elite Earth
+25183683489919003	Элитная земля
+
+# MeshPart/Elite Earth Legs
+# en: Elite Earth
+25183683489919004	Элитная земля
+
+# MeshPart/Elite Earth Torso
+# en: Elite Earth
+25183683494113280	Элитная земля
+
+# MeshPart/Elite Fire Arms
+# en: Elite Fire
+25183683494113281	Элитный огонь
+
+# MeshPart/Elite Fire Headgear
+# en: Elite Fire
+25183683494113282	Элитный огонь
+
+# MeshPart/Elite Fire Legs
+# en: Elite Fire
+25183683494113283	Элитный огонь
+
+# MeshPart/Elite Fire Torso
+# en: Elite Fire
+25183683494113284	Элитный огонь
+
+# MeshPart/Elite Helmet Headgear
+# en: Elite Helmet
+25183683494113285	Элитный шлем
+
+# MeshPart/Elite Water Arms
+# en: Elite Water
+25183683494113286	Элитная вода
+
+# MeshPart/Elite Water Headgear
+# en: Elite Water
+25183683494113287	Элитная вода
+
+# MeshPart/Elite Water Legs
+# en: Elite Water
+25183683494113288	Элитная вода
+
+# MeshPart/Elite Water Torso
+# en: Elite Water
+25183683494113289	Элитная вода
+
+# MeshPart/Fairy Wings Back
+# en: Fairy Wings
+25183683494113290	Крылья феи
+
+# MeshPart/Fire Arms
+# en: Fire
+25183683494113291	Огонь
+
+# MeshPart/Fire Legs
+# en: Fire
+25183683494113292	Огонь
+
+# MeshPart/Fire Torso
+# en: Fire
+25183683494113293	Огонь
+
+# MeshPart/Greek Helmet Headgear
+# en: Greek Helmet
+25183683494113294	Греческий шлем
+
+# MeshPart/Halo Headgear
+# en: Halo
+25183683494113295	Нимб
+
+# MeshPart/Horns Headgear
+# en: Horns
+25183683494113296	Рога
+
+# MeshPart/Ice Golem Head Headgear
+# en: Ice Golem Head
+25183683494113297	Голова ледяного голема
+
+# MeshPart/Jester Mask Headgear
+# en: Jester Mask
+25183683494113298	Маска шута
+
+# MeshPart/Jetpack Back
+# en: Jetpack
+25183683494113299	Джетпак
+
+# MeshPart/Layered Cape Back
+# en: Layered Cape
+25183683494113300	Многослойный плащ
+
+# MeshPart/Mech Chicken Head Headgear
+# en: Mech Chicken Head
+25183683494113301	Голова мехакурицы
+
+# MeshPart/Oni Mask Headgear
+# en: Oni Mask
+25183683494113302	Маска они
+
+# MeshPart/Pumpkin Head Headgear
+# en: Pumpkin Head
+25183683494113303	Тыквенная голова
+
+# MeshPart/Robot Arms
+# en: Robot
+25183683494113304	Робот
+
+# MeshPart/Robot Headgear
+# en: Robot
+25183683494113305	Робот
+
+# MeshPart/Robot Legs
+# en: Robot
+25183683494113306	Робот
+
+# MeshPart/Robot Torso
+# en: Robot
+25183683494113307	Робот
+
+# MeshPart/Royal Crown Headgear
+# en: Royal Crown
+25183683494113308	Королевская корона
+
+# MeshPart/Santa Hat Headgear
+# en: Santa Hat
+25183683494113309	Новогодний колпак
+
+# MeshPart/Sensei Arms
+# en: Sensei
+25183683494113310	Сэнсэй
+
+# MeshPart/Sensei Headgear
+# en: Sensei
+25183683494113311	Сэнсэй
+
+# MeshPart/Sensei Legs
+# en: Sensei
+25183683494113312	Сэнсэй
+
+# MeshPart/Sensei Torso
+# en: Sensei
+25183683494113313	Сэнсэй
+
+# MeshPart/Skull Headgear
+# en: Skull
+25183683494113314	Череп
+
+# MeshPart/Sword 1 Back
+# en: Sword 1
+25183683494113315	Меч 1
+
+# MeshPart/Tail Back
+# en: Tail
+25183683494113316	Хвост
+
+# MeshPart/Tattered Cape Back
+# en: Tattered Cape
+25183683494113317	Рваный плащ
+
+# MeshPart/Tengu Mask Headgear
+# en: Tengu Mask
+25183683494113318	Маска тэнгу
+
+# MeshPart/Traveler Pack Back
+# en: Traveler Pack
+25183683494113319	Рюкзак путника
+
+# MeshPart/Trimmed Cape Back
+# en: Trimmed Cape
+25183683494113320	Плащ с оторочкой
+
+# MeshPart/Water Arms
+# en: Water
+25183683494113321	Вода
+
+# MeshPart/Water Headgear
+# en: Water
+25183683494113322	Вода
+
+# MeshPart/Water Legs
+# en: Water
+25183683494113323	Вода
+
+# MeshPart/Water Torso
+# en: Water
+25183683494113324	Вода
+
+# MeshPart/Wiz Hat Headgear
+# en: Wiz Hat
+25183683494113325	Шляпа мага
+
+# MeshPart/Alien Head Headgear
+# en: Alien Head
+44272552868933632	Голова пришельца
+
+# MeshPart/Antenna Headgear
+# en: Antenna
+44272552881516544	Антенна
+
+# MeshPart/Army Helmet Headgear
+# en: Army Helmet
+44272552894099456	Армейская каска
+
+# MeshPart/Bachelor Hat Headgear
+# en: Bachelor Hat
+44272552902488064	Шапочка выпускника
+
+# MeshPart/Barrel Octopus Back
+# en: Barrel Octopus
+44272552919265280	Осьминог в бочке
+
+# MeshPart/Beret Headgear
+# en: Beret
+44272552931848192	Берет
+
+# MeshPart/Berserker Axes Back
+# en: Berserker Axes
+44272552944431104	Топоры берсерка
+
+# MeshPart/Big Horn Helmet Headgear
+# en: Big Horn Helmet
+44272552957014016	Рогатый шлем
+
+# MeshPart/Big Witch Hat Headgear
+# en: Big Witch Hat
+44272552969596928	Шляпа ведьмы
+
+# MeshPart/Blue Party Crown Headgear
+# en: Blue Party Crown
+44272552982179840	Синяя корона
+
+# MeshPart/Bone Standard Back
+# en: Bone Standard
+44272553003151360	Костяной штандарт
+
+# MeshPart/Box Head Headgear
+# en: Box Head
+44272553015734272	Голова-коробка
+
+# MeshPart/Bunny Ears Headgear
+# en: Bunny Ears
+44272553028317184	Заячьи ушки
+
+# MeshPart/Cactus Hat Headgear
+# en: Cactus Hat
+44272553040900096	Шляпа-кактус
+
+# MeshPart/Candle Hat Headgear
+# en: Candle Hat
+44272553053483008	Шляпа-свеча
+
+# MeshPart/Chef Hat Headgear
+# en: Chef Hat
+44272553070260224	Поварской колпак
+
+# MeshPart/Cowboy Hat Headgear
+# en: Cowboy Hat
+44272553091231744	Ковбойская шляпа
+
+# MeshPart/Crab Claws Back
+# en: Crab Claws
+44272553103814656	Крабьи клешни
+
+# MeshPart/Dictator Hat Headgear
+# en: Dictator Hat
+44272553116397568	Фуражка диктатора
+
+# MeshPart/Dino Mask Headgear
+# en: Dino Mask
+44272553133174784	Маска динозавра
+
+# MeshPart/Diving Helmet Headgear
+# en: Diving Helmet
+44272553154146304	Водолазный шлем
+
+# MeshPart/Drinking Hat Headgear
+# en: Drinking Hat
+44272553162534912	Пивная каска
+
+# MeshPart/Elephant Mask Headgear
+# en: Elephant Mask
+44272553179312128	Маска слона
+
+# MeshPart/Executioner Mask Headgear
+# en: Executioner Mask
+44272553191895040	Маска палача
+
+# MeshPart/Feathered Hat Headgear
+# en: Feathered Hat
+44272553204477952	Шляпа с пером
+
+# MeshPart/Festive Hat Headgear
+# en: Festive Hat
+44272553217060864	Праздничная шляпа
+
+# MeshPart/Flamingo Mask Headgear
+# en: Flamingo Mask
+44272553229643776	Маска фламинго
+
+# MeshPart/Flower Crown Headgear
+# en: Flower Crown
+44272553242226688	Цветочный венок
+
+# MeshPart/Flower Pot Headgear
+# en: Flower Pot
+44272553254809600	Цветочный горшок
+
+# MeshPart/Fruit Hat Headgear
+# en: Fruit Hat
+44272553267392512	Фруктовая шляпа
+
+# MeshPart/Gladiator Helmet Headgear
+# en: Gladiator Helmet
+44272553284169728	Шлем гладиатора
+
+# MeshPart/Great Helm Headgear
+# en: Great Helm
+44272553296752640	Шлем-ведро
+
+# MeshPart/Green Party Crown Headgear
+# en: Green Party Crown
+44272553309335552	Зелёная корона
+
+# MeshPart/Heavy Cannon Back
+# en: Heavy Cannon
+44272553321918464	Тяжёлая пушка
+
+# MeshPart/Heir Crown Headgear
+# en: Heir Crown
+44272553334501376	Корона наследника
+
+# MeshPart/Helmet Headgear
+# en: Helmet
+44272553347084288	Шлем
+
+# MeshPart/Jester Mesh Arms Arms
+# en: Jester Arms
+44272553359667200	Руки шута
+
+# MeshPart/Jester Mesh Legs Legs
+# en: Jester Legs
+44272553376444416	Ноги шута
+
+# MeshPart/Jester Mesh Torso Torso
+# en: Jester Torso
+44272553389027328	Торс шута
+
+# MeshPart/Kettle Helm Headgear
+# en: Kettle Helm
+44272553401610240	Шапель
+
+# MeshPart/Knight Helmet 1 Headgear
+# en: Knight Helmet 1
+44272553414193152	Рыцарский шлем 1
+
+# MeshPart/Knight Helmet 2 Headgear
+# en: Knight Helmet 2
+44272553430970368	Рыцарский шлем 2
+
+# MeshPart/Knit Cap Headgear
+# en: Knit Cap
+44272553443553280	Вязаная шапка
+
+# MeshPart/Laurel Wreath Headgear
+# en: Laurel Wreath
+44272553456136192	Лавровый венок
+
+# MeshPart/Leprechaun Hat Headgear
+# en: Leprechaun Hat
+44272553468719104	Шляпа лепрекона
+
+# MeshPart/Miner Hat Headgear
+# en: Miner Hat
+44272553485496320	Шахтёрская каска
+
+# MeshPart/Morian Helmet Headgear
+# en: Morian Helmet
+44272553498079232	Шлем-морион
+
+# MeshPart/Mushroom Hat Headgear
+# en: Mushroom Hat
+44272553510662144	Шляпа-гриб
+
+# MeshPart/Nomad Hat Headgear
+# en: Nomad Hat
+44272553523245056	Шляпа кочевника
+
+# MeshPart/Pet Elfie Back
+# en: Pet Elfie
+44272553535827968	Питомец Элфи
+
+# MeshPart/Pet Harold Back
+# en: Pet Harold
+44272553548410880	Питомец Гарольд
+
+# MeshPart/Pet Ramses Back
+# en: Pet Ramses
+44272553560993792	Питомец Рамзес
+
+# MeshPart/Pet Tyrus Back
+# en: Pet Tyrus
+44272553573576704	Питомец Тайрус
+
+# MeshPart/Pharaoh Hat Headgear
+# en: Pharaoh Hat
+44272553590353920	Убор фараона
+
+# MeshPart/Pirate Cape Back
+# en: Pirate Cape
+44272553598742528	Пиратский плащ
+
+# MeshPart/Primal Backpack Back
+# en: Primal Backpack
+44272553611325440	Первобытный рюкзак
+
+# MeshPart/Primal Cape 1 Back
+# en: Primal Cape 1
+44272553628102656	Первобытный плащ 1
+
+# MeshPart/Primal Cape 2 Back
+# en: Primal Cape 2
+44272553644879872	Первобытный плащ 2
+
+# MeshPart/Primal Furnace Back
+# en: Primal Furnace
+44272553657462784	Первобытная печь
+
+# MeshPart/Propeller Hat Headgear
+# en: Propeller Hat
+44272553670045696	Шапка-вертушка
+
+# MeshPart/Purple Party Crown Headgear
+# en: Purple Party Crown
+44272553682628608	Фиолетовая корона
+
+# MeshPart/Quantum Jetpack Back
+# en: Quantum Jetpack
+44272553699405824	Квантовый джетпак
+
+# MeshPart/Red Party Crown Headgear
+# en: Red Party Crown
+44272553711988736	Красная корона
+
+# MeshPart/Robo Spider Back
+# en: Robo Spider
+44272553728765952	Робопаук
+
+# MeshPart/Russian Hat Headgear
+# en: Russian Hat
+44272553741348864	Ушанка
+
+# MeshPart/Sack Head Headgear
+# en: Sack Head
+44272553753931776	Мешок на голове
+
+# MeshPart/Samurai Helmet Headgear
+# en: Samurai Helmet
+44272553766514688	Шлем самурая
+
+# MeshPart/Shaman Mask Headgear
+# en: Shaman Mask
+44272553779097600	Маска шамана
+
+# MeshPart/Shark Hat Headgear
+# en: Shark Hat
+44272553795874816	Шляпа-акула
+
+# MeshPart/Small Horns Headgear
+# en: Small Horns
+44272553808457728	Маленькие рожки
+
+# MeshPart/Space Helmet Headgear
+# en: Space Helmet
+44272553821040640	Космический шлем
+
+# MeshPart/Spiky Helmet Headgear
+# en: Spiky Helmet
+44272553833623552	Шипастый шлем
+
+# MeshPart/Tiny Hat Headgear
+# en: Tiny Hat
+44272553846206464	Крошечная шляпа
+
+# MeshPart/Top Hat Headgear
+# en: Top Hat
+44272553858789376	Цилиндр
+
+# MeshPart/Traffic Cone Headgear
+# en: Traffic Cone
+44272553858789377	Дорожный конус
+
+# MeshPart/Treasure Pack Back
+# en: Treasure Pack
+44272553871372288	Рюкзак с сокровищами
+
+# MeshPart/Troll Head Back
+# en: Troll Head
+44272553883955200	Голова тролля
+
+# MeshPart/Unicorn Mask Headgear
+# en: Unicorn Mask
+44272553900732416	Маска единорога
+
+# MeshPart/Viking Cape Back
+# en: Viking Cape
+44272553913315328	Плащ викинга
+
+# MeshPart/Viking Helmet Headgear
+# en: Viking Helmet
+44272553930092544	Шлем викинга
+
+# MeshPart/Warrior Crest Back
+# en: Warrior Crest
+44272553938481152	Гребень воина
+
+# MeshPart/Warrior Shield Back
+# en: Warrior Shield
+44272553955258368	Щит воина
+
+# MeshPart/Warrior Spear Back
+# en: Warrior Spear
+44272553967841280	Копьё воина
+
+# MeshPart/White Party Crown Headgear
+# en: White Party Crown
+44272553984618496	Белая корона
+
+# MeshPart/Windup Back
+# en: Windup
+44272553997201408	Заводной ключ
+
+# MeshPart/Winged Helmet Headgear
+# en: Winged Helmet
+44272554009784320	Крылатый шлем
+
+# MeshPart/Yellow Party Crown Headgear
+# en: Yellow Party Crown
+44272554022367232	Жёлтая корона
+
+# MeshPart/Anubis Torso
+# en: Anubis
+44610692288704512	Анубис
+
+# MeshPart/Evil God Arms
+# en: Evil God
+44610692305481728	Злой бог
+
+# MeshPart/Evil God Back
+# en: Evil God
+44610692318064640	Злой бог
+
+# MeshPart/Evil God Head
+# en: Evil God
+44610692330647552	Злой бог
+
+# MeshPart/Evil God Legs
+# en: Evil God
+44610692347424768	Злой бог
+
+# MeshPart/Evil God Torso
+# en: Evil God
+44610692360007680	Злой бог
+
+# MeshPart/Loco Cape Back Back
+# en: Loco Cape Back
+44610692376784896	Плащ Loco (спина)
+
+# MeshPart/War Mech Arms
+# en: War Mech
+44610692393562112	Боевой мех
+
+# MeshPart/War Mech Back
+# en: War Mech
+44610692406145024	Боевой мех
+
+# MeshPart/War Mech Head
+# en: War Mech
+44610692418727936	Боевой мех
+
+# MeshPart/War Mech Headgear
+# en: War Mech
+44610692431310848	Боевой мех
+
+# MeshPart/War Mech Legs
+# en: War Mech
+44610692448088064	Боевой мех
+
+# MeshPart/Loco Cape Back
+# en: Loco Cape
+44610914091888640	Плащ Loco
+
+# MeshPart/Crying Eyes Eyes
+# en: Crying Eyes
+52608061760434176	Плачущие глаза
+
+# MeshPart/Dragon Head Headgear
+# en: Dragon Head
+52608061785600000	Голова дракона
+
+# MeshPart/Evil God Back Back
+# en: Evil God Back
+52608061802377216	Злой бог (спина)
+
+# MeshPart/Fez Headgear
+# en: Fez
+52608061823348736	Феска
+
+# MeshPart/Hood Headgear
+# en: Hood
+52608061831737344	Капюшон
+
+# MeshPart/Ice Golem Torso
+# en: Ice Golem
+52608061844320256	Ледяной голем
+
+# MeshPart/Mysterium Torso
+# en: Mysterium
+52608061856903168	Мистериум
+
+# MeshPart/Rice Hat Headgear
+# en: Rice Hat
+52608061873680384	Рисовая шляпа
+
+# MeshPart/Robin Hood Hat Headgear
+# en: Robin Hood Hat
+52608061886263296	Шляпа Робин Гуда
+
+# MeshPart/Shadow Mask Headgear
+# en: Shadow Mask
+52608061903040512	Маска тени
+
+# MeshPart/Sharp Smile Mouth
+# en: Sharp Smile
+52608061919817728	Зубастая улыбка
+
+# MeshPart/Snow Head Headgear
+# en: Snow Head
+52608061932400640	Снежная голова
+
+# MeshPart/War Mech Torso
+# en: War Mech
+52608061949177856	Боевой мех
+
+# MeshPart/Warrior Hood Headgear
+# en: Warrior Hood
+52608061961760768	Капюшон воина
+
+# MeshPart/Air FacialHair
+# en: Air
+64625831712747520	Воздух
+
+# MeshPart/Air Hair
+# en: Air
+64625831729524736	Воздух
+
+# MeshPart/Heart Eyes Eyes
+# en: Heart Eyes
+64625831729524737	Глаза-сердечки
+
+# MeshPart/Hero Eyes Eyes
+# en: Hero Eyes
+64625831729524738	Глаза героя
+
+# MeshPart/Tongue Out Mouth
+# en: Tongue Out
+64625831750496256	Высунутый язык
+
+# MeshPart/Uberstache FacialHair
+# en: Uberstache
+64625831767273472	Усищи
+
+# MeshPart/Warrior Eyes Eyes
+# en: Warrior Eyes
+64625831767273473	Глаза воина
+
+# MeshPart/Anubis Headgear
+# en: Anubis
+69586219176914944	Анубис
+
+# MeshPart/Evil God Headgear
+# en: Evil God
+69586219231440896	Злой бог
+
+# MeshPart/Mysterium Headgear
+# en: Mysterium
+69586219252412416	Мистериум
+
+# MeshPart/Blood Arms
+# en: Blood
+110307906713120768	Кровь
+
+# MeshPart/Blood Back
+# en: Blood
+110307906729897984	Кровь
+
+# MeshPart/Blood Headgear
+# en: Blood
+110307906742480896	Кровь
+
+# MeshPart/Blood Legs
+# en: Blood
+110307906755063808	Кровь
+
+# MeshPart/Blood Torso
+# en: Blood
+110307906763452416	Кровь
+
+# MeshPart/Frosty Back
+# en: Frosty
+110307906780229632	Снеговик
+
+# MeshPart/Geko Hood Headgear
+# en: Geko Hood
+110307906792812544	Капюшон Geko
+
+# MeshPart/Lava Arms
+# en: Lava
+110307906813784064	Лава
+
+# MeshPart/Lava Back
+# en: Lava
+110307906826366976	Лава
+
+# MeshPart/Lava Headgear
+# en: Lava
+110307906838949888	Лава
+
+# MeshPart/Lava Legs
+# en: Lava
+110307906851532800	Лава
+
+# MeshPart/Lava Torso
+# en: Lava
+110307906859921408	Лава
+
+# MeshPart/Metal Arms
+# en: Metal
+110307906880892928	Металл
+
+# MeshPart/Metal Headgear
+# en: Metal
+110307906889281536	Металл
+
+# MeshPart/Metal Legs
+# en: Metal
+110307906906058752	Металл
+
+# MeshPart/Metal Torso
+# en: Metal
+110307906918641664	Металл
+
+# MeshPart/Plants Arms
+# en: Plants
+110307906931224576	Растения
+
+# MeshPart/Plants Headgear
+# en: Plants
+110307906948001792	Растения
+
+# MeshPart/Plants Legs
+# en: Plants
+110307906960584704	Растения
+
+# MeshPart/Plants Torso
+# en: Plants
+110307906968973312	Растения
+
+# MeshPart/Spirit Arms
+# en: Spirit
+113150334656831488	Дух
+
+# MeshPart/Spirit Head
+# en: Spirit
+113150449236828160	Дух
+
+# MeshPart/Spirit Legs
+# en: Spirit
+113150489418260480	Дух
+
+# MeshPart/Spirit Headgear
+# en: Spirit
+113150611984211968	Дух
+
+# MeshPart/Spirit Torso
+# en: Spirit
+113154534941908992	Дух
+
+# MeshPart/Storm Arms
+# en: Storm
+113470234783166464	Шторм
+
+# MeshPart/Storm Headgear
+# en: Storm
+113470234833498112	Шторм
+
+# MeshPart/Storm Legs
+# en: Storm
+113470234846081024	Шторм
+
+# MeshPart/Storm Torso
+# en: Storm
+113470234854469632	Шторм
+
+# MeshPart/Explosion Arms
+# en: Explosion
+125441116983881728	Взрыв
+
+# MeshPart/Explosion Back
+# en: Explosion
+125441117017436160	Взрыв
+
+# MeshPart/Explosion Headgear
+# en: Explosion
+125441117034213376	Взрыв
+
+# MeshPart/Explosion Legs
+# en: Explosion
+125441117050990592	Взрыв
+
+# MeshPart/Explosion Torso
+# en: Explosion
+125441117063573504	Взрыв
+
+# MeshPart/Lightning Arms
+# en: Lightning
+125441117076156416	Молния
+
+# MeshPart/Lightning Back
+# en: Lightning
+125441117088739328	Молния
+
+# MeshPart/Lightning Headgear
+# en: Lightning
+125441117101322240	Молния
+
+# MeshPart/Lightning Legs
+# en: Lightning
+125441117118099456	Молния
+
+# MeshPart/Lightning Torso
+# en: Lightning
+125441117134876672	Молния
+
+# MeshPart/Virtual Bro Mask Headgear
+# en: Virtual Bro Mask
+146055549049204736	Маска Virtual Bro
+
+# MeshPart/1 Year Headgear
+# en: 1 Year
+159120029119246336	1 год
+
+# MeshPart/Shark Fin Hat Headgear
+# en: Shark Fin
+176162507109875712	Акулий плавник
+
+# MeshPart/Scuba Tank Back
+# en: Scuba Tank
+176171144184250368	Акваланг
+
+# MeshPart/Starfish Headgear
+# en: Starfish
+176171144217804800	Морская звезда
+
+# MeshPart/Swimming Goggles Headgear
+# en: Swimming Goggles
+176171144234582016	Очки для плавания

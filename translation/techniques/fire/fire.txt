@@ -1,0 +1,272 @@
+# Огонь
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Fire Blast
+# en: Fire Blast
+1261799039483904	Огненный взрыв
+
+# Fire Blast Short Desc
+# en: A directed blast of fire.
+5599721016442880	Направленный взрыв огня.
+
+# Fire Blast Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then push both hands forwards and <color=#F8EE50>release Trigger</color> to create a fire blast.
+1261806316601344	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку. Затем выброси обе руки вперёд и <color=#F8EE50>отпусти Курок</color> — вырвется огненный взрыв.
+
+# Hand FireBlast
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then push both hands forwards and <color=#F8EE50>release Fist</color> to create a fire blast.
+128382734287945771	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку. Затем выброси обе руки вперёд и <color=#F8EE50>разожми Кулак</color> — вырвется огненный взрыв.
+
+# Fire Bolt
+# en: Fire Bolt
+1262473869443072	Огненный заряд
+
+# Fire Bolt Short Desc
+# en: Send a bolt of fire toward your enemy!
+5599814436175872	Метни огненный заряд во врага!
+
+# Fire Bolt Desc
+# en: <color=#F8EE50>Hold one Trigger</color> to summon a fire bolt in your hand. Throw and <color=#F8EE50>release Trigger</color> to launch the bolt.
+1262497521123328	<color=#F8EE50>Зажми один Курок</color>, и в руке появится огненный заряд. Замахнись и <color=#F8EE50>отпусти Курок</color>, чтобы его метнуть.
+
+# Hand FireBolt
+# en: <color=#F8EE50>Hold one Fist</color> to summon a fire bolt in your hand. Throw and <color=#F8EE50>release Fist</color> to launch the bolt.
+128382734287945772	<color=#F8EE50>Сожми один Кулак</color>, и в руке появится огненный заряд. Замахнись и <color=#F8EE50>разожми Кулак</color>, чтобы его метнуть.
+
+# Fire Bow
+# en: Fire Bow
+1263321789939712	Огненный лук
+
+# Fire Bow Short Desc
+# en: Summon a bow and arrow made from fire.
+5599919763537920	Призови лук со стрелой из огня.
+
+# Fire Bow Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then pull your right hand back to summon a bow and arrow. <color=#F8EE50>Release Trigger</color> on your right hand to shoot the arrow.
+1263327645188096	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем отведи правую руку назад, будто натягиваешь тетиву, — появится лук со стрелой. <color=#F8EE50>Отпусти Курок</color> на правой руке, чтобы выстрелить.
+
+# Hand FireBow
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then pull your right hand back to summon a bow and arrow. <color=#F8EE50>Release Fist</color> on your right hand to shoot the arrow.
+128382734287945773	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем отведи правую руку назад, будто натягиваешь тетиву, — появится лук со стрелой. <color=#F8EE50>Разожми Кулак</color> на правой руке, чтобы выстрелить.
+
+# Fire Dagger
+# en: Fire Dagger
+1263394003271680	Огненный кинжал
+
+# Fire Dagger Short Desc
+# en: Transform a fire bolt into a dagger that unleashes fire slashes.
+5600094137532416	Преврати огненный заряд в кинжал, выпускающий огненные разрезы.
+
+# Fire Dagger Desc
+# en: While holding a fire bolt, <color=#F8EE50>tap Grip</color> to change it into a fire dagger. Swing the dagger to send out fire slashes.
+1263399179042816	С огненным зарядом в руке <color=#F8EE50>нажми Хват</color>, и он превратится в кинжал. Каждый взмах кинжала выпускает огненный разрез.
+
+# Fire Dagger Desc Index
+# en: While holding a fire bolt, <color=#F8EE50>tap B</color> to change it into a fire dagger. Swing the dagger to send out fire slashes.
+22932869643419648	С огненным зарядом в руке <color=#F8EE50>нажми B</color>, и он превратится в кинжал. Каждый взмах кинжала выпускает огненный разрез.
+
+# Hand FireDagger
+# en: While holding a fire bolt, <color=#F8EE50>Flick Palm Up</color> to change it into a fire dagger. Swing the dagger to send out fire slashes.
+128382734287945774	С огненным зарядом в руке <color=#F8EE50>поверни Ладонь вверх</color>, и он превратится в кинжал. Каждый взмах кинжала выпускает огненный разрез.
+
+# Flamethrower
+# en: Flamethrower
+1263429659049984	Огнемёт
+
+# Flamethrower Short Desc
+# en: Enhance your punches to unleash fiery blasts at your targets.
+5600149787557888	Усиль удары, чтобы выпускать в цели струи пламени.
+
+# Flamethrower Desc
+# en: With your hands far apart, <color=#F8EE50>hold both Triggers</color> to prepare the flamethrowers. Punch in any direction while still <color=#F8EE50>holding Trigger</color> to launch a flamethrower in that direction.
+1263435589795840	Широко разведи руки и <color=#F8EE50>зажми оба Курка</color>, чтобы приготовить огнемёты. Затем бей в любую сторону, <color=#F8EE50>не отпуская Курка</color>, — туда ударит струя пламени.
+
+# Hand FireFlamethrower
+# en: With your hands far apart, <color=#F8EE50>hold both Fists</color> to prepare the flamethrowers. Punch in any direction while still <color=#F8EE50>holding Fist</color> to launch a flamethrower in that direction.
+128382734287945775	Широко разведи руки и <color=#F8EE50>сожми оба Кулака</color>, чтобы приготовить огнемёты. Затем бей в любую сторону, <color=#F8EE50>не разжимая Кулака</color>, — туда ударит струя пламени.
+
+# Heat
+# en: Heat
+1263885345013760	Жар
+
+# Heat Short Desc
+# en: Charge up any fire ability to make them stronger.
+5600515312762880	Заряжай любые огненные способности, чтобы усилить их.
+
+# Heat Desc
+# en: Hold any fire ability in your hands for several seconds to charge it up into a stronger form.
+1263892349501440	Подержи любую огненную способность в руках несколько секунд — она раскалится и станет мощнее.
+
+# Hand FireHeat
+# en: Hold any fire ability in your hands for several seconds to charge it up into a stronger form.
+128382734287945776	Подержи любую огненную способность в руках несколько секунд — она раскалится и станет мощнее.
+
+# Fire Jetpack
+# en: Fire Jetpack
+1263934758109184	Огненный джетпак
+
+# Fire Jetpack Short Desc
+# en: Ignite flames from your feet to propel yourself.
+5601922107490304	Выпусти пламя из ног, чтобы подбросить себя.
+
+# Fire Jetpack Desc
+# en: <color=#F8EE50>Press A</color> while in the air to shoot fire out of your feet. This replaces your double jump.
+1263942723092480	<color=#F8EE50>Нажми A</color> в воздухе, и из ног ударит пламя. Заменяет двойной прыжок.
+
+# Hand FireJetpack
+# en: <color=#F8EE50>Press A</color> while in the air to shoot fire out of your feet. This replaces your double jump.
+128382734287945778	<color=#F8EE50>Нажми A</color> в воздухе, и из ног ударит пламя. Заменяет двойной прыжок.
+
+# Fire Laser
+# en: Fire Laser
+1263986385797120	Огненный лазер
+
+# Fire Laser Short Desc
+# en: Aim a beam of fire upon your target.
+5601991833600000	Направь на цель луч огня.
+
+# Fire Laser Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then push your right hand forwards while still <color=#F8EE50>holding Trigger</color> to fire a laser.
+1264003163013120	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку. Затем вытяни правую руку вперёд, <color=#F8EE50>не отпуская Курка</color>, — она выстрелит лазером.
+
+# Hand FireLaser
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then push your right hand forwards while still <color=#F8EE50>holding Fist</color> to fire a laser.
+128382734287945779	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку. Затем вытяни правую руку вперёд, <color=#F8EE50>не разжимая Кулака</color>, — она выстрелит лазером.
+
+# Lightning Bolt
+# en: Lightning Bolt
+1265577042034688	Молния
+
+# Lightning Bolt Short Desc
+# en: Unleash a lightning bolt toward your target.
+5602075388329984	Выпусти молнию в цель.
+
+# Lightning Bolt Desc
+# en: When your ultimate meter is full, <color=#F8EE50>hold both Grips</color> to shoot a lightning bolt in the direction you're aiming.
+1265584872800256	Когда шкала ульты заполнится, <color=#F8EE50>зажми оба Хвата</color>, и в точку прицела ударит молния.
+
+# Lightning Bolt Desc Index
+# en: When your ultimate meter is full, <color=#F8EE50>hold both B buttons</color> to shoot a lightning bolt in the direction you're aiming.
+22932892011642880	Когда шкала ульты заполнится, <color=#F8EE50>зажми обе кнопки B</color>, и в точку прицела ударит молния.
+
+# Hand FireLightningBolt
+# en: When your ultimate meter is full, <color=#F8EE50>hold both Palms Up</color> to shoot a lightning bolt in the direction you're aiming.
+128382734287945781	Когда шкала ульты заполнится, <color=#F8EE50>держи обе Ладони вверх</color>, и в точку прицела ударит молния.
+
+# Fire Orb
+# en: Fire Orb
+1265622269214720	Огненная сфера
+
+# Fire Orb Short Desc
+# en: A fireball that explodes on contact.
+5602114714124288	Огненный шар, который взрывается при контакте.
+
+# Fire Orb Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then pull your hands to either side to summon a fire orb. Throw and <color=#F8EE50>release Trigger</color> to launch the orb. The orb explodes on contact.
+1265627201716224	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем разведи руки в стороны — появится огненная сфера. Замахнись и <color=#F8EE50>отпусти Курок</color>, чтобы её метнуть. При попадании сфера взрывается.
+
+# Hand FireOrb
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then pull your hands to either side to summon a fire orb. Throw and <color=#F8EE50>release Fist</color> to launch the orb. The orb explodes on contact.
+128382734287945782	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем разведи руки в стороны — появится огненная сфера. Замахнись и <color=#F8EE50>разожми Кулак</color>, чтобы её метнуть. При попадании сфера взрывается.
+
+# Fire Pillar
+# en: Fire Pillar
+1265652900216832	Огненный столб
+
+# Fire Pillar Short Desc
+# en: Summon a pillar of fire upon your target.
+5602183743979520	Призови столб огня на цель.
+
+# Fire Pillar Desc
+# en: When your ultimate meter is full, <color=#F8EE50>hold both Grips</color> and point at the ground to summon a giant pillar of fire.
+1265672701526016	Когда шкала ульты заполнится, <color=#F8EE50>зажми оба Хвата</color> и укажи на землю — оттуда ударит гигантский столб огня.
+
+# Fire Pillar Desc Index
+# en: When your ultimate meter is full, <color=#F8EE50>hold both B buttons</color> and point at the ground to summon a giant pillar of fire.
+22932913331290112	Когда шкала ульты заполнится, <color=#F8EE50>зажми обе кнопки B</color> и укажи на землю — оттуда ударит гигантский столб огня.
+
+# Hand FirePillar
+# en: When your ultimate meter is full, <color=#F8EE50>hold both Palms Up</color> and point at the ground to summon a giant pillar of fire.
+128382734287945783	Когда шкала ульты заполнится, <color=#F8EE50>держи обе Ладони вверх</color> и укажи на землю — оттуда ударит гигантский столб огня.
+
+# Fire Leap
+# en: Fire Leap
+1265695459819520	Огненный прыжок
+
+# Fire Leap Short Desc
+# en: Charge forward with a fiery leap!
+5602230703407104	Рвани вперёд огненным прыжком!
+
+# Fire Leap Desc
+# en: While holding the flamethrowers, tap <color=#F8EE50>Grip</color> to launch yourself forward in a fire leap. Release the Triggers to end the leap with a powerful shockwave.
+1265750992404480	С огнемётами наготове нажми <color=#F8EE50>Хват</color>, и ты рванёшь вперёд в огненном прыжке. Отпусти Курки, чтобы приземлиться с мощной ударной волной.
+
+# Fire Leap Desc Index
+# en: While holding the flamethrowers, tap <color=#F8EE50>B</color> to launch yourself forward in a fire leap. Release the Triggers to end the leap with a powerful shockwave.
+22932936882307072	С огнемётами наготове нажми <color=#F8EE50>B</color>, и ты рванёшь вперёд в огненном прыжке. Отпусти Курки, чтобы приземлиться с мощной ударной волной.
+
+# Hand FireLeap
+# en: While holding the flamethrowers, tap <color=#F8EE50>Palm Up</color> to launch yourself forward in a fire leap. Release the Fists to end the leap with a powerful shockwave.
+128382734287945780	С огнемётами наготове поверни <color=#F8EE50>Ладонь вверх</color>, и ты рванёшь вперёд в огненном прыжке. Разожми Кулаки, чтобы приземлиться с мощной ударной волной.
+
+# Fire Shield
+# en: Fire Shield
+6597665345683456	Огненный щит
+
+# Fire Shield Short Desc
+# en: A shield made of fire that blocks attacks!
+6597688703762432	Щит из огня, который блокирует атаки!
+
+# Fire Shield Desc
+# en: Begin to charge a fire blast, then move your right hand forward to summon a fire shield. The shield can block attacks, and can also be thrown as a projectile.
+6597721566134272	Начни заряжать огненный взрыв и вынеси правую руку вперёд — появится огненный щит. Он блокирует атаки, а ещё его можно метнуть.
+
+# Hand FireShield
+# en: Begin to charge a fire blast, then move your right hand forward to summon a fire shield. The shield can block attacks, and can also be thrown as a projectile.
+128382734287945784	Начни заряжать огненный взрыв и вынеси правую руку вперёд — появится огненный щит. Он блокирует атаки, а ещё его можно метнуть.
+
+# Fire Javelin
+# en: Fire Javelin
+6597803292147712	Огненный дротик
+
+# Fire Javelin Short Desc
+# en: Throw a fire javelin that leaves a blazing zone of fire!
+6597840772448256	Метни огненный дротик, который оставляет после себя зону огня!
+
+# Fire Javelin Desc
+# en: Summon a fire bolt and charge it up, then tap <color=#F8EE50>Grip</color> to reshape it into a fire javelin.
+6597857310588928	Призови огненный заряд, подержи, пока он раскалится, и нажми <color=#F8EE50>Хват</color> — он вытянется в огненный дротик.
+
+# Hand FireJavelin
+# en: Summon a fire bolt and charge it up, then tap <color=#F8EE50>Palm Up</color> to reshape it into a fire javelin.
+128382734287945777	Призови огненный заряд, подержи, пока он раскалится, и поверни <color=#F8EE50>Ладонь вверх</color> — он вытянется в огненный дротик.
+
+# Fire Detonation
+# en: Fire Detonation
+173932061491904512	Огненная детонация
+
+# Fire Detonation Desc
+# en: While holding a fire orb, tap <color=#F8EE50>Grip</color> to detonate all fire abilities you have previously summoned.
+173932089031704576	С огненной сферой в руках нажми <color=#F8EE50>Хват</color> — взорвётся всё огненное, что ты успел призвать.
+
+# Fire Rain
+# en: Fire Rain
+189262726492418052	Огненный дождь
+
+# Fire Rain Short Desc
+# en: Channeling fire meteors on nearby enemies.
+189262726492418054	Затяжной дождь огненных метеоров по врагам поблизости.
+
+# Fire Rain Desc
+# en: Channel both <color=#F8EE50>Grips</color> to start a fire rain that follows you, dropping fiery meteors on nearby enemies for up to 10 seconds.
+189262726492418053	Удерживай оба <color=#F8EE50>Хвата</color> — над тобой начнётся огненный дождь. Он следует за тобой и до 10 секунд осыпает врагов вокруг огненными метеорами.
+
+# Fire Rain Desc Index
+# en: Channel both Grips to start a fire rain that follows you, dropping fiery meteors on nearby enemies for up to 10 seconds.
+189262726492418055	Удерживай оба Хвата — над тобой начнётся огненный дождь. Он следует за тобой и до 10 секунд осыпает врагов вокруг огненными метеорами.
+
+# Hand FireRain
+# en: Channel both Palms Up to start a fire rain that follows you, dropping fiery meteors on nearby enemies for up to 10 seconds.
+189262726492418056	Удерживай обе Ладони вверх — над тобой начнётся огненный дождь. Он следует за тобой и до 10 секунд осыпает врагов вокруг огненными метеорами.

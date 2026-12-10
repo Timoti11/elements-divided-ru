@@ -1,0 +1,72 @@
+# Воздух → Дух
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Spirit Bolt
+# en: Spirit Bolt
+90698461082992640	Заряд духа
+
+# Spirit Bolt Desc
+# en: <color=#F8EE50>Hold one Trigger</color> to summon a spirit bolt in your hand. Throw and <color=#F8EE50>release Trigger</color> to launch the bolt.
+90698492431220736	<color=#F8EE50>Зажми один Курок</color>, и в руке появится заряд духа. Замахнись и <color=#F8EE50>отпусти Курок</color>, чтобы его метнуть.
+
+# Hand SpiritBolt
+# en: <color=#F8EE50>Hold one Fist</color> to summon a spirit bolt in your hand. Throw and <color=#F8EE50>release Fist</color> to launch the bolt.
+128382734292140043	<color=#F8EE50>Сожми один Кулак</color>, и в руке появится заряд духа. Замахнись и <color=#F8EE50>разожми Кулак</color>, чтобы его метнуть.
+
+# Spirit Form
+# en: Spirit Form
+90698511808905216	Форма духа
+
+# Spirit Form Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to leave your body and enter spirit form. While in spirit form, you can fly freely through the air and you take reduced damage, but your real body is vulnerable to attacks. You return to your body if you take damage, if you fly too far from it, or if you are holding the <color=#F8EE50>Spirit Sword</color> then <color=#F8EE50>tap Grip</color>.
+90698540728631296	Сведи ладони и <color=#F8EE50>зажми оба Курка</color> — дух покинет тело. В этой форме ты свободно летаешь и получаешь меньше урона, но тело остаётся беззащитным. Ты вернёшься в него, если получишь урон, улетишь слишком далеко или <color=#F8EE50>нажмёшь Хват</color> с <color=#F8EE50>Мечом духа</color> в руках.
+
+# Hand SpiritForm
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to leave your body and enter spirit form. While in spirit form, you can fly freely through the air and you take reduced damage, but your real body is vulnerable to attacks. You return to your body if you take damage, if you fly too far from it, or if you are holding the <color=#F8EE50>Spirit Sword</color> then <color=#F8EE50>Flick Palm Up</color>.
+128382734292140044	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color> — дух покинет тело. В этой форме ты свободно летаешь и получаешь меньше урона, но тело остаётся беззащитным. Ты вернёшься в него, если получишь урон, улетишь слишком далеко или <color=#F8EE50>повернёшь Ладонь вверх</color> с <color=#F8EE50>Мечом духа</color> в руках.
+
+# Spirit Scythe
+# en: Spirit Scythe
+90698560429277184	Коса духа
+
+# Spirit Scythe Desc
+# en: <color=#F8EE50>Hold one Trigger</color> to summon a spirit bolt in your hand. Tap <color=#F8EE50>Grip</color> to turn it into a spirit scythe. Throw and <color=#F8EE50>release Trigger</color> to launch the sycthe, you will teleport to wherever it lands.
+90698588073934848	<color=#F8EE50>Зажми один Курок</color>, чтобы призвать заряд духа, и нажми <color=#F8EE50>Хват</color> — он превратится в косу. Замахнись и <color=#F8EE50>отпусти Курок</color>: коса улетит, а ты телепортируешься туда, где она упадёт.
+
+# Hand SpiritScythe
+# en: <color=#F8EE50>Hold one Fist</color> to summon a spirit bolt in your hand. Tap <color=#F8EE50>Palm Up</color> to turn it into a spirit scythe. Throw and <color=#F8EE50>release Fist</color> to launch the sycthe, you will teleport to wherever it lands.
+128382734292140045	<color=#F8EE50>Сожми один Кулак</color>, чтобы призвать заряд духа, и поверни <color=#F8EE50>Ладонь вверх</color> — он превратится в косу. Замахнись и <color=#F8EE50>разожми Кулак</color>: коса улетит, а ты телепортируешься туда, где она упадёт.
+
+# Spirit Sword
+# en: Spirit Sword
+113124361862823936	Меч духа
+
+# Spirit Sword Desc
+# en: While in spirit form, hold <color=#F8EE50>Trigger</color> on both hands with them close together to summon a sprirt sword. Swing the sword to send out spirit slashes. <color=#F8EE50>Tapping Grip</color> while holding a spirit sword will make you return to your body.
+113124391046791168	В форме духа сведи руки и зажми <color=#F8EE50>Курок</color> на обеих — появится меч духа. Взмахи мечом выпускают разрезы духа. Если <color=#F8EE50>нажать Хват</color> с мечом в руках, вернёшься в своё тело.
+
+# Hand SpiritSword
+# en: While in spirit form, hold <color=#F8EE50>Fist</color> on both hands with them close together to summon a sprirt sword. Swing the sword to send out spirit slashes. <color=#F8EE50>Tapping Palm Up</color> while holding a spirit sword will make you return to your body.
+128382734292140046	В форме духа сведи руки и сожми <color=#F8EE50>Кулак</color> на обеих — появится меч духа. Взмахи мечом выпускают разрезы духа. Если <color=#F8EE50>повернуть Ладонь вверх</color> с мечом в руках, вернёшься в своё тело.
+
+# Spirit Orb
+# en: Spirit Orb
+189262726492418057	Сфера духа
+
+# Spirit Orb Short Desc
+# en: Charge and launch a giant spirit orb.
+189262726492418059	Заряди и запусти гигантскую сферу духа.
+
+# Spirit Orb Desc
+# en: Channel both Grips for 2-10 seconds to grow a giant spirit orb above you, then release to launch it at your aim point and explode.
+189262726492418058	Удерживай оба Хвата от 2 до 10 секунд — над тобой будет расти гигантская сфера духа. Отпусти, и она улетит в точку прицела и взорвётся.
+
+# Spirit Orb Desc Index
+# en: Channel both Grips for 2-10 seconds to grow a giant spirit orb above you, then release to launch it at your aim point and explode.
+189262726492418060	Удерживай оба Хвата от 2 до 10 секунд — над тобой будет расти гигантская сфера духа. Отпусти, и она улетит в точку прицела и взорвётся.
+
+# Hand SpiritOrb
+# en: Channel both Palms Up for 2-10 seconds to grow a giant spirit orb above you, then release to launch it at your aim point and explode.
+189262726492418061	Удерживай обе Ладони вверх от 2 до 10 секунд — над тобой будет расти гигантская сфера духа. Отпусти, и она улетит в точку прицела и взорвётся.

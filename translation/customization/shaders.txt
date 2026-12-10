@@ -1,0 +1,1036 @@
+# Косметика: названия материалов (раскрасок)
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Default
+# en: Default
+1628143215886336	Стандарт
+
+# Sensei
+# en: Sensei
+1628647333478400	Сэнсэй
+
+# Absence
+# en: Absence
+1631391486230528	Пустота
+
+# Aqua
+# en: Aqua
+1631451389280256	Аква
+
+# Beta
+# en: Beta
+1631472792813568	Бета
+
+# BlackSteel
+# en: BlackSteel
+1631505365778432	Чёрная сталь
+
+# Blue
+# en: Blue
+1631531492098048	Синий
+
+# Bronze
+# en: Bronze
+1631548822962176	Бронза
+
+# Cherry Blossom
+# en: Cherry Blossom
+1631569106616320	Сакура
+
+# Cold Night
+# en: Cold Night
+1631589520293888	Холодная ночь
+
+# Contrast
+# en: Contrast
+1631618242887680	Контраст
+
+# Corrosive
+# en: Corrosive
+1631641944899584	Коррозия
+
+# Cotton Candy
+# en: Cotton Candy
+1631661540687872	Сладкая вата
+
+# Crimson
+# en: Crimson
+1631739030454272	Багровый
+
+# Dark Synth
+# en: Dark Synth
+1631757619609600	Дарксинт
+
+# Digitized
+# en: Digitized
+1631784245051392	Оцифровка
+
+# Dragon's Flame
+# en: Dragon's Flame
+1631817849815040	Пламя дракона
+
+# Edge
+# en: Edge
+1631846429802496	Грань
+
+# Festivus
+# en: Festivus
+1631865207701504	Ёлочный
+
+# Frostburn
+# en: Frostburn
+1631890373525504	Морозный ожог
+
+# Glitch
+# en: Glitch
+1631908299980800	Глитч
+
+# Gold
+# en: Gold
+1631925890891776	Золото
+
+# Green
+# en: Green
+1631946120019968	Зелёный
+
+# Holo
+# en: Holo
+1631968567934976	Голограмма
+
+# Jack O
+# en: Jack O
+1632012658458624	Тыква
+
+# Lime
+# en: Lime
+1632030819794944	Лайм
+
+# Midnight
+# en: Midnight
+1632054253371392	Полночь
+
+# Monochrome
+# en: Monochrome
+1632071584235520	Монохром
+
+# Neo Tokyo
+# en: Neo Tokyo
+1632089959481344	Нео-Токио
+
+# Nomad
+# en: Nomad
+1632112122183680	Кочевник
+
+# Orange
+# en: Orange
+1632127225872384	Оранжевый
+
+# Peppermint
+# en: Peppermint
+1632144032448512	Мятный леденец
+
+# Phantasm
+# en: Phantasm
+1632160209879040	Фантазм
+
+# Pink
+# en: Pink
+1632178245386240	Розовый
+
+# Pulse
+# en: Pulse
+1632198852001792	Импульс
+
+# Purple
+# en: Purple
+1632214429646848	Фиолетовый
+
+# Real Steel
+# en: Real Steel
+1632233111076864	Живая сталь
+
+# Red
+# en: Red
+1632251800895488	Красный
+
+# Red Pulse
+# en: Red Pulse
+1632269651853312	Красный импульс
+
+# Retro 1
+# en: Retro 1
+1632287548948480	Ретро 1
+
+# Retro 2
+# en: Retro 2
+1632312903516160	Ретро 2
+
+# Rose Petal
+# en: Rose Petal
+1632331580751872	Лепесток розы
+
+# Salmon
+# en: Salmon
+1632366586413056	Лососёвый
+
+# Scorching
+# en: Scorching
+1632393698394112	Пекло
+
+# Sepia
+# en: Sepia
+1632789217067008	Сепия
+
+# Silver
+# en: Silver
+1632813120405504	Серебро
+
+# Solar
+# en: Solar
+1632831525011456	Солнечный
+
+# Spectral
+# en: Spectral
+1632850873335808	Спектральный
+
+# Starburst
+# en: Starburst
+1632871651917824	Звёздная вспышка
+
+# Steel
+# en: Steel
+1632890626949120	Сталь
+
+# Stone
+# en: Stone
+1632908578570240	Камень
+
+# Terracotta
+# en: Terracotta
+1632927486492672	Терракота
+
+# Toon
+# en: Toon
+1632964715134976	Мультяшный
+
+# Toxic
+# en: Toxic
+1632985170755584	Токсичный
+
+# Truth
+# en: Truth
+1633000526102528	Истина
+
+# Valentine
+# en: Valentine
+1633017202655232	Валентинка
+
+# Virus
+# en: Virus
+1633034076340224	Вирус
+
+# Yellow
+# en: Yellow
+1633066657693696	Жёлтый
+
+# Bloodstain
+# en: Bloodstain
+6931972908040192	Пятно крови
+
+# Cluckbot
+# en: Cluckbot
+6932089232867328	Куробот
+
+# Elite Earth
+# en: Elite Earth
+6932212864172032	Элитная земля
+
+# Elite Fire
+# en: Elite Fire
+6932293201870848	Элитный огонь
+
+# Elite Water
+# en: Elite Water
+6932314462797824	Элитная вода
+
+# Photon
+# en: Photon
+6932422793281536	Фотон
+
+# Serene
+# en: Serene
+6932502409560064	Безмятежность
+
+# Violet Frost
+# en: Violet Frost
+6932585259646976	Фиолетовый иней
+
+# Gleeful
+# en: Gleeful
+7269547610914816	Весельчак
+
+# Asgard
+# en: Asgard
+7269761260371968	Асгард
+
+# Carp Magic
+# en: Carp Magic
+7269833729556480	Магия карпа
+
+# Frost
+# en: Frost
+7269914230833152	Иней
+
+# Mellow
+# en: Mellow
+7270027250548736	Мягкий
+
+# Plush
+# en: Plush
+7270101275820032	Плюш
+
+# Red Dragon
+# en: Red Dragon
+7270153570402304	Красный дракон
+
+# Royale
+# en: Royale
+7270232104550400	Королевский
+
+# Rustic
+# en: Rustic
+7270294142500864	Деревенский
+
+# Vibe
+# en: Vibe
+7270365340811264	Вайб
+
+# Vintage
+# en: Vintage
+7270412480593920	Винтаж
+
+# Vicious
+# en: Vicious
+11626829436674048	Свирепый
+
+# Shade
+# en: Shade
+11959960177991680	Тень
+
+# Spooky
+# en: Spooky
+11960963489062912	Жуть
+
+# Night Stalker
+# en: Night Stalker
+11991631782731776	Ночной охотник
+
+# Godray
+# en: Godray
+11991673419587584	Божественный луч
+
+# Thermal
+# en: Thermal
+11991696907689984	Тепловизор
+
+# Ancient
+# en: Ancient
+11991756831711232	Древний
+
+# Tempest
+# en: Tempest
+11991790486806528	Буря
+
+# Crusader
+# en: Crusader
+11991813299625984	Крестоносец
+
+# Elite Air
+# en: Elite Air
+18508409130393600	Элитный воздух
+
+# Old Guard
+# en: Old Guard
+19601644994945024	Старая гвардия
+
+# Naturalist
+# en: Naturalist
+19601668004896768	Натуралист
+
+# Poison Ivy
+# en: Poison Ivy
+19601742093082624	Ядовитый плющ
+
+# Aurora
+# en: Aurora
+19601778533195776	Аврора
+
+# Cosmic
+# en: Cosmic
+19601815103332352	Космос
+
+# Jolt
+# en: Jolt
+19601837253451776	Разряд
+
+# Virtual
+# en: Virtual
+19602065989820416	Виртуал
+
+# Jade
+# en: Jade
+19613719410499584	Нефрит
+
+# Shader/Default
+# en: Default
+24426917026164736	Стандарт
+
+# Shader/Air
+# en: Air
+24426917059719168	Воздух
+
+# Shader/Earth
+# en: Earth
+24426917059719169	Земля
+
+# Shader/Fire
+# en: Fire
+24426917063913472	Огонь
+
+# Shader/Water
+# en: Water
+24426917063913473	Вода
+
+# Shader/Cotton Candy
+# en: Cotton Candy
+24426917063913474	Сладкая вата
+
+# Shader/Jack O
+# en: Jack O
+24426917063913475	Тыква
+
+# Shader/Monochrome
+# en: Monochrome
+24426917063913476	Монохром
+
+# Shader/Peppermint
+# en: Peppermint
+24426917063913477	Мятный леденец
+
+# Shader/Pink
+# en: Pink
+24426917063913478	Розовый
+
+# Shader/Retro 1
+# en: Retro 1
+24426917063913479	Ретро 1
+
+# Shader/Retro 2
+# en: Retro 2
+24426917063913480	Ретро 2
+
+# Shader/Sepia
+# en: Sepia
+24426917063913481	Сепия
+
+# Shader/Steel
+# en: Steel
+24426917063913482	Сталь
+
+# Shader/Stone
+# en: Stone
+24426917063913483	Камень
+
+# Shader/Toxic
+# en: Toxic
+24426917063913484	Токсичный
+
+# Shader/Bronze
+# en: Bronze
+24426917063913485	Бронза
+
+# Shader/Silver
+# en: Silver
+24426917063913486	Серебро
+
+# Shader/Gold
+# en: Gold
+24426917063913487	Золото
+
+# Shader/Solar
+# en: Solar
+24426917063913488	Солнечный
+
+# Shader/Spectral
+# en: Spectral
+24426917063913489	Спектральный
+
+# Shader/Absence
+# en: Absence
+24426917063913490	Пустота
+
+# Shader/Aqua
+# en: Aqua
+24426917063913491	Аква
+
+# Shader/Blue
+# en: Blue
+24426917063913492	Синий
+
+# Shader/Edge
+# en: Edge
+24426917063913493	Грань
+
+# Shader/Green
+# en: Green
+24426917063913494	Зелёный
+
+# Shader/Holo
+# en: Holo
+24426917063913495	Голограмма
+
+# Shader/Lime
+# en: Lime
+24426917063913496	Лайм
+
+# Shader/Midnight
+# en: Midnight
+24426917063913497	Полночь
+
+# Shader/Orange
+# en: Orange
+24426917063913498	Оранжевый
+
+# Shader/Purple
+# en: Purple
+24426917063913499	Фиолетовый
+
+# Shader/Red
+# en: Red
+24426917063913500	Красный
+
+# Shader/Starburst
+# en: Starburst
+24426917063913501	Звёздная вспышка
+
+# Shader/Toon
+# en: Toon
+24426917063913502	Мультяшный
+
+# Shader/Violet Frost
+# en: Violet Frost
+24426917063913503	Фиолетовый иней
+
+# Shader/Cold Night
+# en: Cold Night
+24426917063913504	Холодная ночь
+
+# Shader/Dark Synth
+# en: Dark Synth
+24426917063913505	Дарксинт
+
+# Shader/Digitized
+# en: Digitized
+24426917063913506	Оцифровка
+
+# Shader/Dragon's Flame
+# en: Dragon's Flame
+24426917063913507	Пламя дракона
+
+# Shader/Frostburn
+# en: Frostburn
+24426917063913508	Морозный ожог
+
+# Shader/Glitch
+# en: Glitch
+24426917063913509	Глитч
+
+# Shader/Neo Tokyo
+# en: Neo Tokyo
+24426917063913510	Нео-Токио
+
+# Shader/Pulse
+# en: Pulse
+24426917063913511	Импульс
+
+# Shader/Red Pulse
+# en: Red Pulse
+24426917063913512	Красный импульс
+
+# Shader/Truth
+# en: Truth
+24426917063913513	Истина
+
+# Shader/Salmon
+# en: Salmon
+24426917063913514	Лососёвый
+
+# Shader/Cherry Blossom
+# en: Cherry Blossom
+24426917063913515	Сакура
+
+# Shader/Nomad
+# en: Nomad
+24426917063913516	Кочевник
+
+# Shader/Contrast
+# en: Contrast
+24426917063913517	Контраст
+
+# Shader/Pathogen
+# en: Pathogen
+24426917063913518	Патоген
+
+# Shader/Phantasm
+# en: Phantasm
+24426917063913519	Фантазм
+
+# Shader/Real Steel
+# en: Real Steel
+24426917063913520	Живая сталь
+
+# Shader/Rose Petal
+# en: Rose Petal
+24426917063913521	Лепесток розы
+
+# Shader/Scorching
+# en: Scorching
+24426917063913522	Пекло
+
+# Shader/Terracotta
+# en: Terracotta
+24426917063913523	Терракота
+
+# Shader/Virus
+# en: Virus
+24426917063913524	Вирус
+
+# Shader/Sensei
+# en: Sensei
+24426917063913525	Сэнсэй
+
+# Shader/Valentine
+# en: Valentine
+24426917063913526	Валентинка
+
+# Shader/Beta
+# en: Beta
+24426917063913527	Бета
+
+# Shader/Festivus
+# en: Festivus
+24426917063913528	Ёлочный
+
+# Shader/Crimson
+# en: Crimson
+24426917063913529	Багровый
+
+# Shader/Vicious
+# en: Vicious
+24426917063913530	Свирепый
+
+# Shader/Elite Earth
+# en: Elite Earth
+24426917063913531	Элитная земля
+
+# Shader/Elite Fire
+# en: Elite Fire
+24426917063913532	Элитный огонь
+
+# Shader/Elite Water
+# en: Elite Water
+24426917063913533	Элитная вода
+
+# Shader/Photon
+# en: Photon
+24426917063913534	Фотон
+
+# Shader/Serene
+# en: Serene
+24426917063913535	Безмятежность
+
+# Shader/Yellow
+# en: Yellow
+24426917063913536	Жёлтый
+
+# Shader/Asgard
+# en: Asgard
+24426917063913537	Асгард
+
+# Shader/Carp Magic
+# en: Carp Magic
+24426917063913538	Магия карпа
+
+# Shader/Frost
+# en: Frost
+24426917063913539	Иней
+
+# Shader/Mellow
+# en: Mellow
+24426917063913540	Мягкий
+
+# Shader/Plush
+# en: Plush
+24426917063913541	Плюш
+
+# Shader/Red Dragon
+# en: Red Dragon
+24426917063913542	Красный дракон
+
+# Shader/Royale
+# en: Royale
+24426917063913543	Королевский
+
+# Shader/Rustic
+# en: Rustic
+24426917063913544	Деревенский
+
+# Shader/Vibe
+# en: Vibe
+24426917063913545	Вайб
+
+# Shader/Shade
+# en: Shade
+24426917063913546	Тень
+
+# Shader/Vintage
+# en: Vintage
+24426917063913547	Винтаж
+
+# Shader/Spooky
+# en: Spooky
+24426917063913548	Жуть
+
+# Shader/Ancient
+# en: Ancient
+24426917063913549	Древний
+
+# Shader/Crusader
+# en: Crusader
+24426917063913550	Крестоносец
+
+# Shader/Godray
+# en: Godray
+24426917063913551	Божественный луч
+
+# Shader/Night Stalker
+# en: Night Stalker
+24426917063913552	Ночной охотник
+
+# Shader/Tempest
+# en: Tempest
+24426917063913553	Буря
+
+# Shader/Thermal
+# en: Thermal
+24426917063913554	Тепловизор
+
+# Shader/Aurora
+# en: Aurora
+24426917063913555	Аврора
+
+# Shader/Cosmic
+# en: Cosmic
+24426917063913556	Космос
+
+# Shader/Old Guard
+# en: Old Guard
+24426917063913557	Старая гвардия
+
+# Shader/Virtual
+# en: Virtual
+24426917063913558	Виртуал
+
+# Shader/Jolt
+# en: Jolt
+24426917063913559	Разряд
+
+# Shader/Elite Air
+# en: Elite Air
+24426917063913560	Элитный воздух
+
+# Shader/Jade
+# en: Jade
+24426917063913561	Нефрит
+
+# Shader/Naturalist
+# en: Naturalist
+24426917063913562	Натуралист
+
+# Shader/Poison Ivy
+# en: Poison Ivy
+24426917063913563	Ядовитый плющ
+
+# Shader/Elite Air (b)
+# en: Elite Air (b)
+24426917063913564	Элитный воздух (b)
+
+# Shader/Elite Earth (b)
+# en: Elite Earth (b)
+24426917063913565	Элитная земля (b)
+
+# Shader/Elite Fire (b)
+# en: Elite Fire (b)
+24426917063913566	Элитный огонь (b)
+
+# Shader/Elite Water (b)
+# en: Elite Water (b)
+24426917063913567	Элитная вода (b)
+
+# Shader/Horizon
+# en: Horizon
+24426917063913568	Горизонт
+
+# Shader/Black Cat
+# en: Black Cat
+24426917063913569	Чёрный кот
+
+# Shader/Hypnotic
+# en: Hypnotic
+24426917063913570	Гипноз
+
+# Shader/Inversion
+# en: Inversion
+24426917063913571	Инверсия
+
+# Shader/Justice
+# en: Justice
+24426917063913572	Правосудие
+
+# Shader/Maximal
+# en: Maximal
+24426917063913573	Максимум
+
+# Shader/Oldschool
+# en: Oldschool
+24426917063913574	Олдскул
+
+# Shader/Prestige
+# en: Prestige
+24426917063913575	Престиж
+
+# Shader/Speedster
+# en: Speedster
+24426917063913576	Спидстер
+
+# Shader/Tempered
+# en: Tempered
+24426917063913577	Закалённый
+
+# Shader/Red Moon
+# en: Red Moon
+24999855069011968	Красная луна
+
+# Shader/Twilight
+# en: Twilight
+25005684702781440	Сумерки
+
+# Shader/Tundra
+# en: Tundra
+25009982077607936	Тундра
+
+# Shader/Ocean Breeze
+# en: Ocean Breeze
+25010978476466176	Океанский бриз
+
+# Shader/Lemon Lime
+# en: Lemon Lime
+25011711808577536	Лимон-лайм
+
+# Shader/Solitude
+# en: Solitude
+25013243195105280	Уединение
+
+# Shader/Lavender
+# en: Lavender
+25095196187127808	Лаванда
+
+# Shader/CapClimb
+# en: CapClimb
+44272510326108160	CapClimb
+
+# Shader/Air Bravery
+# en: Air Bravery
+44610556179345408	Отвага воздуха
+
+# Shader/Earth Noble
+# en: Earth Noble
+44610556250648576	Благородство земли
+
+# Shader/Fire Fury
+# en: Fire Fury
+44610556271620096	Ярость огня
+
+# Shader/Rainbow
+# en: Rainbow
+44610556288397312	Радуга
+
+# Shader/Retrograde
+# en: Retrograde
+44610556305174528	Ретроград
+
+# Shader/Water Calm
+# en: Water Calm
+44610556317757440	Спокойствие воды
+
+# Shader/Aura
+# en: Aura
+52606751556333568	Аура
+
+# Shader/Critical
+# en: Critical
+52606751577305088	Критический
+
+# Shader/Mint
+# en: Mint
+52606751598276608	Мята
+
+# Shader/Psyche
+# en: Psyche
+52606751610859520	Психо
+
+# Shader/Razor's Edge
+# en: Razor's Edge
+52606751619248128	Лезвие бритвы
+
+# Shader/Regent
+# en: Regent
+52606751640219648	Регент
+
+# Shader/Tapedeck
+# en: Tapedeck
+52606751652802560	Кассетник
+
+# Shader/Valor
+# en: Valor
+52606751661191168	Доблесть
+
+# Shader/Void
+# en: Void
+52606751677968384	Бездна
+
+# Shader/Captain
+# en: Captain
+60207409058902016	Капитан
+
+# Shader/United
+# en: United
+60207409121816576	Единство
+
+# Shader/Buster 2077
+# en: Buster 2077
+62737806272016384	Бастер 2077
+
+# Shader/Grand Master
+# en: Grand Master
+67458094872178688	Грандмастер
+
+# Shader/Mr Nothing
+# en: Mr Nothing
+67458156843020288	Мистер Никто
+
+# Shader/Blizzard
+# en: Blizzard
+110307866573631488	Буран
+
+# Shader/Blood
+# en: Blood
+110307866619768832	Кровь
+
+# Shader/Blood (b)
+# en: Blood (b)
+110307866632351744	Кровь (b)
+
+# Shader/Coal
+# en: Coal
+110307866649128960	Уголь
+
+# Shader/CornosGG
+# en: CornosGG
+110307866661711872	CornosGG
+
+# Shader/Eggnog
+# en: Eggnog
+110307866674294784	Гоголь-моголь
+
+# Shader/Geko
+# en: Geko
+110307866691072000	Geko
+
+# Shader/Lava
+# en: Lava
+110307866699460608	Лава
+
+# Shader/Metal
+# en: Metal
+110307866716237824	Металл
+
+# Shader/Plant
+# en: Plant
+110307866724626432	Растение
+
+# Shader/Ugly Sweater
+# en: Ugly Sweater
+110307866741403648	Свитер с оленями
+
+# Shader/Spirit
+# en: Spirit
+113155032679964672	Дух
+
+# Shader/Spirit Ascended
+# en: Spirit Ascended
+113462210341416960	Вознесённый дух
+
+# Shader/Spirit Ethereal
+# en: Spirit Ethereal
+113464986391851008	Эфирный дух
+
+# Shader/Corvbean
+# en: Corvbean
+113470269914656768	Corvbean
+
+# Shader/Dragonrydz
+# en: Dragonrydz
+113470269931433984	Dragonrydz
+
+# Shader/Storm
+# en: Storm
+113470269956599808	Шторм
+
+# Shader/Explosion
+# en: Explosion
+125441148738957312	Взрыв
+
+# Shader/Lightning
+# en: Lightning
+125441148755734528	Молния
+
+# Shader/Alive
+# en: Alive
+146055529705074688	Живой
+
+# Shader/Elk
+# en: Elk
+146055529742823424	Лось
+
+# Shader/SSDU
+# en: SSDU
+146055529755406336	SSDU
+
+# Shader/1 Year
+# en: 1 Year
+159119540206006272	1 год
+
+# Shader/Manny
+# en: Manny
+181615359702167552	Мэнни
+
+# Shader/Soap
+# en: Soa.p
+194650355023048704	Soa.p
+
+# Shader/Valhalla
+# en: Valhalla
+200051010324180992	Вальхалла

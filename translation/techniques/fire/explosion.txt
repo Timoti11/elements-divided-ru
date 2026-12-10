@@ -1,0 +1,60 @@
+# Огонь → Взрыв
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Explosion Beam
+# en: Explosive Beam
+90692534963453952	Взрывной луч
+
+# Explosion Beam Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging. Once fully charged, push your right hand forwards while still <color=#F8EE50>holding Trigger</color> to fire an explosive beam.
+90692607726239744	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку. Когда заряд наберётся полностью, вытяни правую руку вперёд, <color=#F8EE50>не отпуская Курка</color>, — выстрелит взрывной луч.
+
+# Hand ExplosionBeam
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging. Once fully charged, push your right hand forwards while still <color=#F8EE50>holding Fist</color> to fire an explosive beam.
+128382734287945768	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку. Когда заряд наберётся полностью, вытяни правую руку вперёд, <color=#F8EE50>не разжимая Кулака</color>, — выстрелит взрывной луч.
+
+# Explosion Blast Hands
+# en: Blast Hands
+90692618300080128	Взрывные руки
+
+# Explosion Blast Hands Desc
+# en: With your hands far apart, <color=#F8EE50>hold both Triggers</color> to prepare to blast. Punch in any direction while still <color=#F8EE50>holding Trigger</color> to launch an explosion in that direction.
+90692620422397952	Широко разведи руки и <color=#F8EE50>зажми оба Курка</color>, чтобы приготовиться. Затем бей в любую сторону, <color=#F8EE50>не отпуская Курка</color>, — туда ударит взрыв.
+
+# Hand ExplosionBlastHands
+# en: With your hands far apart, <color=#F8EE50>hold both Fists</color> to prepare to blast. Punch in any direction while still <color=#F8EE50>holding Fist</color> to launch an explosion in that direction.
+128382734287945769	Широко разведи руки и <color=#F8EE50>сожми оба Кулака</color>, чтобы приготовиться. Затем бей в любую сторону, <color=#F8EE50>не разжимая Кулака</color>, — туда ударит взрыв.
+
+# Explosion Bow
+# en: Explosive Bow
+90692624197271552	Взрывной лук
+
+# Explosion Bow Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then pull your right hand back to summon a bow and arrow. <color=#F8EE50>Release Trigger</color> on your right hand to shoot the arrow. Charging to max heat will shoot three arrows at once.
+90692626252480512	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем отведи правую руку назад, будто натягиваешь тетиву, — появится лук. <color=#F8EE50>Отпусти Курок</color> на правой руке, чтобы выстрелить. Если раскалить лук до предела, вылетят сразу три стрелы.
+
+# Hand ExplosionBow
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then pull your right hand back to summon a bow and arrow. <color=#F8EE50>Release Fist</color> on your right hand to shoot the arrow. Charging to max heat will shoot three arrows at once.
+128382734287945770	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем отведи правую руку назад, будто натягиваешь тетиву, — появится лук. <color=#F8EE50>Разожми Кулак</color> на правой руке, чтобы выстрелить. Если раскалить лук до предела, вылетят сразу три стрелы.
+
+# Explosive Nova
+# en: Explosive Nova
+203948576129304974	Взрывная нова
+
+# Explosive Nova Short Desc
+# en: Fire a nova that shatters into explosive shards on impact.
+203948576129304976	Выпусти нову, которая при ударе разлетается на взрывные осколки.
+
+# Explosive Nova Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and aim forward. Fire an explosive nova that bursts into shards on impact; each shard explodes when it hits.
+203948576129304975	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и прицелься вперёд. Взрывная нова разлетится при ударе на осколки, и каждый из них взорвётся.
+
+# Explosive Nova Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim forward. The nova bursts into shards that explode on contact.
+203948576129304977	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься вперёд. Нова разлетится на осколки, и каждый из них взорвётся.
+
+# Hand FireExplosiveNova
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim forward. Charge, then fire an explosive nova.
+203948576129304978	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься вперёд. Нова зарядится и выстрелит.

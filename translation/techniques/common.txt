@@ -1,0 +1,116 @@
+# Общие тексты про стихии, подстихии и приёмы
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Unlocks At Level #
+# en: Unlocks at level {0}:
+1431468874579968	Открывается на уровне {0}:
+
+# Element
+# en: Element
+1432596957806592	Стихия
+
+# Earth
+# en: Earth
+1432708220108800	Земля
+
+# Water
+# en: Water
+1432730911293440	Вода
+
+# Fire
+# en: Fire
+1432755980648448	Огонь
+
+# Air
+# en: Air
+1432772581703680	Воздух
+
+# Techniques UI/Prefab Mode in Context/Techniques UI/Canvas/Background/Title Text
+# en: Elemental Configuration
+1440622381023232	Настройка стихий
+
+# Techniques UI/Prefab Mode in Context/Techniques UI/Canvas/Background/Techniques/Title Text
+# en: Techniques
+1442652147335168	Техники
+
+# Wrong Element
+# en: Wrong Element
+1443220408418304	Не та стихия
+
+# Unlocks at total level #
+# en: Unlocks at total level {0}
+1443714304491520	Открывается на общем уровне {0}
+
+# Max Techniques Equipped
+# en: Max Techniques Equipped
+1455253325529088	Достигнут лимит техник
+
+# Techniques UI/Prefab Mode in Context/Techniques UI/Canvas/Background/Ultimate/Title Text
+# en: Ultimate
+1501960981626880	Ульта
+
+# Unlocks at element level #
+# en: Unlocks at element level {0}
+1502125180239872	Открывается на уровне стихии {0}
+
+# Equipped
+# en: Equipped
+1508131767500800	Экипировано
+
+# Techniques UI/Prefab Mode in Context/Techniques UI/Canvas/Background/Ultimate/Equip Button/Text
+# en: Equip
+1510063454208000	Экипировать
+
+# Techniques UI/Prefab Mode in Context/Techniques UI/Canvas/Background/Ultimate/Unequip Button/Text
+# en: Unequip
+1510094630469632	Снять
+
+# Subelement
+# en: Subelement:
+47550370386112512	Подстихия:
+
+# Subelement/EarthLava
+# en: Lava
+47557837958508544	Лава
+
+# Subelement/WaterBlood
+# en: Blood
+50402069501014016	Кровь
+
+# Subelement/FireLightning
+# en: Lightning
+55504362453954560	Молния
+
+# Subelement/AirSpirit
+# en: Spirit
+60891551962591232	Дух
+
+# Ultimates
+# en: Ultimates
+70025369159647232	Ульты
+
+# Techniques
+# en: Techniques
+70694669109346304	Техники
+
+# Subelement/AirStorm
+# en: Storm
+75778107697360896	Шторм
+
+# Subelement/EarthMetal
+# en: Metal
+75778503719350272	Металл
+
+# Subelement/FireExplosion
+# en: Explosion
+75778815721041920	Взрыв
+
+# Subelement/WaterPlants
+# en: Plants
+75779144357343232	Растения
+
+# Subelements Desc
+# en: Equip this subelement to unlock a new set of moves!
+98647571161333760	Экипируй эту подстихию, чтобы открыть новый набор приёмов!

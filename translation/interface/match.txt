@@ -1,0 +1,571 @@
+# Матчи: лобби, режимы, правила своих матчей, карты, регионы, итоги
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Modes Layout/Free Button/Text (TMP)
+# en: Free for all
+1514910400299008	Каждый сам за себя
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Modes Layout/Teams Button/Text (TMP)
+# en: Teams
+1514920877670400	Команды
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Modes Layout/Coop Button/Text (TMP)
+# en: Co-op
+1514932965654528	Кооператив
+
+# Team
+# en: Team
+1515271919943680	Команда
+
+# Lobby
+# en: Lobby
+1515651957440512	Лобби
+
+# Ready
+# en: Ready
+1516004820041728	Готов
+
+# Not Ready
+# en: Not Ready
+1516024197726208	Не готов
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Start Hosting Panel/Start Hosting/Text (TMP)
+# en: Start Hosting
+1517859193143296	Создать лобби
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Options Text
+# en: Only the host can change options
+1518394356973568	Менять настройки может только хост
+
+# Game starting
+# en: Game starting in
+1525978157727744	Игра начнётся через
+
+# Play UI/Prefab Mode in Context/Play UI
+# en: Random
+1527583296897024	Случайная
+
+# Play UI/Prefab Mode in Context/Play UI 1
+# en: Quadrants
+1527591211548672	Квадранты
+
+# Play UI/Prefab Mode in Context/Play UI 2
+# en: Chessboard
+1527594474717184	Шахматная доска
+
+# Play UI/Prefab Mode in Context/Play UI 3
+# en: Desert Tower
+1527597205209088	Башня в пустыне
+
+# Play UI/Prefab Mode in Context/Play UI 4
+# en: Gladiators
+1527601051385856	Гладиаторы
+
+# Play UI/Prefab Mode in Context/Play UI 5
+# en: Shogun
+1527604423606272	Сёгун
+
+# Play UI/Prefab Mode in Context/Play UI 6
+# en: Construction Site
+1527607829381120	Стройка
+
+# Play UI/Prefab Mode in Context/Play UI 7
+# en: Village
+1527614343135232	Деревня
+
+# Play UI/Prefab Mode in Context/Play UI 8
+# en: Bridge Brawl
+1527617287536640	Драка на мосту
+
+# Play UI/Prefab Mode in Context/Play UI 9
+# en: Space Rings
+1527620705894400	Космические кольца
+
+# Play UI/Prefab Mode in Context/Play UI 10
+# en: Drifters
+1527625395126272	Дрифтеры
+
+# Play UI/Prefab Mode in Context/Play UI 11
+# en: Octagon
+1527628729597952	Октагон
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Settings Layout/Map Setting/Label Text
+# en: Map
+1528858235289600	Карта
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Settings Layout/Mode Setting/Label Text
+# en: Game mode
+1529004167708672	Режим игры
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Settings Layout/Custom Button/Label Text
+# en: Custom Settings
+1529022521982976	Свои настройки
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Settings Layout/Custom Button/Button (3)/Text (TMP)
+# en: Edit
+1529036749062144	Изменить
+
+# Play UI/Prefab Mode in Context/Play UI 12
+# en: The last person standing wins the round. Win two rounds to win the whole match!
+1530193198366720	Раунд выигрывает последний выживший. Выиграй два раунда, чтобы победить в матче!
+
+# Play UI/Prefab Mode in Context/Play UI 13
+# en: Everyone has three lives. The last person alive wins the match!
+1530198525132800	У каждого три жизни. Матч выигрывает последний выживший!
+
+# Play UI/Prefab Mode in Context/Play UI 14
+# en: Every knockout gives you 1 point. After 3 minutes, the person with the most points wins!
+1530201851215872	Каждый нокаут даёт 1 очко. Через 3 минуты побеждает тот, у кого больше очков!
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Left Panel/Spectators/Spectate Title/Layout/Text
+# en: Spectators
+1536994992111616	Зрители
+
+# Match Tie
+# en: Match ended in a tie!
+1537601937260544	Матч закончился вничью!
+
+# Player Wins Match
+# en: wins the match!
+1537652549926912	побеждает в матче!
+
+# Round Tie
+# en: Round ended in a tie!
+1538001562157056	Раунд закончился вничью!
+
+# Player Wins Round
+# en: wins the round!
+1538056515928064	побеждает в раунде!
+
+# Round
+# en: Round
+1538106897907712	Раунд
+
+# Cleared
+# en: cleared
+1545614085505024	пройдено
+
+# AI Wave Objective/AI Wave Objective/Defeat/Text (TMP)
+# en: Defeat!
+1550360573820928	Поражение!
+
+# AI Wave Objective/AI Wave Objective/Victory/Text (TMP)
+# en: Victory!
+1550374415024128	Победа!
+
+# Rounds
+# en: Rounds
+2225275023048704	Раунды
+
+# Stock
+# en: Stock
+2225343381815296	Жизни
+
+# Time
+# en: Time
+2225361396350976	На время
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Settings Layout Coop/Mission Setting/Label Text
+# en: Mission
+2248641167671296	Миссия
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas/Right Panel/Settings Layout Coop/Difficulty Setting/Label Text
+# en: Difficulty
+2248760113938432	Сложность
+
+# Starting
+# en: Starting
+7316921100189696	Запуск
+
+# Connecting
+# en: Connecting
+7372787866320896	Подключение
+
+# Reconnecting
+# en: Reconnecting
+7372814923776000	Переподключение
+
+# Wave # Cleared
+# en: Wave {0} cleared!
+7379384118198272	Волна {0} пройдена!
+
+# Wave #
+# en: Wave {0}
+7379614196744192	Волна {0}
+
+# Team #
+# en: Team {0}
+7381407597248512	Команда {0}
+
+# Time Objective/Time Objective/Match Starting/Text (TMP)
+# en: Match starting!
+7408350149394432	Матч начинается!
+
+# Time Objective/Time Objective/Match Over/Text (TMP)
+# en: Match over!
+7408366880473088	Матч окончен!
+
+# Finding best region...
+# en: Finding best region...
+17484441988419584	Поиск лучшего региона...
+
+# Asia
+# en: Asia
+17484783840972800	Азия
+
+# Australia
+# en: Australia
+17484795484360704	Австралия
+
+# Canada, East
+# en: Canada, East
+17484830947201024	Канада, восток
+
+# Mode
+# en: Mode
+17484834859827200	Режим
+
+# Chinese Mainland
+# en: Chinese Mainland
+17484839805571072	Материковый Китай
+
+# Europe
+# en: Europe
+17484879030702080	Европа
+
+# Hong Kong
+# en: Hong Kong
+17484895606591488	Гонконг
+
+# India
+# en: India
+17484919325380608	Индия
+
+# Japan
+# en: Japan
+17484943920779264	Япония
+
+# South Africa
+# en: South Africa
+17484993782665216	ЮАР
+
+# South America
+# en: South America
+17485016226385920	Южная Америка
+
+# South Korea
+# en: South Korea
+17485024417861632	Южная Корея
+
+# Turkey
+# en: Turkey
+17485043271258112	Турция
+
+# United Arab Emirates
+# en: United Arab Emirates
+17485059243167744	ОАЭ
+
+# USA, East
+# en: USA, East
+17485081753997312	США, восток
+
+# USA, West
+# en: USA, West
+17485228583997440	США, запад
+
+# USA, South Central
+# en: USA, South Central
+17485268408913920	США, юг
+
+# Region
+# en: Region
+17489279908368384	Регион
+
+# Teams Rounds Desc
+# en: The first team to win {0} round(s) wins the match!
+17495358393729024	Побеждает команда, которая первой выиграет раундов: {0}!
+
+# Teams Stock Desc
+# en: Everyone has {0} lives. The last team standing wins the match!
+17495429176803328	У каждого жизней: {0}. Матч выигрывает последняя уцелевшая команда!
+
+# Teams Time Desc
+# en: The team with the most eliminations when time runs out wins!
+17495564933840896	Побеждает команда, у которой больше всего устранений к концу времени!
+
+# FFA Rounds Desc
+# en: The first player to win {0} rounds wins the match!
+17495594285580288	Побеждает игрок, который первым выиграет раундов: {0}!
+
+# FFA Stock Desc
+# en: Everyone has {0} lives. The last player standing wins the match!
+17495826473861120	У каждого жизней: {0}. Матч выигрывает последний уцелевший игрок!
+
+# FFA Time Desc
+# en: The player with the most eliminations when time runs out wins!
+17495878944604160	Побеждает игрок, у которого больше всего устранений к концу времени!
+
+# Pre Post Match UI/Canvas (Environment)/Pre Post Match UI/Content/Victory Text
+# en: Victory
+19247003343437824	Победа
+
+# Pre Post Match UI/Canvas (Environment)/Pre Post Match UI/Content/Defeat Text
+# en: Defeat
+19247024533061632	Поражение
+
+# Pre Post Match UI/Canvas (Environment)/Pre Post Match UI/Content/Tie Text
+# en: Tie
+19247043151577088	Ничья
+
+# Pre Post Match UI/Canvas (Environment)/Pre Post Match UI/Content/Players In Lobby Text
+# en: Players In Lobby
+19247612343795712	Игроки в лобби
+
+# Player joined lobby
+# en: {0} joined lobby
+24334791097106432	{0} входит в лобби
+
+# Player left lobby
+# en: {0} left lobby
+24335517244375040	{0} покидает лобби
+
+# Player is ready
+# en: {0} is <color="green">ready</color>
+24335597473021952	{0} — <color="green">готов</color>
+
+# Match starts in
+# en: Match starts in 10 seconds!
+24335684890705920	Матч начнётся через 10 секунд!
+
+# Pre Post Match UI/Canvas (Environment)/Pre Post Match UI/Content/Game Starts In Text
+# en: Game Starts In
+24945330928140288	Игра начнётся через
+
+# Pre Post Match UI/Canvas (Environment)/Pre Post Match UI/Content/Returning to Hub World In Text
+# en: Returning to Hub World In
+25508687628386304	Возврат в лобби через
+
+# Play UI/Prefab Mode in Context/Play UI/Canvas (Always Visible)/Canvas (Screensaver)/Screensaver/Text (TMP)
+# en: Play
+25781779109953536	Играть
+
+# Control Point
+# en: Control Point
+41075189752446976	Контрольная точка
+
+# Damage Zone
+# en: Damage Zone
+41075218483429376	Зона урона
+
+# Number of Stocks
+# en: Number of Stocks
+41075436109086720	Число жизней
+
+# Time (Minutes)
+# en: Time (Minutes)
+41625902014447616	Время (минуты)
+
+# Rounds To Win
+# en: Rounds To Win
+41638219737382912	Нужно побед
+
+# Max Players
+# en: Max Players
+41653060816519168	Макс. игроков
+
+# Challenge
+# en: Challenge
+42134825213980672	Испытание
+
+# Stage Hazards
+# en: Stage Hazards
+42178319869198336	Опасности арены
+
+# Knockback Multiplier
+# en: Knockback Multiplier
+47080583478034432	Отбрасывание
+
+# Play UI/Play UI/Canvas (Always Visible)/Canvas/Right Panel/Settings Layout Coop/Custom Button/Highest Difficulty Title Text
+# en: Highest Difficulty:
+50045844233568256	Макс. сложность:
+
+# Powerups
+# en: Powerups
+51923829777678336	Усиления
+
+# Knockout
+# en: Knockout
+54418416253452288	Нокаут
+
+# Knockout Teams Desc
+# en: Everyone has {0} lives. The last team standing wins the match! The only way to get knockouts is to hit players off the map!
+54418589230743552	У каждого жизней: {0}. Матч выигрывает последняя уцелевшая команда! Нокаут засчитывается, только если выбить игрока с карты!
+
+# Knockout FFA Desc
+# en: Everyone has {0} lives. The last player standing wins the match! The only way to get knockouts is to hit players off the map!
+54419334080413696	У каждого жизней: {0}. Матч выигрывает последний уцелевший игрок! Нокаут засчитывается, только если выбить игрока с карты!
+
+# Play UI/Play UI
+# en: No health bars! The only way to get a knockout is to hit players off the stage. The more damage taken, the greater the knockback!
+54774141802692608	Полосок здоровья нет! Нокаут засчитывается, только если выбить игрока с арены. Чем больше урона он получил, тем дальше улетает!
+
+# Play UI/Play UI/Canvas (Always Visible)/Canvas/Left Panel/Not Enough Players Warning
+# en: Not enough players to start match
+64891528124219392	Недостаточно игроков для начала матча
+
+# Health Powerup
+# en: Health Powerup
+69971945089056768	Усиление здоровья
+
+# Ultimate Powerup
+# en: Ultimate Powerup
+69972212157169664	Усиление ульты
+
+# Speed Powerup
+# en: Speed Powerup
+69972232365326336	Усиление скорости
+
+# Damage Powerup
+# en: Damage Powerup
+69972248416927744	Усиление урона
+
+# Blocking
+# en: Blocking
+70025539519692800	Блок
+
+# Perfect Blocking
+# en: Perfect Blocking
+70025557307736064	Идеальный блок
+
+# Health Multiplier
+# en: Health Multiplier
+70025618435522560	Здоровье
+
+# Damage Multiplier
+# en: Damage Multiplier
+70025642238197760	Урон
+
+# Exhaustion Multiplier
+# en: Exhaustion Multiplier
+70029706640408576	Усталость
+
+# Dashing
+# en: Dashing
+74625378115043328	Рывки
+
+# Speed Multiplier
+# en: Speed Multiplier
+84103298063712256	Скорость
+
+# Off Map Damage
+# en: Off Map Damage
+90276993274658816	Урон вне карты
+
+# Play UI/Prefab Mode in Context/Play UI 15
+# en: Ancient Egypt
+101122200736022528	Древний Египет
+
+# Play UI/Prefab Mode in Context/Play UI 16
+# en: Sci-fi City
+101122205622386688	Город будущего
+
+# Play UI/Prefab Mode in Context/Play UI 17
+# en: One player will be randomly chosen to wield all four elements at the same time with boosted stats! All other players must work together to bring them down!
+101122213495095296	Случайный игрок получит все четыре стихии сразу и усиленные характеристики! Остальные должны объединиться, чтобы его одолеть!
+
+# Portal Mayhem
+# en: Portal Mayhem
+101126337804550144	Портальный хаос
+
+# Tori Shrine
+# en: Tori Shrine
+101126344033091584	Храм тории
+
+# CaptureTheFlag
+# en: Capture the Flag
+119273907294748672	Захват флага
+
+# Play UI/Play UI 1
+# en: Players are split into two teams, capture the other teams flag from their base and return it to yours to win!
+119274365048504320	Игроки делятся на две команды. Захвати флаг чужой команды на её базе и принеси на свою, чтобы победить!
+
+# Hub World
+# en: Hub World
+119274545344856064	Лобби
+
+# Play UI/Play UI 1
+# en: Coliseum
+120673365366587392	Колизей
+
+# Play UI/Play UI 2
+# en: Fortune Spin
+120673369770606592	Колесо фортуны
+
+# Parking Lot
+# en: Parking Lot
+166995942028206080	Парковка
+
+# Da Beach
+167995942028206080	Пляж
+
+# Play UI/Play UI 3
+# en: Da Beach
+176155329208696832	Пляж
+
+# Searching For Opponent
+# en: Searching For Opponent...
+193203407639986176	Поиск соперника...
+
+# Rating
+# en: Rating
+193204337848532992	Рейтинг
+
+# 1 Vote
+# en: 1 Vote
+193204434783092736	1 голос
+
+# Votes
+# en: {0} Votes
+193204451153461248	Голосов: {0}
+
+# OneVOne
+# en: 1v1
+201992702148395008	1 на 1
+
+# Round Robin
+# en: Round-robin
+204435921373151232	Круговой турнир
+
+# Matchups
+# en: Matchups
+204435970375204864	Пары
+
+# Board Number
+# en: Board {0}
+204437486817427456	Площадка {0}
+
+# Play UI/Play UI 4
+# en: 1v1s on separate stages. 2 stocks, 4 minute timer before overtime damage.
+204786177579335680	Дуэли 1 на 1 на отдельных аренах. 2 жизни, через 4 минуты начинается овертайм с уроном.
+
+# Play/Missions
+# en: Missions
+300000000000000101	Миссии
+
+# Play/Campaign
+# en: Campaign
+300000000000000102	Кампания
+
+# Play/Player Versus Players
+# en: Player vs. player
+300000000000000103	PvP
+
+# Play/Cooperative
+# en: Cooperative
+300000000000000104	Кооператив
+
+# Play/Back
+# en: Back
+300000000000000105	Назад

@@ -1,0 +1,280 @@
+# Воздух
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Air Ball
+# en: Air Ball
+1253058382577664	Воздушное ядро
+
+# Air Ball Short Desc
+# en: An air sphere that can be thrown and explodes upon contact.
+5593805860814848	Ядро из воздуха, которое можно метнуть. Взрывается при контакте.
+
+# Air Ball Desc
+# en: Summon an air shield. Pull your hands together, then push and release\n air ball toward your target. Air ball explodes on contact.
+1253073469489152	Призови воздушный щит и сведи ладони вместе. Затем толкни ядро к цели и отпусти. При попадании оно взрывается.
+
+# Hand AirBall
+# en: Summon an air shield. Pull your hands together, then push and release\n air ball toward your target. Air ball explodes on contact.
+128382734266974208	Призови воздушный щит и сведи ладони вместе. Затем толкни ядро к цели и отпусти. При попадании оно взрывается.
+
+# Air Blast
+# en: Air Blast
+1253230734917632	Воздушный взрыв
+
+# Air Blast Short Desc
+# en: A directed blast of air that can also propel you.
+5594460717498368	Направленный взрыв воздуха, который может ещё и отбросить тебя.
+
+# Air Blast Desc
+# en: Summon an air shield, then push your hands forward to release a blast.\n This move can also propel you when the shield is at full size.
+1253280613580800	Призови воздушный щит и резко выброси руки вперёд — вырвется воздушный взрыв. Если щит развёрнут полностью, взрыв заодно оттолкнёт и тебя.
+
+# Hand AirBlast
+# en: Summon an air shield, then push your hands forward to release a blast.\n This move can also propel you when the shield is at full size.
+128382734287945728	Призови воздушный щит и резко выброси руки вперёд — вырвется воздушный взрыв. Если щит развёрнут полностью, взрыв заодно оттолкнёт и тебя.
+
+# Air Bolt
+# en: Air Bolt
+1253456744988672	Воздушный заряд
+
+# Air Bolt Short Desc
+# en: Hurl a gust of air toward your enemy!
+5594669803552768	Швырни порыв воздуха во врага!
+
+# Air Bolt Desc
+# en: Hold <color=#F8EE50>Trigger</color> to summon an air bolt, spin it\n around to charge it up.
+1253477984944128	Зажми <color=#F8EE50>Курок</color>, чтобы призвать воздушный заряд, и раскрути его, чтобы зарядить.
+
+# Hand AirBolt
+# en: Hold <color=#F8EE50>Fist</color> to summon an air bolt, spin it\n around to charge it up.
+128382734287945729	Сожми <color=#F8EE50>Кулак</color>, чтобы призвать воздушный заряд. Раскручивай его, чтобы зарядить.
+
+# Air Drill
+# en: Air Drill
+1253573917065216	Воздушный бур
+
+# Air Drill Short Desc
+# en: Transform an air ball into an air drill. Use for melee or as\n a projectile.
+5594757594529792	Преврати воздушное ядро в воздушный бур. Бей им вблизи или метай как снаряд.
+
+# Air Drill Desc
+# en: Summon an air shield then pull both hands close together to make an air ball. Press <color=#F8EE50>Grip</color> to turn it into an air drill.\n The drill can be used as a melee weapon or a thrown projectile.
+1253592766267392	Призови воздушный щит и сведи ладони почти вплотную — получится воздушное ядро. Нажми <color=#F8EE50>Хват</color>, и оно превратится в бур. Буром можно бить вблизи или метнуть его.
+
+# Air Drill Desc Index
+# en: Summon an air shield then pull both hands close together to make an air ball. Press <color=#F8EE50>B</color> to turn it into an air drill.\n The drill can be used as a melee weapon or a thrown projectile.
+22931349636038656	Призови воздушный щит и сведи ладони почти вплотную — получится воздушное ядро. Нажми <color=#F8EE50>B</color>, и оно превратится в бур. Буром можно бить вблизи или метнуть его.
+
+# Hand AirDrill
+# en: Summon an air shield then pull both hands close together to make an air ball. Press <color=#F8EE50>Palm Up</color> to turn it into an air drill.\n The drill can be used as a melee weapon or a thrown projectile.
+128382734287945731	Призови воздушный щит, затем сведи руки близко друг к другу, чтобы создать воздушное ядро. Поверни <color=#F8EE50>Ладонь вверх</color>, чтобы превратить его в воздушный бур. Буром можно бить в ближнем бою или метать его.
+
+# Air Glider
+# en: Air Glider
+1253697971994624	Воздушный планер
+
+# Air Glider Short Desc
+# en: Transform air sword into a glider to traverse the arena quickly.
+5595057650843648	Преврати воздушный меч в планер, чтобы быстро летать по арене.
+
+# Air Glider Desc
+# en: While holding an air sword, move your hands apart to turn it into\n an air glider. Combine with the air sword's vault to move quickly across the\n arena.
+1253759112364032	С воздушным мечом в руках разведи ладони, и меч превратится в планер. После прыжка с мечом на нём удобно быстро пересекать арену.
+
+# Hand AirGlider
+# en: While holding an air sword, move your hands apart to turn it into\n an air glider. Combine with the air sword's vault to move quickly across the\n arena.
+128382734287945732	С воздушным мечом в руках разведи ладони, и меч превратится в планер. После прыжка с мечом на нём удобно быстро пересекать арену.
+
+# Air Shield
+# en: Air Shield
+1253865333112832	Воздушный щит
+
+# Air Shield Short Desc
+# en: Air shield can block attacks or slow your descent when falling.
+5595389931995136	Воздушный щит блокирует атаки и замедляет падение.
+
+# Air Shield Desc
+# en: Hold both <color=#F8EE50>Triggers</color> with hands apart to summon an air shield that can block incoming attacks. It will also slow your descent if you are falling. Throw your hands outward while releasing to release an air explosion around you.
+1253874564775936	Разведи руки в стороны и зажми оба <color=#F8EE50>Курка</color> — появится щит, который блокирует атаки и замедляет падение. Резко раскинь руки, отпуская Курки, и вокруг тебя грянет воздушный взрыв.
+
+# Hand AirShield
+# en: Hold both <color=#F8EE50>Fists</color> with hands apart to summon an air shield that can block incoming attacks. It will also slow your descent if you are falling. Throw your hands outward while releasing to release an air explosion around you.
+128382734287945735	Сожми оба <color=#F8EE50>Кулака</color>, разведя руки, чтобы призвать воздушный щит, который блокирует атаки. Он также замедляет падение. Разжимая, резко разведи руки в стороны, чтобы создать воздушный взрыв вокруг себя.
+
+# Air Slash Trap
+# en: Air Slash Trap
+1253933582827520	Режущая ловушка
+
+# Air Slash Trap Short Desc
+# en: Launch a burst of air that can trap multiple targets while damaging them.
+5595448694194176	Выпусти порыв воздуха, который ловит сразу несколько целей и наносит им урон.
+
+# Air Slash Trap Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at your target. A gust of air will fly in that direction. Anything it hits will be trapped in place and hit with a barrage of slashes.
+1253940704755712	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи на цель. Порыв воздуха пригвоздит к месту всё, во что попадёт, и обрушит на него шквал разрезов.
+
+# Air Slash Trap Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at your target. A gust of air will fly in that direction. Anything it hits will be trapped in place and hit with a barrage of slashes.
+22932391715061760	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи на цель. Порыв воздуха пригвоздит к месту всё, во что попадёт, и обрушит на него шквал разрезов.
+
+# Hand AirSlashTrap
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at your target. A gust of air will fly in that direction. Anything it hits will be trapped in place and hit with a barrage of slashes.
+128382734287945736	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи на цель. Порыв воздуха пригвоздит к месту всё, во что попадёт, и обрушит на него шквал разрезов.
+
+# Air Sword
+# en: Air Sword
+1253988494655488	Воздушный меч
+
+# Air Sword Short Desc
+# en: Summon an air sword that unleashes powerful air slashes.
+5595654496108544	Призови воздушный меч, выпускающий мощные воздушные разрезы.
+
+# Air Sword Desc
+# en: Hold <color=#F8EE50>Trigger</color> on both hands with them close together to summon an air sword. Swing the sword to send out air slashes.
+1253997667598336	Сведи руки вместе и зажми <color=#F8EE50>Курок</color> на обеих — в руках появится воздушный меч. Каждый взмах выпускает воздушный разрез.
+
+# Hand AirSword
+# en: Hold <color=#F8EE50>Fist</color> on both hands with them close together to summon an air sword. Swing the sword to send out air slashes.
+128382734287945737	Сведи руки вместе и сожми <color=#F8EE50>Кулак</color> на обеих — в руках появится воздушный меч. Каждый взмах выпускает воздушный разрез.
+
+# Air Sword Vault
+# en: Air Sword Vault
+1254101602451456	Прыжок с мечом
+
+# Air Sword Vault Short Desc
+# en: Swing the air sword toward the ground and vault into the air!
+5595810088009728	Ударь воздушным мечом в землю и взлети в воздух!
+
+# Air Sword Vault Desc
+# en: Summon an air sword, then swing the sword into the ground to vault into the air.
+1254109445799936	Призови воздушный меч и ударь им в землю, чтобы взмыть в воздух.
+
+# Hand AirSwordVault
+# en: Summon an air sword, then swing the sword into the ground to vault into the air.
+128382734287945738	Призови воздушный меч и ударь им в землю, чтобы взмыть в воздух.
+
+# Air Tornado
+# en: Air Tornado
+1254135156883456	Торнадо
+
+# Air Tornado Short Desc
+# en: Transform air bolt into a tornado that can be thrown.
+5595894565486592	Преврати воздушный заряд в торнадо, которое можно метнуть.
+
+# Air Tornado Desc
+# en: Hold <color=#F8EE50>Trigger</color> to summon an air bolt, then press <color=#F8EE50>Grip</color> to turn it into a tornado that can be thrown. After summoning, grabbing the tornado with <color=#F8EE50>Trigger</color> will increase it's size.
+1254309505712128	Зажми <color=#F8EE50>Курок</color>, чтобы призвать воздушный заряд, затем нажми <color=#F8EE50>Хват</color> — он превратится в торнадо, которое можно метнуть. Если схватить уже призванное торнадо <color=#F8EE50>Курком</color>, оно вырастет.
+
+# Air Tornado Desc Index
+# en: Hold <color=#F8EE50>Trigger</color> to summon an air bolt, then press <color=#F8EE50>B</color> to turn it into a tornado that can be thrown. After summoning, grabbing the tornado with <color=#F8EE50>Trigger</color> will increase it's size.
+22932432081043456	Зажми <color=#F8EE50>Курок</color>, чтобы призвать воздушный заряд, затем нажми <color=#F8EE50>B</color> — он превратится в торнадо, которое можно метнуть. Если схватить уже призванное торнадо <color=#F8EE50>Курком</color>, оно вырастет.
+
+# Hand AirTornado
+# en: Hold <color=#F8EE50>Fist</color> to summon an air bolt, then press <color=#F8EE50>Palm Up</color> to turn it into a tornado that can be thrown. After summoning, grabbing the tornado with <color=#F8EE50>Fist</color> will increase it's size.
+128382734287945739	Сожми <color=#F8EE50>Кулак</color>, чтобы призвать воздушный заряд, затем поверни <color=#F8EE50>Ладонь вверх</color> — он превратится в торнадо, которое можно метнуть. Если схватить уже призванное торнадо <color=#F8EE50>Кулаком</color>, оно вырастет.
+
+# Air Vacuum
+# en: Air Vacuum
+1254533842255872	Воздушный вакуум
+
+# Air Vacuum Short Desc
+# en: Transform air shield into an air vacuum to pick up and throw\n objects. Or opponents.
+5595959338123264	Преврати воздушный щит в вакуум, чтобы поднимать и швырять предметы. Или противников.
+
+# Air Vacuum Desc
+# en: Summon an air shield then press <color=#F8EE50>Grip</color> to turn it into an air vacuum. The vacuum will let you pick up and throw objects or opponents.
+1254643879821312	Призови воздушный щит и нажми <color=#F8EE50>Хват</color> — он превратится в вакуум. Им можно поднимать и швырять предметы и даже противников.
+
+# Air Vacuum Desc Index
+# en: Summon an air shield then press <color=#F8EE50>B</color> to turn it into an air vacuum. The vacuum will let you pick up and throw objects or opponents.
+22932455963410432	Призови воздушный щит и нажми <color=#F8EE50>B</color> — он превратится в вакуум. Им можно поднимать и швырять предметы и даже противников.
+
+# Hand AirVacuum
+# en: Summon an air shield then press <color=#F8EE50>Palm Up</color> to turn it into an air vacuum. The vacuum will let you pick up and throw objects or opponents.
+128382734287945740	Призови воздушный щит и поверни <color=#F8EE50>Ладонь вверх</color> — он превратится в вакуум. Им можно поднимать и швырять предметы и даже противников.
+
+# Air Vortex
+# en: Air Vortex
+1254731704352768	Воздушный вихрь
+
+# Air Vortex Short Desc
+# en: Blast a powerful vortex of air toward your target.
+5596048387391488	Обрушь на цель мощный воздушный вихрь.
+
+# Air Vortex Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at your target. A large vortex of air will blast in the pointed direction.
+1254739455426560	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи на цель — туда ударит мощный воздушный вихрь.
+
+# Air Vortex Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at your target. A large vortex of air will blast in the pointed direction.
+22932481938735104	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи на цель — туда ударит мощный воздушный вихрь.
+
+# Hand AirVortex
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at your target. A large vortex of air will blast in the pointed direction.
+128382734287945741	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи на цель — туда ударит мощный воздушный вихрь.
+
+# Air Bomb
+# en: Air Bomb
+6597230991949824	Воздушная бомба
+
+# Air Bomb Short Desc
+# en: A powerful bomb that draws in enemies before launching them!
+6597250520629248	Мощная бомба, которая притягивает врагов, а потом разбрасывает их!
+
+# Air Bomb Desc
+# en: Create an air ball and hold for a few seconds to charge up an air bomb. Push and release\n air bomb towards your target, it will explode into a trap on contact.
+6597277288677376	Сделай воздушное ядро и подержи его несколько секунд — оно зарядится в бомбу. Толкни её к цели и отпусти: при попадании бомба взорвётся и превратится в ловушку.
+
+# Hand AirBomb
+# en: Create an air ball and hold for a few seconds to charge up an air bomb. Push and release\n air bomb towards your target, it will explode into a trap on contact.
+128382734287945730	Сделай воздушное ядро и подержи его несколько секунд — оно зарядится в бомбу. Толкни её к цели и отпусти: при попадании бомба взорвётся и превратится в ловушку.
+
+# Air Laser
+# en: Air Laser
+6597304027365376	Воздушный лазер
+
+# Air Laser Short Desc
+# en: Create a highly concentrated beam of air!
+6597381517131776	Создай сверхплотный луч воздуха!
+
+# Air Laser Desc
+# en: Create an air bomb, then push one hand forward to begin aiming, laser will fire where you're aiming.
+6597403545616384	Сделай воздушную бомбу и вытяни одну руку вперёд, чтобы прицелиться. Лазер ударит туда, куда целишься.
+
+# Hand AirLaser
+# en: Create an air bomb, then push one hand forward to begin aiming, laser will fire where you're aiming.
+128382734287945734	Сделай воздушную бомбу и вытяни одну руку вперёд, чтобы прицелиться. Лазер ударит туда, куда целишься.
+
+# Air Wheel
+# en: Air Wheel
+6597438492557312	Воздушное колесо
+
+# Air Wheel Short Desc
+# en: A ground-based quick movement mode!
+6597470759337984	Режим быстрого передвижения по земле!
+
+# Air Wheel Desc
+# en: Summon an air sword, then move hands apart, up and down to summon an air wheel. Use your hands and head to turn.
+6597548995690496	Призови воздушный меч и разведи руки — одну вверх, другую вниз. Появится воздушное колесо, им управляешь руками и поворотом головы.
+
+# Hand AirWheel
+# en: Summon an air sword, then move hands apart, up and down to summon an air wheel. Use your hands and head to turn.
+128382734287945742	Призови воздушный меч и разведи руки — одну вверх, другую вниз. Появится воздушное колесо, им управляешь руками и поворотом головы.
+
+# Air Jump
+# en: Air Jump
+6894467143876608	Воздушный прыжок
+
+# Air Jump Short Desc
+# en: Gain a triple jump!
+6894548098138112	Получи тройной прыжок!
+
+# Air Jump Desc
+# en: You can now jump three times in a row before touching the ground. Hold <color="yellow">A</color> on each jump to further increase height.
+6894534798000128	Теперь до приземления можно прыгнуть трижды. Удерживай <color="yellow">A</color> в каждом прыжке, чтобы подлететь выше.
+
+# Hand AirJump
+# en: You can now jump three times in a row before touching the ground. Hold <color="yellow">Right Pointer Finger Up</color> on each jump to further increase height.
+128382734287945733	Теперь можно прыгнуть три раза подряд, не касаясь земли. Держи <color="yellow">правый указательный палец вверх</color> при каждом прыжке, чтобы прыгнуть ещё выше.

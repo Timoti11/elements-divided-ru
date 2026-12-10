@@ -1,0 +1,64 @@
+# Огонь → Молния
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Lightning Punch
+# en: Lightning Punch
+100784889871646720	Удар молнии
+
+# Lightning Punch Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then use one hand to punch forward to launch a lightning punch in that direction.
+100784914286690304	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем ударь одной рукой вперёд — туда сорвётся удар молнии.
+
+# Lightning Orb
+# en: Lightning Orb
+100784922096484352	Шаровая молния
+
+# Lightning Orb Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then push both hands forwards and <color=#F8EE50>release Trigger</color> to create a lightning orb. The orb passes through enemies and bounces off walls.
+100784980330201088	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку. Затем выброси обе руки вперёд и <color=#F8EE50>отпусти Курок</color> — вылетит шаровая молния. Она проходит сквозь врагов и отскакивает от стен.
+
+# Hand LightningOrb
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then push both hands forwards and <color=#F8EE50>release Fist</color> to create a lightning orb. The orb passes through enemies and bounces off walls.
+128382734287945792	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку. Затем выброси обе руки вперёд и <color=#F8EE50>разожми Кулак</color> — вылетит шаровая молния. Она проходит сквозь врагов и отскакивает от стен.
+
+# Lightning Spear
+# en: Lightning Spear
+100785002446766080	Копьё молнии
+
+# Lightning Spear Desc
+# en: While holding a fire bolt, <color=#F8EE50>tap Grip</color> to change it into a lightning spear. Release <color=#F8EE50>Trigger</color> to throw.
+100785025716764672	С огненным зарядом в руке <color=#F8EE50>нажми Хват</color>, и он превратится в копьё молнии. Чтобы метнуть, отпусти <color=#F8EE50>Курок</color>.
+
+# Hand LightningSpear
+# en: While holding a fire bolt, <color=#F8EE50>Flick Palm Up</color> to change it into a lightning spear. Release <color=#F8EE50>Fist</color> to throw.
+128382734287945793	С огненным зарядом в руке <color=#F8EE50>поверни Ладонь вверх</color>, и он превратится в копьё молнии. Чтобы метнуть, разожми <color=#F8EE50>Кулак</color>.
+
+# Lightning Vortex
+# en: Lightning Vortex
+100785046008807424	Вихрь молний
+
+# Lightning Vortex Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then <color=#F8EE50>tap Grip</color> to summon a vortex of lightning in front of you.
+100785068624494592	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем <color=#F8EE50>нажми Хват</color> — перед тобой закрутится вихрь молний.
+
+# Hand LightningVortex
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then <color=#F8EE50>Flick Palm Up</color> to summon a vortex of lightning in front of you.
+128382734292140032	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем <color=#F8EE50>поверни Ладонь вверх</color> — перед тобой закрутится вихрь молний.
+
+# Lightning Swords
+# en: Lightning Swords
+113124411049426944	Мечи молний
+
+# Lightning Swords Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then pull your hands away from each other to summon a lightning sword in each hand.
+113124446403215360	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем разведи руки в стороны — в каждой появится меч молний.
+
+# Hand LightningSwords
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then pull your hands away from each other to summon a lightning sword in each hand.
+128382734287945794	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем разведи руки в стороны — в каждой появится меч молний.
+
+# Hand LightningBlast
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then use one hand to punch forward to launch a lightning punch in that direction.
+128382734287945791	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем ударь одной рукой вперёд — туда сорвётся удар молнии.

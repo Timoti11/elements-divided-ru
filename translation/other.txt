@@ -1,0 +1,32 @@
+# Отладочные и служебные строки, которые игрок почти не видит
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Unlock Everything Cheat
+# en: Unlock Everything Cheat
+3668579606511616	Чит: открыть всё
+
+# Extra Fragments
+# en: Extra Fragments
+5590657070972928	Больше обломков
+
+# (нет ключа)
+# en: Vignette Strength
+9773378081484800	Сила виньетки
+
+# Supporter Pack Cheat
+# en: Supporter Pack Cheat
+52588869900398592	Чит: набор поддержки
+
+# IAP Cheat
+# en: IAP Cheat
+113119354740457472	Чит: покупки
+
+# Start At Final Stage Cheat
+# en: Start At Final Stage Cheat
+220347432327540773	Чит: старт с финального этапа
+
+# 100x Damage Cheat
+# en: 100x Damage Cheat
+220347432327540774	Чит: урон x100

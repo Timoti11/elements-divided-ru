@@ -1,0 +1,88 @@
+# Земля → Лава
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Lava Floor
+# en: Lava Floor
+90286702283112448	Лавовый пол
+
+# Lava Floor Desc
+# en: Hold <color=#F8EE50>Trigger</color> and point the cursor underground to start melting the ground into lava. Other lava moves will also leave pools of lava on the ground where they hit.
+90286927483682816	Опусти курсор под землю и зажми <color=#F8EE50>Курок</color> — земля начнёт плавиться в лаву. Остальные лавовые приёмы тоже оставляют лужи лавы там, куда попадают.
+
+# Hand LavaFloor
+# en: Hold <color=#F8EE50>Fist</color> and point the cursor underground to start melting the ground into lava. Other lava moves will also leave pools of lava on the ground where they hit.
+128382734287945785	Опусти курсор под землю и сожми <color=#F8EE50>Кулак</color> — земля начнёт плавиться в лаву. Остальные лавовые приёмы тоже оставляют лужи лавы там, куда попадают.
+
+# Lava Geyser
+# en: Lava Geyser
+90287344380723200	Лавовый гейзер
+
+# Lava Geyser Desc
+# en: Hold <color=#F8EE50>Trigger</color> and point the cursor underground to start charging a lava geyser. Once the effect becomes molten, lifting up will spray lava upwards as a geyser. Continuing to hold <color=#F8EE50>Trigger</color> after pulling up will spawn a lava stream from the geyser.
+90288911754379264	Опусти курсор под землю и зажми <color=#F8EE50>Курок</color>, чтобы зарядить лавовый гейзер. Когда земля раскалится, потяни руку вверх — ударит фонтан лавы. Продолжай держать <color=#F8EE50>Курок</color> — и из гейзера потечёт поток лавы.
+
+# Lava Rush
+# en: Lava Rush
+90343863080108032	Лавовый натиск
+
+# Lava Rush Desc
+# en: Hold <color=#F8EE50>Trigger</color> to point cursor underground until effect turns molten, release while throwing underground to send a wave of lava and spikes forward.
+90343926984523776	Опусти курсор под землю, зажми <color=#F8EE50>Курок</color> и дождись, пока земля раскалится. Затем сделай замах вдоль земли и отпусти Курок — вперёд побежит волна лавы и шипов.
+
+# Hand LavaRush
+# en: Hold <color=#F8EE50>Fist</color> to point cursor underground until effect turns molten, release while throwing underground to send a wave of lava and spikes forward.
+128382734287945787	Опусти курсор под землю, сожми <color=#F8EE50>Кулак</color> и дождись, пока земля раскалится. Затем сделай замах вдоль земли и разожми Кулак — вперёд побежит волна лавы и шипов.
+
+# Lava Shuriken
+# en: Lava Shuriken
+90402003528105984	Лавовый сюрикен
+
+# Lava Shuriken Desc
+# en: Hold both  <color=#F8EE50>Triggers</color> close together to summon a lava shuriken. It can be thrown as a projectile, and it leaves a pool of lava where it lands.
+90403376248307712	Сведи руки вместе и зажми оба <color=#F8EE50>Курка</color> — появится лавовый сюрикен. Его можно метнуть, и там, где он упадёт, останется лужа лавы.
+
+# Hand LavaShuriken
+# en: Hold both  <color=#F8EE50>Fists</color> close together to summon a lava shuriken. It can be thrown as a projectile, and it leaves a pool of lava where it lands.
+128382734287945788	Сведи руки вместе и сожми оба <color=#F8EE50>Кулака</color> — появится лавовый сюрикен. Его можно метнуть, и там, где он упадёт, останется лужа лавы.
+
+# Lava Stream
+# en: Lava Stream
+90403862334586880	Поток лавы
+
+# Lava Stream Desc
+# en: Hold <color=#F8EE50>Trigger</color> to point cursor underground until effect becomes molten, then pull up to summon a lava stream. The stream leaves a pool of lava where it lands.
+90403965757734912	Опусти курсор под землю, зажми <color=#F8EE50>Курок</color> и дождись, пока земля раскалится, затем потяни руку вверх — поднимется поток лавы. Там, куда он упадёт, останется лужа.
+
+# Hand LavaStream
+# en: Hold <color=#F8EE50>Fist</color> to point cursor underground until effect becomes molten, then pull up to summon a lava stream. The stream leaves a pool of lava where it lands.
+128382734287945789	Опусти курсор под землю, сожми <color=#F8EE50>Кулак</color> и дождись, пока земля раскалится, затем потяни руку вверх — поднимется поток лавы. Там, куда он упадёт, останется лужа.
+
+# Lava Wave
+# en: Lava Wave
+90404293412569088	Волна лавы
+
+# Lava Wave Desc
+# en: Hold both <color=#F8EE50>Triggers</color> and point cursors underground until effect becomes molten, then pull up to summon a wave of lava. The wave leaves pools of lava wherever it goes.
+90404310600826880	Опусти оба курсора под землю, зажми оба <color=#F8EE50>Курка</color> и дождись, пока земля раскалится. Потяни руки вверх — поднимется волна лавы. На своём пути она оставляет лужи.
+
+# Hand LavaWave
+# en: Hold both <color=#F8EE50>Fists</color> and point cursors underground until effect becomes molten, then pull up to summon a wave of lava. The wave leaves pools of lava wherever it goes.
+128382734287945790	Опусти оба курсора под землю, сожми оба <color=#F8EE50>Кулака</color> и дождись, пока земля раскалится. Потяни руки вверх — поднимется волна лавы. На своём пути она оставляет лужи.
+
+# Lava Eruption
+# en: Lava Eruption
+192837465018293847	Извержение лавы
+
+# Lava Eruption Short Desc
+# en: Summon a ground eruption that damages nearby foes and launches lava shards outward.
+192837465018293849	Призови извержение из-под земли, которое ранит врагов поблизости и разбрасывает осколки лавы.
+
+# Lava Eruption Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and aim at the ground. A volcanic eruption will spawn, damaging nearby enemies and launching lava shards in all directions.
+192837465018293848	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и прицелься в землю. Там начнётся извержение: оно ранит врагов рядом и разбрасывает во все стороны осколки лавы.
+
+# Lava Eruption Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim at the ground. A volcanic eruption will spawn, damaging nearby enemies and launching lava shards in all directions.
+192837465018293850	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься в землю. Там начнётся извержение: оно ранит врагов рядом и разбрасывает во все стороны осколки лавы.

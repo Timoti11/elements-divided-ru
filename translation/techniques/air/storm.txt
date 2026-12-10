@@ -1,0 +1,84 @@
+# Воздух → Буря
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Storm Blast
+# en: Storm Blast
+100792056204935168	Штормовой залп
+
+# Storm Blast Desc
+# en: While holding a storm cloud, throw one hand out while releasing <color=#F8EE50>Trigger</color> to throw a storm blast in that direction.
+100792154741719040	Сидя в грозовой туче, выброси руку вперёд и отпусти <color=#F8EE50>Курок</color> — туда полетит штормовой залп.
+
+# Hand StormBlast
+# en: While holding a storm cloud, throw one hand out while releasing <color=#F8EE50>Fist</color> to throw a storm blast in that direction.
+128382734292140047	Сидя в грозовой туче, выброси руку вперёд и разожми <color=#F8EE50>Кулак</color> — туда полетит штормовой залп.
+
+# Storm Bomb
+# en: Storm Bomb
+100792165294587904	Штормовая бомба
+
+# Storm Bomb Desc
+# en: While holding a storm cloud or storm cyclone, bring hands together to start charging a storm bomb. Once fully charged. throw one hand out while releasing <color=#F8EE50>Trigger</color> to throw the storm bomb in that direction.
+100792190653349888	Сидя в туче или на циклоне, сведи руки, чтобы зарядить штормовую бомбу. Когда она зарядится, выброси руку вперёд и отпусти <color=#F8EE50>Курок</color> — бомба полетит в ту сторону.
+
+# Hand StormBomb
+# en: While holding a storm cloud or storm cyclone, bring hands together to start charging a storm bomb. Once fully charged. throw one hand out while releasing <color=#F8EE50>Fist</color> to throw the storm bomb in that direction.
+128382734292140048	Сидя в туче или на циклоне, сведи руки, чтобы зарядить штормовую бомбу. Когда она зарядится, выброси руку вперёд и разожми <color=#F8EE50>Кулак</color> — бомба полетит в ту сторону.
+
+# Storm Cloud
+# en: Storm Cloud
+100792554442113024	Грозовая туча
+
+# Storm Cloud Desc
+# en: Hold both <color=#F8EE50>Triggers</color> with your hands apart to summon a storm cloud. Hold both <color=#F8EE50>Triggers</color> with your arms out to fly in that direction. Release <color=#F8EE50>one Trigger</color> to stop moving forward and hover in place.
+100792577649197056	Разведи руки и зажми оба <color=#F8EE50>Курка</color> — тебя окутает грозовая туча. Вытяни руки, зажав оба <color=#F8EE50>Курка</color>, — полетишь в ту сторону. Отпусти <color=#F8EE50>один Курок</color>, чтобы остановиться и зависнуть на месте.
+
+# Hand StormCloud
+# en: Hold both <color=#F8EE50>Fists</color> with your hands apart to summon a storm cloud. Hold both <color=#F8EE50>Fists</color> with your arms out to fly in that direction. Release <color=#F8EE50>one Fist</color> to stop moving forward and hover in place.
+128382734292140049	Разведи руки и сожми оба <color=#F8EE50>Кулака</color> — тебя окутает грозовая туча. Вытяни руки, сжав оба <color=#F8EE50>Кулака</color>, — полетишь в ту сторону. Разожми <color=#F8EE50>один Кулак</color>, чтобы остановиться и зависнуть на месте.
+
+# Storm Cyclone
+# en: Cyclone
+100792647786348544	Циклон
+
+# Storm Cyclone Desc
+# en: While in a storm cloud, <color=#F8EE50>tap Grip</color> to turn it into a cyclone. Hold both <color=#F8EE50>Triggers</color> with your arms out to ride the cyclone along the ground in that direction. Release <color=#F8EE50>one Trigger</color> to stop moving forward and hover in place.
+100792688924082176	Сидя в туче, <color=#F8EE50>нажми Хват</color> — она превратится в циклон. Вытяни руки, зажав оба <color=#F8EE50>Курка</color>, — циклон понесёт тебя по земле в ту сторону. Отпусти <color=#F8EE50>один Курок</color>, чтобы остановиться и зависнуть на месте.
+
+# Hand StormCyclone
+# en: While in a storm cloud, <color=#F8EE50>Flick Palm Up</color> to turn it into a cyclone. Hold both <color=#F8EE50>Fists</color> with your arms out to ride the cyclone along the ground in that direction. Release <color=#F8EE50>one Fist</color> to stop moving forward and hover in place.
+128382734292140050	Сидя в туче, <color=#F8EE50>поверни Ладонь вверх</color> — она превратится в циклон. Вытяни руки, сжав оба <color=#F8EE50>Кулака</color>, — циклон понесёт тебя по земле в ту сторону. Разожми <color=#F8EE50>один Кулак</color>, чтобы остановиться и зависнуть на месте.
+
+# Storm Tornado
+# en: Storm Tornado
+100792789583183872	Штормовое торнадо
+
+# Storm Tornado Desc
+# en: While riding a cyclone, throw one hand out while releasing <color=#F8EE50>Trigger</color> to throw a tornado in that direction.
+100792810512760832	Мчась на циклоне, выброси руку вперёд и отпусти <color=#F8EE50>Курок</color> — туда полетит торнадо.
+
+# Hand StormTornado
+# en: While riding a cyclone, throw one hand out while releasing <color=#F8EE50>Fist</color> to throw a tornado in that direction.
+128382734292140051	Мчась на циклоне, выброси руку вперёд и разожми <color=#F8EE50>Кулак</color> — туда полетит торнадо.
+
+# Storm Prison
+# en: Storm Prison
+203948576129304970	Штормовая тюрьма
+
+# Storm Prison Short Desc
+# en: Spawn a lightning prison at your target that damages and chills enemies.
+203948576129304972	Создай в точке прицела тюрьму из молний, которая ранит и морозит врагов.
+
+# Storm Prison Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and aim at the ground. A lightning prison will spawn, damaging enemies inside over time and chilling them.
+203948576129304971	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и прицелься в землю. Там возникнет тюрьма из молний: она постепенно ранит и морозит всех, кто внутри.
+
+# Storm Prison Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim at the ground. A lightning prison damages and chills enemies inside.
+203948576129304973	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься в землю. Тюрьма из молний ранит и морозит всех, кто внутри.
+
+# Hand StormPrison
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at the ground. A lightning prison will spawn, damaging and chilling enemies inside.
+128382734292140073	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и прицелься в землю. Тюрьма из молний ранит и морозит всех, кто внутри.

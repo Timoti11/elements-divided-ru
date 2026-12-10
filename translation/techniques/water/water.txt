@@ -1,0 +1,332 @@
+# Вода
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Water Atom Bomb
+# en: Water Atom Bomb
+1265788200075264	Водородная бомба
+
+# Water Atom Bomb Short Desc
+# en: Shoot a deadly spinning sphere of water toward your target.
+5602295203414016	Выпусти в цель смертоносную вращающуюся сферу воды.
+
+# Water Atom Bomb Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at your target. A deadly spinning ball of water will shoot in the target direction.
+1265796207001600	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи на цель — туда полетит смертоносный вращающийся шар воды.
+
+# Water Atom Bomb Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at your target. A deadly spinning ball of water will shoot in the target direction.
+22933084874129408	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи на цель — туда полетит смертоносный вращающийся шар воды.
+
+# Hand WaterAtomBomb
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at your target. A deadly spinning ball of water will shoot in the target direction.
+128382734292140052	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи на цель — туда полетит смертоносный вращающийся шар воды.
+
+# Water Bubble
+# en: Water Bubble
+1265836359073792	Водяной пузырь
+
+# Water Bubble Short Desc
+# en: Summon a water bubble that grows in size when thrown, and pops on contact to deal damage.
+5602380712689664	Призови водяной пузырь, который растёт в полёте и лопается при контакте, нанося урон.
+
+# Water Bubble Desc
+# en: Hold both <color=#F8EE50>Triggers</color> close together to summon a water bubble. Water bubbles can be thrown and they will grow in size, popping if they hit an opponent or another attack.
+1265862460227584	Сведи руки вместе и зажми оба <color=#F8EE50>Курка</color> — появится водяной пузырь. Его можно бросить: в полёте он растёт и лопается, задев противника или чужую атаку.
+
+# Hand WaterBubble
+# en: Hold both <color=#F8EE50>Fists</color> close together to summon a water bubble. Water bubbles can be thrown and they will grow in size, popping if they hit an opponent or another attack.
+128382734292140053	Сведи руки вместе и сожми оба <color=#F8EE50>Кулака</color> — появится водяной пузырь. Его можно бросить: в полёте он растёт и лопается, задев противника или чужую атаку.
+
+# Water Dagger
+# en: Water Dagger
+1265979430977536	Водяной кинжал
+
+# Water Dagger Short Desc
+# en: Summon a water dagger.
+5602475784978432	Призови водяной кинжал.
+
+# Water Dagger Desc
+# en: Press <color=#F8EE50>Trigger</color> while holding your hand to your opposite side to summon a water dagger. Water daggers can be thrown by releasing <color=#F8EE50>Trigger</color>.
+1265998015938560	Заведи руку к противоположному боку, как к ножнам, и нажми <color=#F8EE50>Курок</color> — в руке появится водяной кинжал. Чтобы метнуть его, отпусти <color=#F8EE50>Курок</color>.
+
+# Hand WaterDagger
+# en: Press <color=#F8EE50>Fist</color> while holding your hand to your opposite side to summon a water dagger. Water daggers can be thrown by releasing <color=#F8EE50>Fist</color>.
+128382734292140054	Заведи руку к противоположному боку, как к ножнам, и сожми <color=#F8EE50>Кулак</color> — в руке появится водяной кинжал. Чтобы метнуть его, разожми <color=#F8EE50>Кулак</color>.
+
+# Geyser
+# en: Geyser
+1266030899281920	Гейзер
+
+# Geyser Short Desc
+# en: Summon a geyser to damage your target, or to launch yourself. Or both.
+5602535499284480	Призови гейзер, чтобы ранить цель или подбросить себя. Или и то, и другое.
+
+# Geyser Desc
+# en: Hold <color=#F8EE50>Trigger</color> and point the cursor underground to start charging a geyser. Lifting up will spray water upwards launching yourself and opponents. Continuing to hold <color=#F8EE50>Trigger</color> after pulling up will spawn a water stream from the geyser.
+1266040130945024	Опусти курсор под землю и зажми <color=#F8EE50>Курок</color>, чтобы зарядить гейзер. Потяни руку вверх, и струя подбросит в воздух тебя и всех рядом. Продолжай держать <color=#F8EE50>Курок</color> — и из гейзера вырвется водный поток.
+
+# Hand LavaGeyser
+# en: Hold <color=#F8EE50>Fist</color> and point the cursor underground to start charging a lava geyser. Once the effect becomes molten, lifting up will spray lava upwards as a geyser. Continuing to hold <color=#F8EE50>Fist</color> after pulling up will spawn a lava stream from the geyser.
+128382734287945786	Опусти курсор под землю и сожми <color=#F8EE50>Кулак</color>, чтобы зарядить лавовый гейзер. Когда земля раскалится, потяни руку вверх — ударит фонтан лавы. Не разжимай <color=#F8EE50>Кулак</color> — и из гейзера потечёт поток лавы.
+
+# Hand WaterGeyser
+# en: Hold <color=#F8EE50>Fist</color> and point the cursor underground to start charging a geyser. Lifting up will spray water upwards launching yourself and opponents. Continuing to hold <color=#F8EE50>Fist</color> after pulling up will spawn a water stream from the geyser.
+128382734292140055	Опусти курсор под землю и сожми <color=#F8EE50>Кулак</color>, чтобы зарядить гейзер. Потяни руку вверх, и струя подбросит в воздух тебя и всех рядом. Не разжимай <color=#F8EE50>Кулак</color> — и из гейзера вырвется водный поток.
+
+# Water Grapple
+# en: Water Grapple
+1266084301160448	Водяной крюк
+
+# Water Grapple Short Desc
+# en: Your water dagger now fires a grappling hook.
+5602763489067008	Теперь водяной кинжал стреляет крюком-кошкой.
+
+# Water Grapple Desc
+# en: While holding a water dagger, hold <color=#F8EE50>Grip</color> to shoot out a grappling hook. Release <color=#F8EE50>Grip</color> to stop grappling.
+1266090429038592	С водяным кинжалом в руке зажми <color=#F8EE50>Хват</color> — кинжал выстрелит крюком-кошкой. Отпусти <color=#F8EE50>Хват</color>, чтобы отцепиться.
+
+# Water Grapple Desc Index
+# en: While holding a water dagger, hold <color=#F8EE50>B</color> to shoot out a grappling hook. Release <color=#F8EE50>B</color> to stop grappling.
+22933117648420864	С водяным кинжалом в руке зажми <color=#F8EE50>B</color> — кинжал выстрелит крюком-кошкой. Отпусти <color=#F8EE50>B</color>, чтобы отцепиться.
+
+# Hand WaterGrapple
+# en: While holding a water dagger, hold <color=#F8EE50>Palm Up</color> to shoot out a grappling hook. Release <color=#F8EE50>Palm Up</color> to stop grappling.
+128382734292140056	С водяным кинжалом в руке удерживай <color=#F8EE50>Ладонь вверх</color> — кинжал выстрелит крюком-кошкой. Убери <color=#F8EE50>Ладонь вверх</color>, чтобы отцепиться.
+
+# Ice Shards
+# en: Ice Shards
+1266125581500416	Ледяные осколки
+
+# Ice Shards Short Desc
+# en: Water ring can fire ice shards in the direction pointed.
+5602816534429696	Водяное кольцо стреляет ледяными осколками туда, куда указываешь.
+
+# Ice Shards Desc
+# en: While holding a water ring, tap the <color=#F8EE50>Grip</color> buttons to quickly fire ice shards in the direction pointed.
+1266131713572864	Когда вокруг тебя водяное кольцо, быстро нажимай <color=#F8EE50>Хваты</color> — туда, куда указываешь, полетят ледяные осколки.
+
+# Ice Shards Desc Index
+# en: While holding a water ring, tap the <color=#F8EE50>B</color> buttons to quickly fire ice shards in the direction pointed.
+22933285995200512	Когда вокруг тебя водяное кольцо, быстро нажимай кнопки <color=#F8EE50>B</color> — туда, куда указываешь, полетят ледяные осколки.
+
+# Hand WaterIceShard
+# en: While holding a water ring, tap the <color=#F8EE50>Palm Up</color> buttons to quickly fire ice shards in the direction pointed.
+128382734292140057	Когда вокруг тебя водяное кольцо, быстро поворачивай <color=#F8EE50>Ладони вверх</color> — туда, куда указываешь, полетят ледяные осколки.
+
+# Ice Wall
+# en: Ice Wall
+1266179763519488	Ледяная стена
+
+# Ice Wall Short Desc
+# en: Transform a water wave into an ice wall, and vice versa.
+5602909568286720	Преврати волну в ледяную стену и обратно.
+
+# Ice Wall Desc
+# en: Press <color=#F8EE50>Grip</color> while holding a wave to turn it into an ice wall. Press again to turn it back into a wave.
+1266186906419200	С волной в руках нажми <color=#F8EE50>Хват</color>, и она застынет ледяной стеной. Нажми ещё раз, чтобы вернуть волну.
+
+# Ice Wall Desc Index
+# en: Press <color=#F8EE50>B</color> while holding a wave to turn it into an ice wall. Press again to turn it back into a wave.
+22933316122886144	С волной в руках нажми <color=#F8EE50>B</color>, и она застынет ледяной стеной. Нажми ещё раз, чтобы вернуть волну.
+
+# Hand WaterIceWall
+# en: Press <color=#F8EE50>Palm Up</color> while holding a wave to turn it into an ice wall. Press again to turn it back into a wave.
+128382734292140059	С волной в руках поверни <color=#F8EE50>Ладонь вверх</color>, и она застынет ледяной стеной. Повтори, чтобы вернуть волну.
+
+# Icicle
+# en: Icicle
+1266233010208768	Сосулька
+
+# Icicle Short Desc
+# en: Transform a water stream into an icicle, and vice versa.
+5602991680176128	Преврати водный поток в сосульку и обратно.
+
+# Icicle Desc
+# en: While holding a water stream, press <color=#F8EE50>Grip</color> to turn it into an icicle. Press again to turn it back into a water stream.
+1266240429932544	С водным потоком в руке нажми <color=#F8EE50>Хват</color>, и он замёрзнет в сосульку. Нажми ещё раз, чтобы снова сделать его потоком.
+
+# Icicle Desc Index
+# en: While holding a water stream, press <color=#F8EE50>B</color> to turn it into an icicle. Press again to turn it back into a water stream.
+22933339229306880	С водным потоком в руке нажми <color=#F8EE50>B</color>, и он замёрзнет в сосульку. Нажми ещё раз, чтобы снова сделать его потоком.
+
+# Hand WaterIcicle
+# en: While holding a water stream, press <color=#F8EE50>Palm Up</color> to turn it into an icicle. Press again to turn it back into a water stream.
+128382734292140060	С водным потоком в руке поверни <color=#F8EE50>Ладонь вверх</color>, и он замёрзнет в сосульку. Повтори, чтобы снова сделать его потоком.
+
+# Water Torrent
+# en: Water Torrent
+1266283157307392	Бурный поток
+
+# Water Torrent Short Desc
+# en: Aim a powerful stream of water upon your target.
+5603060911357952	Направь на цель мощную струю воды.
+
+# Water Torrent Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at your target. A powerful stream of water damages them.
+1266304007192576	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи на цель — в неё ударит мощная струя воды.
+
+# Water Torrent Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at your target. A powerful stream of water damages them.
+22933361366843392	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи на цель — в неё ударит мощная струя воды.
+
+# Octopus
+# en: Octopus
+1266342590595072	Осьминог
+
+# Octopus Short Desc
+# en: Summon extra water tentacles at the cost of range.
+5603094142828544	Призови дополнительные водяные щупальца ценой дальности.
+
+# Octopus Desc
+# en: While holding a water tentacle, hold your hand still to summon two extra tentacles. The extra tentacles give you more power but have a slightly shorter reach.
+1266348550701056	Выпусти водяное щупальце и не двигай рукой — рядом вырастут ещё два. Втроём они бьют сильнее, но достают чуть ближе.
+
+# Hand WaterOctopus
+# en: While holding a water tentacle, hold your hand still to summon two extra tentacles. The extra tentacles give you more power but have a slightly shorter reach.
+128382734292140062	Выпусти водяное щупальце и не двигай рукой — рядом вырастут ещё два. Втроём они бьют сильнее, но достают чуть ближе.
+
+# Water Ring
+# en: Water Ring
+1266405920391168	Водяное кольцо
+
+# Water Ring Short Desc
+# en: Transform a water bubble into a water ring around yourself.
+5603250703613952	Преврати водяной пузырь в водяное кольцо вокруг себя.
+
+# Water Ring Desc
+# en: While holding a water bubble, extend your hands outward to form a\n water ring around you, reflecting projectiles in your direction. Move your hands out further to explode the water ring and damage nearby targets.
+1266413092651008	С водяным пузырём в руках разведи ладони — вокруг тебя закружится водяное кольцо и будет отражать летящие в тебя снаряды. Разведи руки ещё шире, и кольцо взорвётся, задев всех поблизости.
+
+# Hand WaterRing
+# en: While holding a water bubble, extend your hands outward to form a\n water ring around you, reflecting projectiles in your direction. Move your hands out further to explode the water ring and damage nearby targets.
+128382734292140063	С водяным пузырём в руках разведи ладони — вокруг тебя закружится водяное кольцо и будет отражать летящие в тебя снаряды. Разведи руки ещё шире, и кольцо взорвётся, задев всех поблизости.
+
+# Water Saw
+# en: Water Saw
+1266453924200448	Водяная пила
+
+# Water Saw Short Desc
+# en: Launch water ring forward as a water saw.
+5603350750347264	Запусти водяное кольцо вперёд как водяную пилу.
+
+# Water Saw Desc
+# en: While holding a water ring, push your hands forward and release both <color=#F8EE50>Triggers</color> to launch the ring forward as a water saw. It can bounce off walls and will damage opponents it hits.
+1266462753210368	Когда вокруг тебя водяное кольцо, выброси руки вперёд и отпусти оба <color=#F8EE50>Курка</color> — кольцо улетит водяной пилой. Она отскакивает от стен и режет всех, в кого попадёт.
+
+# Hand WaterSaw
+# en: While holding a water ring, push your hands forward and release both <color=#F8EE50>Fists</color> to launch the ring forward as a water saw. It can bounce off walls and will damage opponents it hits.
+128382734292140064	Когда вокруг тебя водяное кольцо, выброси руки вперёд и разожми оба <color=#F8EE50>Кулака</color> — кольцо улетит водяной пилой. Она отскакивает от стен и режет всех, в кого попадёт.
+
+# Snowstorm
+# en: Snowstorm
+1266497456881664	Метель
+
+# Snowstorm Short Desc
+# en: Transform a water bubble into a snowstorm, dealing damage to\n targets over time.
+5603427569025024	Преврати водяной пузырь в метель, которая постепенно наносит урон целям.
+
+# Snowstorm Desc
+# en: Press <color=#F8EE50>Grip</color> while holding a water bubble to turn it into a snowstorm. Any enemies that enter the snowstorm will take damage over time.
+1266516192837632	С водяным пузырём в руках нажми <color=#F8EE50>Хват</color> — он рассыплется метелью. Враги, попавшие в неё, постепенно получают урон.
+
+# Snowstorm Desc Index
+# en: Press <color=#F8EE50>B</color> while holding a water bubble to turn it into a snowstorm. Any enemies that enter the snowstorm will take damage over time.
+22933391469363200	С водяным пузырём в руках нажми <color=#F8EE50>B</color> — он рассыплется метелью. Враги, попавшие в неё, постепенно получают урон.
+
+# Hand WaterSnowstorm
+# en: Press <color=#F8EE50>Palm Up</color> while holding a water bubble to turn it into a snowstorm. Any enemies that enter the snowstorm will take damage over time.
+128382734292140065	С водяным пузырём в руках поверни <color=#F8EE50>Ладонь вверх</color> — он рассыплется метелью. Враги, попавшие в неё, постепенно получают урон.
+
+# Water Stream
+# en: Water Stream
+1266551802478592	Водный поток
+
+# Water Stream Short Desc
+# en: Summon a stream of water.
+5603507998998528	Призови поток воды.
+
+# Water Stream Desc
+# en: Hold <color=#F8EE50>Trigger</color> in the air to summon a water stream.
+1266568294481920	Подними руку вверх и зажми <color=#F8EE50>Курок</color> — появится водный поток.
+
+# Hand WaterStream
+# en: Hold <color=#F8EE50>Fist</color> in the air to summon a water stream.
+128382734292140066	Подними руку вверх и сожми <color=#F8EE50>Кулак</color> — появится водный поток.
+
+# Tentacles
+# en: Tentacles
+1266613446164480	Щупальца
+
+# Tentacles Short Desc
+# en: Summon water tentacles that can grab surfaces.
+5603629080166400	Призови водяные щупальца, которые цепляются за поверхности.
+
+# Tentacles Desc
+# en: Hold both <color=#F8EE50>Triggers</color>, pointing the cursors in the air to summon water tentacles. Hold corresponding <color=#F8EE50>Grips</color> to attach the tentacle to a surface to move yourself.
+1266619364327424	Направь курсоры в воздух и зажми оба <color=#F8EE50>Курка</color> — появятся водяные щупальца. Зажми <color=#F8EE50>Хват</color> на нужной руке, и щупальце вцепится в поверхность. За него можно подтянуться.
+
+# Tentacles Desc Index
+# en: Hold both <color=#F8EE50>Triggers</color>, pointing the cursors in the air to summon water tentacles. Hold corresponding <color=#F8EE50>B buttons</color> to attach the tentacle to a surface to move yourself.
+22933444565057536	Направь курсоры в воздух и зажми оба <color=#F8EE50>Курка</color> — появятся водяные щупальца. Зажми <color=#F8EE50>B</color> на нужной руке, и щупальце вцепится в поверхность. За него можно подтянуться.
+
+# Hand WaterTentacles
+# en: Hold both <color=#F8EE50>Fists</color>, pointing the cursors in the air to summon water tentacles. Hold corresponding <color=#F8EE50>Palms Up</color> to attach the tentacle to a surface to move yourself.
+128382734292140067	Направь курсоры в воздух и сожми оба <color=#F8EE50>Кулака</color> — появятся водяные щупальца. Удерживай <color=#F8EE50>Ладонь вверх</color> на нужной руке, и щупальце вцепится в поверхность. За него можно подтянуться.
+
+# Wave
+# en: Wave
+1266671273033728	Волна
+
+# Wave Short Desc
+# en: Summon a water wave.
+5603703910744064	Призови волну.
+
+# Wave Desc
+# en: Hold both <color=#F8EE50>Triggers</color> and point cursors underground, then pull up to summon a wave of water. Hold longer to create a stronger wave.
+1266676260061184	Опусти оба курсора под землю, зажми оба <color=#F8EE50>Курка</color> и потяни руки вверх — поднимется волна. Чем дольше держишь, тем она мощнее.
+
+# Hand WaterWave
+# en: Hold both <color=#F8EE50>Fists</color> and point cursors underground, then pull up to summon a wave of water. Hold longer to create a stronger wave.
+128382734292140069	Опусти оба курсора под землю, сожми оба <color=#F8EE50>Кулака</color> и потяни руки вверх — поднимется волна. Чем дольше держишь, тем она мощнее.
+
+# Ice Trail
+# en: Ice Trail
+6597577458237440	Ледяной след
+
+# Ice Trail Short Desc
+# en: A flying, ice-based movement mode!
+6597614066122752	Режим полёта на льду!
+
+# Ice Trail Desc
+# en: Begin to summon a water geyser underground, then press <color="yellow">Grip</color> to begin flying around while creating an ice trail under and behind you. The ice trail in your wake can block attacks and be destroyed. Throw while letting go to launch it in a direction, dealing damage to whatever it hits.
+6597640532180992	Начни призывать гейзер под землёй и нажми <color="yellow">Хват</color> — ты полетишь, оставляя под собой и позади ледяную дорожку. Она блокирует атаки, но её можно разбить. В конце сделай замах и отпусти — лёд улетит в ту сторону и ранит всё, во что попадёт.
+
+# Ice Trail Desc Index
+# en: Begin to summon a water geyser underground, then press <color="yellow">B</color> to begin flying around while creating an ice trail under and behind you. The ice trail in your wake can block attacks and be destroyed. Throw while letting go to launch it in a direction, dealing damage to whatever it hits.
+22933465565937664	Начни призывать гейзер под землёй и нажми <color="yellow">B</color> — ты полетишь, оставляя под собой и позади ледяную дорожку. Она блокирует атаки, но её можно разбить. В конце сделай замах и отпусти — лёд улетит в ту сторону и ранит всё, во что попадёт.
+
+# Hand WaterIceTrail
+# en: Begin to summon a water geyser underground, then press <color="yellow">Palm Up</color> to begin flying around while creating an ice trail under and behind you. The ice trail in your wake can block attacks and be destroyed. Throw while letting go to launch it in a direction, dealing damage to whatever it hits.
+128382734292140058	Начни призывать гейзер под землёй и поверни <color="yellow">Ладонь вверх</color> — ты полетишь, оставляя под собой и позади ледяную дорожку. Она блокирует атаки, но её можно разбить. В конце сделай замах и отпусти — лёд улетит в ту сторону и ранит всё, во что попадёт.
+
+# Waterspout
+# en: Waterspout
+6894821210243072	Водяной смерч
+
+# Waterspout Short Desc
+# en: Summon a waterspout to ride on during your double jump!
+6895224316411904	Призови водяной смерч и катайся на нём во время двойного прыжка!
+
+# Waterspout Desc
+# en: Your double jump now summons a waterspout that you can ride on. Keep holding <color="yellow">A</color> to continue riding on the waterspout.
+6894849018478592	Двойной прыжок теперь поднимает водяной смерч, на котором можно ехать. Удерживай <color="yellow">A</color>, чтобы не слезать со смерча.
+
+# Hand WaterLaser
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at your target. A powerful stream of water damages them.
+128382734292140061	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи на цель — в неё ударит мощная струя воды.
+
+# Hand WaterTornado
+# en: Your double jump now summons a waterspout that you can ride on. Keep holding <color="yellow">Right Pointer Finger Up</color> to continue riding on the waterspout.
+128382734292140068	Двойной прыжок теперь поднимает водяной смерч, на котором можно ехать. Держи <color="yellow">правый указательный палец вверх</color>, чтобы не слезать со смерча.

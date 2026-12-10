@@ -1,0 +1,436 @@
+# Пассивные умения и испытания
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Vital Discipline
+# en: Vital Discipline
+1434587708702720	Закалка
+
+# Vital Discipline Desc
+# en: +30% health
+1434616783618048	+30% здоровья
+
+# Thickened Skin
+# en: Thickened Skin
+1434691597418496	Дублёная шкура
+
+# Thickened Skin Desc
+# en: +30% block power
+1434698601906176	+30% силы блока
+
+# Fully Prepared
+# en: Fully Prepared
+1434738493931520	Во всеоружии
+
+# Fully Prepared Desc
+# en: Start each match with your ultimate fully charged
+1434746052067328	Каждый матч начинается с полностью заряженной ультой
+
+# Fleet Dexterity
+# en: Fleet Dexterity
+1435582043963392	Лёгкая поступь
+
+# Fleet Dexterity Desc
+# en: [+]+1 dash charges
+1435589446909952	[+]+1 заряд рывка
+
+# Regenerative Charge
+# en: Regenerative Charge
+1435648796311552	Быстрая зарядка
+
+# Regenerative Charge Desc
+# en: [+]+40% ultimate charge rate
+1435655452672000	[+]+40% к скорости зарядки ульты
+
+# Double Edged
+# en: Double Edged
+1435710003789824	Палка о двух концах
+
+# Double Edged Desc
+# en: +35% damage\n-20% health
+1435722544758784	+35% урона\n-20% здоровья
+
+# Vengeful Rage
+# en: Vengeful Rage
+1435782166790144	Гнев мстителя
+
+# Vengeful Rage Desc
+# en: While below 50% health:\n•  +35% damage
+1435794762285056	Когда здоровья меньше 50%:\n•  +35% урона
+
+# Concentrated Fists
+# en: Concentrated Fists
+1435856896704512	Кулачный бой
+
+# Concentrated Fists Desc
+# en: +20% walk speed\n+20% dash speed\nPunches deal +100% damage\nOther moves deal -50% damage
+1435863007805440	+20% к скорости ходьбы\n+20% к скорости рывка\nУдары наносят +100% урона\nОстальные приёмы наносят -50% урона
+
+# Aerial Obliterator
+# en: Aerial Obliterator
+1435919190507520	Смерть с небес
+
+# Aerial Obliterator Desc
+# en: While airborne:\n•  Earth walls deal +50% damage
+1435924882178048	В воздухе:\n•  Каменные стены наносят +50% урона
+
+# Stone Stance
+# en: Stone Stance
+1435988811759616	Каменная стойка
+
+# Stone Stance Desc
+# en: While grounded:\n•  +35% damage\n•  Take -50% knockback\n•  -10% walk speed
+1435990430760960	На земле:\n•  +35% урона\n•  Тебя отбрасывает на 50% слабее\n•  -10% к скорости ходьбы
+
+# Absolute Zero
+# en: Absolute Zero
+1436073704472576	Абсолютный ноль
+
+# Absolute Zero Desc
+# en: Ice moves deal +15% damage
+1436074417504256	Ледяные приёмы наносят +15% урона
+
+# Healing Blows
+# en: Healing Blows
+1436124937895936	Целебные удары
+
+# Healing Blows Desc
+# en: Water moves deal -25% damage\nWater moves heal you for 25% of the damage dealt
+1436126397513728	Водные приёмы наносят -25% урона\nВодные приёмы лечат тебя на 25% нанесённого урона
+
+# Burning Embrace
+# en: Burning Embrace
+1436175722528768	Жаркие объятия
+
+# Burning Embrace Desc
+# en: Fire moves deal -20% damage\nYour attacks light targets on fire, dealing 7.5 damage over 3 seconds
+1436176947265536	Огненные приёмы наносят -20% урона\nТвои атаки поджигают цели, нанося 7,5 урона за 3 секунды
+
+# Scorched Earth
+# en: Scorched Earth
+1436237684981760	Выжженная земля
+
+# Scorched Earth Desc
+# en: Explosion and blast moves deal +30% damage and are +30% larger
+1436238871969792	Взрывные приёмы наносят +30% урона, а их радиус больше на 30%
+
+# Flurry of the Winds
+# en: Flurry of the Winds
+1436306899386368	Быстрее ветра
+
+# Flurry of the Winds Desc
+# en: +30% walk speed\n+30% dash speed\n+50% glider minimum speed
+1436308019265536	+30% к скорости ходьбы\n+30% к скорости рывка\n+50% к минимальной скорости планера
+
+# Trial of Fortitude
+# en: Trial of Fortitude
+1436420242063360	Испытание стойкости
+
+# Trial of Fortitude Desc
+# en: -25% health
+1436421093507072	-25% здоровья
+
+# Trial of Weakness
+# en: Trial of Weakness
+1436463044935680	Испытание слабости
+
+# Trial of Weakness Desc
+# en: -25% damage
+1436474776403968	-25% урона
+
+# Trial of Fists
+# en: Trial of Fists
+1436522692132864	Испытание кулаков
+
+# Trial of Fists Desc
+# en: You can only punch\n+20% walk speed\n+20% dash speed
+1436523665211392	Можно только бить кулаками\n+20% к скорости ходьбы\n+20% к скорости рывка
+
+# Trial of Speed
+# en: Trial of Speed
+1436580586110976	Испытание скорости
+
+# Trial of Speed Desc
+# en: You can't double-jump\nYou can't dash\n-50% speed
+1436581466914816	Нет двойного прыжка\nНет рывка\n-50% скорости
+
+# Technique/VitalDiscipline
+# en: Vital Discipline
+42111372297596928	Закалка
+
+# Technique/VitalDiscipline Desc
+# en: [+]+30% health
+42111372331151360	[+]+30% здоровья
+
+# Technique/ThickenedSkin
+# en: Thickened Skin
+42111372335345664	Дублёная шкура
+
+# Technique/ThickenedSkin Desc
+# en: [+]+30% block power\n[+]-25% knockback taken
+42111372335345665	[+]+30% силы блока\n[+]Тебя отбрасывает на 25% слабее
+
+# Technique/CloseCombat
+# en: Close Combat
+42111372339539968	Ближний бой
+
+# Technique/CloseCombat Desc
+# en: [+]+20% damage to enemies within 7m
+42111372339539969	[+]+20% урона по врагам в пределах 7 м
+
+# Technique/FleetDexterity
+# en: Fleet Dexterity
+42111372347928576	Лёгкая поступь
+
+# Technique/FleetDexterity Desc
+# en: [+]+1 dash charges
+42111372347928577	[+]+1 заряд рывка
+
+# Technique/RegenerativeCharge
+# en: Regenerative Charge
+42111372352122880	Быстрая зарядка
+
+# Technique/RegenerativeCharge Desc
+# en: [+]Start each match with your ultimate fully charged\n[+]+20% ultimate charge rate
+42111372356317184	[+]Каждый матч начинается с полностью заряженной ультой\n[+]+20% к скорости зарядки ульты
+
+# Technique/DoubleEdged
+# en: Double Edged
+42111372356317185	Палка о двух концах
+
+# Technique/DoubleEdged Desc
+# en: [+]+25% damage\n[-]-20% health
+42111372360511488	[+]+25% урона\n[-]-20% здоровья
+
+# Technique/VengefulRage
+# en: Vengeful Rage
+42111372364705792	Гнев мстителя
+
+# Technique/VengefulRage Desc
+# en: While below 50% health:\n[+]•  +25% damage
+42111372364705793	Когда здоровья меньше 50%:\n[+]•  +25% урона
+
+# Technique/ConcentratedFists
+# en: Concentrated Fists
+42111372368900096	Кулачный бой
+
+# Technique/ConcentratedFists Desc
+# en: [+]+20% walk speed\n[+]+20% dash speed\n[+]Punches deal +100% damage\n[-]Other moves deal -50% damage
+42111372373094400	[+]+20% к скорости ходьбы\n[+]+20% к скорости рывка\n[+]Удары наносят +100% урона\n[-]Остальные приёмы наносят -50% урона
+
+# Technique/AerialObliterator
+# en: Aerial Obliterator
+42111372377288704	Смерть с небес
+
+# Technique/AerialObliterator Desc
+# en: While grounded:\n[-]•  Earth walls deal -20% damage\nWhile airborne:\n[+]•  Earth walls deal +35% damage
+42111372377288705	На земле:\n[-]•  Каменные стены наносят -20% урона\nВ воздухе:\n[+]•  Каменные стены наносят +35% урона
+
+# Technique/StoneStance
+# en: Stone Stance
+42111372381483008	Каменная стойка
+
+# Technique/StoneStance Desc
+# en: While grounded:\n[+]•  +15% damage\n[+]•  +15% walk speed
+42111372381483009	На земле:\n[+]•  +15% урона\n[+]•  +15% к скорости ходьбы
+
+# Technique/AbsoluteZero
+# en: Absolute Zero
+42111372389871616	Абсолютный ноль
+
+# Technique/AbsoluteZero Desc
+# en: 
+42111372389871617	
+
+# Technique/HealingBlows
+# en: Healing Blows
+42111372394065920	Целебные удары
+
+# Technique/HealingBlows Desc
+# en: [-]Water moves deal -15% damage\n[+]Water moves heal you for 25% of the damage dealt
+42111372398260224	[-]Водные приёмы наносят -15% урона\n[+]Водные приёмы лечат тебя на 25% нанесённого урона
+
+# Technique/BurningEmbrace
+# en: Burning Embrace
+42111372402454528	Жаркие объятия
+
+# Technique/BurningEmbrace Desc
+# en: [+]Quickly dealing at least 5 damage lights targets on fire, causing 8 damage over 4 seconds
+42111372402454529	[+]Если быстро нанести хотя бы 5 урона, цель загорается и получает 8 урона за 4 секунды
+
+# Technique/ScorchedEarth
+# en: Scorched Earth
+42111372406648832	Выжженная земля
+
+# Technique/ScorchedEarth Desc
+# en: [+](Non-subelement) Explosion and blast moves are +30% larger
+42111372410843136	[+]Взрывные приёмы (кроме подстихий) больше на 30%
+
+# Technique/FlurryOfTheWinds
+# en: Flurry of the Winds
+42111372410843137	Быстрее ветра
+
+# Technique/FlurryOfTheWinds Desc
+# en: [+]+50% walk speed\n[+]+30% dash speed\n[+]+50% glider minimum speed
+42111372415037440	[+]+50% к скорости ходьбы\n[+]+30% к скорости рывка\n[+]+50% к минимальной скорости планера
+
+# Technique/AerialArtistry
+# en: Aerial Artistry
+42111372419231744	Воздушная акробатика
+
+# Technique/AerialArtistry Desc
+# en: [+]+1 air jumps\n[+]While airborne, take -20% damage
+42111372423426048	[+]+1 прыжок в воздухе\n[+]В воздухе получаешь на 20% меньше урона
+
+# Technique/TrialOfFortitude
+# en: Trial of Fortitude
+42111372423426049	Испытание стойкости
+
+# Technique/TrialOfFortitude Desc
+# en: [-]-25% health
+42111372427620352	[-]-25% здоровья
+
+# Technique/TrialOfWeakness
+# en: Trial of Weakness
+42111372431814656	Испытание слабости
+
+# Technique/TrialOfWeakness Desc
+# en: [-]-25% damage
+42111372436008960	[-]-25% урона
+
+# Technique/TrialOfFists
+# en: Trial of Fists
+42111372436008961	Испытание кулаков
+
+# Technique/TrialOfFists Desc
+# en: [-]You can only punch\n[+]+20% walk speed\n[+]+20% dash speed
+42111372440203264	[-]Можно только бить кулаками\n[+]+20% к скорости ходьбы\n[+]+20% к скорости рывка
+
+# Technique/TrialOfSpeed
+# en: Trial of Speed
+42111372444397568	Испытание скорости
+
+# Technique/TrialOfSpeed Desc
+# en: [-]You can't double-jump\n[-]You can't dash\n[-]-50% speed
+42111372448591872	[-]Нет двойного прыжка\n[-]Нет рывка\n[-]-50% скорости
+
+# Technique/Sniper
+# en: Sniper
+42111761772277760	Снайпер
+
+# Technique/Sniper Desc
+# en: [+]+40% damage to enemies further than 20m away
+42112955215343616	[+]+40% урона по врагам дальше 20 м
+
+# Technique/Excalibur
+# en: Excalibur
+42114559482097664	Экскалибур
+
+# Technique/Excalibur Desc
+# en: [+]All melee weapon attacks deal +50% damage
+42114559515652096	[+]Все атаки оружием ближнего боя наносят +50% урона
+
+# Technique/Tremorsense
+# en: Tremorsense
+42123499091619840	Сейсмочутьё
+
+# Technique/Tremorsense Desc
+# en: [+]You can see other players through walls if both of you are touching the ground\n[+]Your earth spikes and earth trap deal +30% damage
+42123499137757184	[+]Ты видишь других игроков сквозь стены, если вы оба касаетесь земли\n[+]Твои каменные шипы и каменная ловушка наносят +30% урона
+
+# Technique/Mountain
+# en: THE MOUNTAIN
+42124168036970496	ГОРА
+
+# Technique/Mountain Desc
+# en: [+]Earth boulders are 30% larger
+42124168049553408	[+]Валуны больше на 30%
+
+# Technique/SquidMan
+# en: Squid-Man
+42142556620681216	Человек-кальмар
+
+# Technique/SquidMan Desc
+# en: [+]+25% Water tentacles reach\n[-]-50% Water tentacles damage
+42142556641652736	[+]+25% к дальности водяных щупалец\n[-]-50% урона водяных щупалец
+
+# Technique/Frostbite
+# en: Frostbite
+42142954714656768	Обморожение
+
+# Technique/Frostbite Desc
+# en: [+]Damaging an enemy slows them by 30% for 3 seconds
+42142954723045376	[+]Урон по врагу замедляет его на 30% на 3 секунды
+
+# Technique/FlamingAura
+# en: Flaming Aura
+42159568633819136	Пылающая аура
+
+# Technique/FlamingAura Desc
+# en: [+]Every enemy within 8m of you catches fire
+42159568642207744	[+]Все враги в пределах 8 м от тебя загораются
+
+# Technique/RocketThrust
+# en: Rocket Thrust
+42159568658984960	Реактивная тяга
+
+# Technique/RocketThrust Desc
+# en: [+]+50% ability flight duration
+42159568663179264	[+]+50% к длительности полёта на способностях
+
+# Technique/AirStepping
+# en: Air Stepping
+42164536472334336	Шаг по воздуху
+
+# Technique/AirStepping Desc
+# en: [+]+100% dash charges\n[+]+25% dash recharge rate\n[+]While dashing, take -30% damage\n[-]-50% dash duration
+42164536526860288	[+]+100% зарядов рывка\n[+]+25% к скорости восстановления рывка\n[+]Во время рывка получаешь на 30% меньше урона\n[-]-50% длительности рывка
+
+# Technique/Whirlwind
+# en: Whirlwind
+42164536543637504	Вихрь
+
+# Technique/Whirlwind Desc
+# en: [+]When you deal damage, gain +50% speed for 5 seconds.
+42164536556220416	[+]Нанеся урон, получаешь +50% скорости на 5 секунд.
+
+# Technique/Crystal
+# en: Crystal
+52164536543637504	Хрусталь
+
+# Technique/Crystal Desc
+# en: [+]Your moves have +15% damage but [-]-1 durability
+52164536556220416	[+]Твои приёмы наносят +15% урона, но [-]-1 к прочности
+
+# Technique/BlueFire Desc
+# en: [+]Your abilities charge to max heat 100% faster\n[-]You catch on fire while holding an ability at max heat
+59506722750689280	[+]Твои способности раскаляются до максимального жара вдвое быстрее\n[-]Ты загораешься, пока держишь способность на максимальном жаре
+
+# Technique/BlueFire
+# en: Blue Fire
+59781913080406016	Синее пламя
+
+# Technique/PolarStyle
+# en: Polar Style
+62164536543637504	Полярный стиль
+
+# Technique/PolarStyle Desc
+# en: Initially summon ice versions of moves\n[+]Ice moves deal +15% damage
+62164536556220416	Приёмы сразу призываются в ледяной форме\n[+]Ледяные приёмы наносят +15% урона
+
+# Technique/Smoke
+# en: Smoke
+130157131995115520	Дымовая завеса
+
+# Technique/Smoke Desc
+# en: [+]When you sword vault or push yourself with a move, turn invisible for 5 seconds.\n[-]-10% damage
+130157183614414848	[+]Когда подбрасываешь себя приёмом или прыжком с мечом, становишься невидимым на 5 секунд.\n[-]-10% урона
+
+# Technique/Athletics
+# en: Athletics
+135935314463911936	Атлетика
+
+# Technique/Athletics Desc
+# en: [+]+50% walk speed\n[+]+50% jump height
+135935314522632192	[+]+50% к скорости ходьбы\n[+]+50% к высоте прыжка

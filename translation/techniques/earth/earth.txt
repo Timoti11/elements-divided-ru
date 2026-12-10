@@ -1,0 +1,276 @@
+# Земля
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Earth Armor
+# en: Earth Armor
+1256226399109120	Каменная броня
+
+# Earth Armor Short Desc
+# en: Summon earth armor to boost defense, at the cost of speed.
+5598345364422656	Призови каменную броню: больше защиты ценой скорости.
+
+# Earth Armor Desc
+# en: While on the ground, hold both <color=#F8EE50>Triggers</color> far apart above ground to summon earth armor around yourself. Earth armor greatly increases your defense but slows you down.
+1256233495871488	Стоя на земле, широко разведи руки над землёй и зажми оба <color=#F8EE50>Курка</color> — тебя покроет каменная броня. Она сильно повышает защиту, но замедляет.
+
+# Hand EarthArmor
+# en: While on the ground, hold both <color=#F8EE50>Fists</color> far apart above ground to summon earth armor around yourself. Earth armor greatly increases your defense but slows you down.
+128382734287945753	Стоя на земле, широко разведи руки над землёй и сожми оба <color=#F8EE50>Кулака</color> — тебя покроет каменная броня. Она сильно повышает защиту, но замедляет.
+
+# Boulder
+# en: Boulder
+1256450324611072	Валун
+
+# Boulder Short Desc
+# en: Summon an earth boulder!
+5598386581848064	Призови каменный валун!
+
+# Boulder Desc
+# en: Hold <color=#F8EE50>Trigger</color> to point cursor underground, pull up to summon boulder. Hold for a second to summon a larger boulder.
+1256457526231040	Опусти курсор под землю, зажми <color=#F8EE50>Курок</color> и потяни руку вверх — из земли поднимется валун. Если подержать секунду, валун будет крупнее.
+
+# Hand EarthBoulder
+# en: Hold <color=#F8EE50>Fist</color> to point cursor underground, pull up to summon boulder. Hold for a second to summon a larger boulder.
+128382734287945754	Опусти курсор под землю, сожми <color=#F8EE50>Кулак</color> и потяни руку вверх — из земли поднимется валун. Если подержать секунду, валун будет крупнее.
+
+# Death Trap
+# en: Death Trap
+1256501067300864	Капкан
+
+# Death Trap Short Desc
+# en: Summon a spiked earth cage to crush your targets.
+5598469264162816	Призови шипастую каменную клетку и раздави цели.
+
+# Death Trap Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at the ground beneath your target. A spiked cage of earth will appear beneath them and crush them.
+1256506108854272	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи на землю под целью. Из-под неё вырастет шипастая каменная клетка и раздавит её.
+
+# Death Trap Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at the ground beneath your target. A spiked cage of earth will appear beneath them and crush them.
+22932692828340224	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи на землю под целью. Из-под неё вырастет шипастая каменная клетка и раздавит её.
+
+# Hand EarthDeathTrap
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at the ground beneath your target. A spiked cage of earth will appear beneath them and crush them.
+128382734287945755	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи на землю под целью. Из-под неё вырастет шипастая каменная клетка и раздавит её.
+
+# Ground Slam
+# en: Ground Slam
+1258483928711168	Удар о землю
+
+# Ground Slam Short Desc
+# en: Create a shockwave on landing; longer falls produce powerful\n waves.
+5598763142266880	Создай ударную волну при приземлении: чем дольше падение, тем она сильнее.
+
+# Ground Slam Desc
+# en: While in the air, hold both <color=#F8EE50>Triggers</color> far apart to speed into the ground, creating a shockwave on impact. Longer falls make bigger shockwaves.
+1258499833511936	В воздухе широко разведи руки и зажми оба <color=#F8EE50>Курка</color> — ты камнем рухнешь вниз, и удар о землю пустит ударную волну. Чем выше падал, тем она сильнее.
+
+# Hand EarthGroundSlam
+# en: While in the air, hold both <color=#F8EE50>Fists</color> far apart to speed into the ground, creating a shockwave on impact. Longer falls make bigger shockwaves.
+128382734287945756	В воздухе широко разведи руки и сожми оба <color=#F8EE50>Кулака</color> — ты камнем рухнешь вниз, и удар о землю пустит ударную волну. Чем выше падал, тем она сильнее.
+
+# Earth Hammer
+# en: Earth Hammer
+1259660288376832	Каменный молот
+
+# Earth Hammer Short Desc
+# en: Summon an earth hammer. Slam it into objects for a damaging shockwave!
+5598925151453184	Призови каменный молот. Бей им по объектам, чтобы создать ударную волну!
+
+# Earth Hammer Desc
+# en: Hold both <color=#F8EE50>Triggers</color> close together above ground to summon an earth hammer. Slam it into objects to create a damaging shockwave.
+1259668660207616	Сведи руки над землёй и зажми оба <color=#F8EE50>Курка</color> — в руках появится каменный молот. Каждый удар молотом по чему-нибудь пускает ударную волну.
+
+# Hand EarthHammer
+# en: Hold both <color=#F8EE50>Fists</color> close together above ground to summon an earth hammer. Slam it into objects to create a damaging shockwave.
+128382734287945757	Сведи руки над землёй и сожми оба <color=#F8EE50>Кулака</color> — в руках появится каменный молот. Каждый удар молотом по чему-нибудь пускает ударную волну.
+
+# Earth Hands
+# en: Earth Hands
+1260362263871488	Каменные кулаки
+
+# Earth Hands Short Desc
+# en: Summon earth-armored gloves that can be launched!
+5598997087961088	Призови каменные кулаки, которыми можно стрелять!
+
+# Earth Hands Desc
+# en: While holding a boulder, pull it backwards towards your hand to form an earth hand. Hold <color=#F8EE50>Grip</color> to send it out a short distance to grab a surface. Throw it by releasing <color=#F8EE50>Trigger</color>.
+1260367829712896	С валуном в руке потяни его к себе — он превратится в каменный кулак. Зажми <color=#F8EE50>Хват</color>, чтобы выстрелить им недалеко и зацепиться за поверхность, а чтобы метнуть, отпусти <color=#F8EE50>Курок</color>.
+
+# Earth Hands Desc Index
+# en: While holding a boulder, pull it backwards towards your hand to form an earth hand. Hold <color=#F8EE50>B</color> to send it out a short distance to grab a surface. Throw it by releasing <color=#F8EE50>Trigger</color>.
+22932744820932608	С валуном в руке потяни его к себе — он превратится в каменный кулак. Зажми <color=#F8EE50>B</color>, чтобы выстрелить им недалеко и зацепиться за поверхность, а чтобы метнуть, отпусти <color=#F8EE50>Курок</color>.
+
+# Hand EarthHands
+# en: While holding a boulder, pull it backwards towards your hand to form an earth hand. Hold <color=#F8EE50>Palm Up</color> to send it out a short distance to grab a surface. Throw it by releasing <color=#F8EE50>Fist</color>.
+128382734287945758	С валуном в руке потяни его к себе — он превратится в каменный кулак. Удерживай <color=#F8EE50>Ладонь вверх</color>, чтобы выстрелить им недалеко и зацепиться за поверхность, а чтобы метнуть, разожми <color=#F8EE50>Кулак</color>.
+
+# Meteor
+# en: Meteor
+1260479213649920	Метеор
+
+# Meteor Short Desc
+# en: Plummet a large meteor upon your targets and crush them.
+5599056651272192	Обрушь на цели огромный метеор и раздави их.
+
+# Meteor Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at your target. A large meteor will crush where you pointed.
+1260486121668608	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи на цель — туда рухнет огромный метеор.
+
+# Meteor Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at your target. A large meteor will crush where you pointed.
+22932769277919232	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи на цель — туда рухнет огромный метеор.
+
+# Hand EarthMeteor
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at your target. A large meteor will crush where you pointed.
+128382734287945759	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи на цель — туда рухнет огромный метеор.
+
+# Earth Pillar
+# en: Earth Pillar
+1260539401912320	Каменный столб
+
+# Earth Pillar Short Desc
+# en: Summon a small earth wall in mid-air, replacing a double jump.
+5599114763354112	Призови небольшую каменную стену в воздухе вместо двойного прыжка.
+
+# Earth Pillar Desc
+# en: Press <color=#F8EE50>A</color> while in the air to summon a small earth wall beneath you. This replaces your double jump.
+1260546033106944	Нажми <color=#F8EE50>A</color> в воздухе, и под тобой вырастет каменный столб. Заменяет двойной прыжок.
+
+# Hand EarthPillar
+# en: Press <color=#F8EE50>Right Pointer Finger Up</color> while in the air to summon a small earth wall beneath you. This replaces your double jump.
+128382734287945760	Подними <color=#F8EE50>правый указательный палец вверх</color> в воздухе, и под тобой вырастет каменный столб. Заменяет двойной прыжок.
+
+# Earth Punch
+# en: Earth Punch
+1260611032236032	Каменный удар
+
+# Earth Punch Short Desc
+# en: Punch earth objects to launch them. Punching earth walls detaches them from the ground.
+5599170530820096	Бей по каменным объектам, чтобы запускать их. Удар по каменной стене отрывает её от земли.
+
+# Earth Punch Desc
+# en: Punch an earth object to send it flying forwards. Punching an earth wall will also detach it from the ground.
+1260616669380608	Ударь по каменному объекту, и он полетит вперёд. Удар по каменной стене заодно отрывает её от земли.
+
+# Hand EarthPunch
+# en: Punch an earth object to send it flying forwards. Punching an earth wall will also detach it from the ground.
+128382734287945761	Ударь по каменному объекту, и он полетит вперёд. Удар по каменной стене заодно отрывает её от земли.
+
+# Earth Saw
+# en: Earth Saw
+1260672088719360	Каменная пила
+
+# Earth Saw Short Desc
+# en: Transform an earth spear into a saw, which can revert back to a boulder.
+5599296401883136	Преврати каменное копьё в пилу, а пилу — обратно в валун.
+
+# Earth Saw Desc
+# en: Press <color=#F8EE50>Grip</color> while holding a spear to re-shape it into a saw. Press <color=#F8EE50>Grip</color> again to re-shape the saw back into a boulder.
+1260678073991168	С копьём в руке нажми <color=#F8EE50>Хват</color>, и оно станет пилой. Нажми <color=#F8EE50>Хват</color> ещё раз, чтобы вернуть пиле форму валуна.
+
+# Earth Saw Desc Index
+# en: Press <color=#F8EE50>B</color> while holding a spear to re-shape it into a saw. Press <color=#F8EE50>B</color> again to re-shape the saw back into a boulder.
+22932795026751488	С копьём в руке нажми <color=#F8EE50>B</color>, и оно станет пилой. Нажми <color=#F8EE50>B</color> ещё раз, чтобы вернуть пиле форму валуна.
+
+# Hand EarthSaw
+# en: Press <color=#F8EE50>Palm Up</color> while holding a spear to re-shape it into a saw. Press <color=#F8EE50>Palm Up</color> again to re-shape the saw back into a boulder.
+128382734287945762	С копьём в руке поверни <color=#F8EE50>Ладонь вверх</color>, и оно станет пилой. Поверни <color=#F8EE50>Ладонь вверх</color> ещё раз, чтобы вернуть пиле форму валуна.
+
+# Earth Spear
+# en: Earth Spear
+1260987672346624	Каменное копьё
+
+# Earth Spear Short Desc
+# en: Transform a boulder into a spear.
+5605124647337984	Преврати валун в копьё.
+
+# Earth Spear Desc
+# en: Press <color=#F8EE50>Grip</color> while holding a boulder to re-shape it into a spear.
+1260992739065856	С валуном в руке нажми <color=#F8EE50>Хват</color>, и он превратится в копьё.
+
+# Earth Spear Desc Index
+# en: Press <color=#F8EE50>B</color> while holding a boulder to re-shape it into a spear.
+22932823086645248	С валуном в руке нажми <color=#F8EE50>B</color>, и он превратится в копьё.
+
+# Hand EarthSpear
+# en: Press <color=#F8EE50>Palm Up</color> while holding a boulder to re-shape it into a spear.
+128382734287945763	С валуном в руке поверни <color=#F8EE50>Ладонь вверх</color>, и он превратится в копьё.
+
+# Earth Spikes
+# en: Earth Spikes
+1261027375628288	Каменные шипы
+
+# Earth Spikes Short Desc
+# en: Send a wave of spikes toward your target.
+5599382632579072	Пусти волну шипов в сторону цели.
+
+# Earth Spikes Desc
+# en: Hold <color=#F8EE50>Trigger</color> to point cursor underground, release while throwing underground to send a wave of spikes forward.
+1261041434935296	Опусти курсор под землю и зажми <color=#F8EE50>Курок</color>. Сделай замах, как будто бросаешь вдоль земли, и отпусти Курок — вперёд побежит волна шипов.
+
+# Hand EarthSpikes
+# en: Hold <color=#F8EE50>Fist</color> to point cursor underground, release while throwing underground to send a wave of spikes forward.
+128382734287945764	Опусти курсор под землю и сожми <color=#F8EE50>Кулак</color>. Сделай замах, как будто бросаешь вдоль земли, и разожми Кулак — вперёд побежит волна шипов.
+
+# Earth Trap
+# en: Earth Trap
+1261080861392896	Каменная ловушка
+
+# Earth Trap Short Desc
+# en: Direct the earth to trap your target in place for a few seconds.
+5599419026554880	Заставь землю сковать цель на несколько секунд.
+
+# Earth Trap Desc
+# en: Hold <color=#F8EE50>Trigger</color> to point cursor underground for a couple of seconds to charge up an earth trap. Release while throwing underground to send it forward. If it hits an enemy, they will be locked in place to the ground for a few seconds.
+1261086829887488	Опусти курсор под землю, зажми <color=#F8EE50>Курок</color> и подержи пару секунд, чтобы зарядить ловушку. Затем сделай замах вдоль земли и отпусти Курок — ловушка поползёт вперёд. Если она достанет врага, он на несколько секунд прирастёт к земле.
+
+# Hand EarthTrap
+# en: Hold <color=#F8EE50>Fist</color> to point cursor underground for a couple of seconds to charge up an earth trap. Release while throwing underground to send it forward. If it hits an enemy, they will be locked in place to the ground for a few seconds.
+128382734287945765	Опусти курсор под землю, сожми <color=#F8EE50>Кулак</color> и подержи пару секунд, чтобы зарядить ловушку. Затем сделай замах вдоль земли и разожми Кулак — ловушка поползёт вперёд. Если она достанет врага, он на несколько секунд прирастёт к земле.
+
+# Earth Wall
+# en: Earth Wall
+1261405752180736	Каменная стена
+
+# Earth Wall Short Desc
+# en: Summon an earth wall from the ground.
+5599558235504640	Призови каменную стену из-под земли.
+
+# Earth Wall Desc
+# en: Hold both <color=#F8EE50>Triggers</color> and point them underground, then pull up to summon an earth wall. Hold longer for a stronger wall.
+1261421573095424	Опусти оба курсора под землю, зажми оба <color=#F8EE50>Курка</color> и потяни руки вверх — поднимется каменная стена. Чем дольше держишь, тем она прочнее.
+
+# Hand EarthWall
+# en: Hold both <color=#F8EE50>Fists</color> and point them underground, then pull up to summon an earth wall. Hold longer for a stronger wall.
+128382734287945766	Опусти оба курсора под землю, сожми оба <color=#F8EE50>Кулака</color> и потяни руки вверх — поднимется каменная стена. Чем дольше держишь, тем она прочнее.
+
+# Earth Wall Detach
+# en: Earth Wall Detach
+1261541358223360	Отрыв стены
+
+# Earth Wall Detach Short Desc
+# en: Detach an earth wall from the ground. Detached walls can be thrown.
+5599649843298304	Оторви каменную стену от земли. Оторванную стену можно метнуть.
+
+# Earth Wall Detach Desc
+# en: While holding an earth wall, press <color=#F8EE50>Grip</color> to detach it from the ground. You can throw a detached earth wall as a projectile.
+1261589190066176	Подняв каменную стену, нажми <color=#F8EE50>Хват</color> — она оторвётся от земли, и её можно будет метнуть.
+
+# Earth Wall Detach Desc Index
+# en: While holding an earth wall, press <color=#F8EE50>B</color> to detach it from the ground. You can throw a detached earth wall as a projectile.
+22932847002566656	Подняв каменную стену, нажми <color=#F8EE50>B</color> — она оторвётся от земли, и её можно будет метнуть.
+
+# Hand EarthWallDetach
+# en: While holding an earth wall, press <color=#F8EE50>Palm Up</color> to detach it from the ground. You can throw a detached earth wall as a projectile.
+128382734287945767	Подняв каменную стену, поверни <color=#F8EE50>Ладонь вверх</color> — она оторвётся от земли, и её можно будет метнуть.
+
+# Earth Ball
+# en: Earth Ball
+173931385479151616	Каменный шар
+
+# Earth Ball Desc
+# en: While holding a charged earth wall, tap <color=#F8EE50>Grip</color> to create an earth ball.
+173931434959355904	С заряженной каменной стеной в руках нажми <color=#F8EE50>Хват</color> — она свернётся в каменный шар.

@@ -1,0 +1,192 @@
+# Экран кастомизации и условия открытия
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Shader
+# en: Shader
+1622056966209536	Шейдер
+
+# Ability
+# en: Ability
+1623025661689856	Способность
+
+# Cosmetic
+# en: Cosmetic
+1623288162205696	Косметика
+
+# Random Cosmetic Title
+# en: Random Cosmetic
+1623344688840704	Случайная косметика
+
+# Nothing
+# en: Nothing
+1625677879492608	Ничего
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Top Bar/Character Text
+# en: Character
+1640579973169152	Персонаж
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Top Bar/Shaders Text
+# en: Shaders
+1640609077444608	Шейдеры
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Body Type Section/Body Type Text
+# en: Body Type:
+1640685568966656	Телосложение:
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab/Button Unselected/Text
+# en: Head
+1640951647223808	Голова
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (1)/Button Unselected/Text
+# en: Arms
+1641397770174464	Руки
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (2)/Button Unselected/Text
+# en: Torso
+1641548718981120	Торс
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (3)/Button Unselected/Text
+# en: Legs
+1642570480795648	Ноги
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (8)/Button Unselected/Text
+# en: Back
+1642715851177984	Спина
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (4)/Button Unselected/Text
+# en: Eyes
+1642856968536064	Глаза
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (5)/Button Unselected/Text
+# en: Mouth
+1643007443386368	Рот
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (6)/Button Unselected/Text
+# en: F. Hair
+1643203040559104	Борода
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Right Panel/Tab Layout/Body Part Tab (7)/Button Unselected/Text
+# en: Hair
+1643328454443008	Волосы
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Far Left Panel/Presets Layout/Preset Box/Preset Text
+# en: Preset 1
+1644473356828672	Набор 1
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Far Left Panel/Presets Layout/Preset Box (1)/Preset Text
+# en: Preset 2
+1644491904040960	Набор 2
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Far Left Panel/Presets Layout/Preset Box (2)/Preset Text
+# en: Preset 3
+1644508819668992	Набор 3
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Far Left Panel/Presets Layout/Preset Box (3)/Preset Text
+# en: Preset 4
+1644523407458304	Набор 4
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Color Picker Layout/Color Picker (4)/Text
+# en: Facial Hair
+1644920335417344	Борода и усы
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Color Picker Layout/Color Picker (8)/Text
+# en: Bonus
+1645092863918080	Бонус
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Color Picker Layout/Color Picker (10)/Text
+# en: Skin
+1645109938929664	Кожа
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (character)/Color Picker Layout/Color Picker (12)/Text
+# en: Emissive
+1645158882263040	Свечение
+
+# Random Cosmetic Description
+# en: Unlocks a random character cosmetic item!
+6265284537532416	Открывает случайный косметический предмет для персонажа!
+
+# Unlock Mesh Part Description
+# en: Changes your outfit style
+6266532816928768	Меняет стиль твоего костюма
+
+# Unlocked
+# en: Unlocked
+6581619012321280	Открыто
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (shaders)/Scroll View/Viewport/Tiers Layout/Shader Tier/Title Text
+# en: Common
+6983160860950528	Обычные
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (shaders)/Scroll View/Viewport/Tiers Layout/Shader Tier (1)/Title Text
+# en: Uncommon
+6983171401236480	Необычные
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (shaders)/Scroll View/Viewport/Tiers Layout/Shader Tier (2)/Title Text
+# en: Rare
+6983182843297792	Редкие
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (shaders)/Scroll View/Viewport/Tiers Layout/Shader Tier (3)/Title Text
+# en: Epic
+6983196818718720	Эпические
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (shaders)/Scroll View/Viewport/Tiers Layout/Shader Tier (5)/Title Text
+# en: Champion
+6983225209962496	Чемпионские
+
+# Unlocks at level #
+# en: Unlocks at level {0}
+8086508146180096	Открывается на уровне {0}
+
+# Unlock Shader Description
+# en: Changes your outfit's colors
+24786126276227072	Меняет цвета твоего костюма
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Center Buttons/Randomize Button/Text
+# en: RANDOMIZE
+25487688748941312	СЛУЧАЙНО
+
+# Material is locked
+# en: {0} is locked
+25491290506838016	{0}: закрыто
+
+# Reach level # in element to unlock
+# en: Reach level {0} in {1} to unlock
+25494475468357632	Чтобы открыть, нужен уровень {0} в стихии: {1}
+
+# Earn achievement to unlock
+# en: Requires achievement: {0}
+25495525382340608	Нужно достижение: {0}
+
+# Secret unlock
+# en: This one is a secret!
+25500242187567104	Это секрет!
+
+# Random unlock condition
+# en: Level up and earn random cosmetics to unlock
+25500292041064448	Повышай уровень и получай случайную косметику, чтобы открыть
+
+# Element level
+# en: {0} Level
+25506650312327168	{0}: уровень
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas (Screensaver)/Screensaver (2)/Text (TMP)
+# en: Colors
+25781252770938880	Цвета
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas (Screensaver)/Screensaver (3)/Text (TMP)
+# en: Outfit
+25781337919504384	Костюм
+
+# Character Customization UI/Prefab Mode in Context/Character Customization UI/Canvas/Left Panel (shaders)/Scroll View/Viewport/Tiers Layout/Shader Tier (4)/Title Text
+# en: Unique
+44273494779588608	Уникальные
+
+# Supporter unlock
+# en: Buy the Supporter Pack to unlock
+47822654275416064	Купи набор поддержки, чтобы открыть
+
+# Event Unlock
+# en: Available only during a special event
+159200000000000002	Доступно только во время особого события

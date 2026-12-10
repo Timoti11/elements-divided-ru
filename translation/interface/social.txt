@@ -1,0 +1,168 @@
+# Друзья, лобби, приватность, блокировки, жалобы
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Social Panel/Prefab Mode in Context/Social Panel/Body/Social Player Info Tab/Body/Player Entry/Host Button/Text
+# en: Make Host
+6249880456970240	Сделать хостом
+
+# Social Panel/Prefab Mode in Context/Social Panel/Body/Social Player Info Tab/Body/Player Entry/Buttons Layout/Friend Button/Text
+# en: Add Friend
+6249990402260992	Добавить в друзья
+
+# Social Panel/Prefab Mode in Context/Social Panel/Body/Social Player Info Tab/Body/Player Entry/Buttons Layout/Kick Button/Text
+# en: Kick
+6250173756260352	Выгнать
+
+# Unblock
+# en: Unblock
+6253576557346816	Разблокировать
+
+# Mute
+# en: Mute
+6253693112860672	Откл. микро
+
+# Unmute
+# en: Unmute
+6253713262297088	Вкл. микро
+
+# Public
+# en: Public
+6575675553529856	Открытое
+
+# Private
+# en: Private
+6575693832306688	Закрытое
+
+# Public Desc
+# en: The lobby is currently public. Anyone can join the lobby.
+6575719816019968	Сейчас лобби открытое. Войти может кто угодно.
+
+# Private Desc
+# en: The lobby is currently private. Room code is required to join.
+6575742167465984	Сейчас лобби закрытое. Для входа нужен код комнаты.
+
+# Make Public
+# en: Make Public
+6575770961362944	Открыть лобби
+
+# Deafen
+# en: Deafen
+15636224262193152	Откл. звук
+
+# Undeafen
+# en: Undeafen
+15636252259172352	Вкл. звук
+
+# offline
+# en: Offline
+17514893855342592	Не в сети
+
+# Make Private
+# en: Make Private
+17522282516103168	Закрыть лобби
+
+# Label/Hate
+# en: hate
+25060769281175552	ненависть
+
+# Label/Hate_Threatening
+# en: hate/threatening
+25060839720316928	ненависть/угрозы
+
+# Label/Harassment
+# en: harassment
+25060978677608448	травля
+
+# Label/Harassment_Threatening
+# en: harassment/threatening
+25061070918742016	травля/угрозы
+
+# Label/Self_Harm
+# en: self harm
+25061158906851328	самоповреждение
+
+# Label/Self_Harm_Intent
+# en: self harm intent
+25061280407449600	намерение самоповреждения
+
+# Label/Self_Harm_Instructions
+# en: self harm instructions
+25061436125179904	инструкции по самоповреждению
+
+# Label/Sexual
+# en: sexuality
+25061533093294080	сексуальный контент
+
+# Label/Sexual_Minors
+# en: sexuality towards minors
+25061698864771072	сексуальный контент о несовершеннолетних
+
+# Label/Violence
+# en: violence
+25061784705396736	насилие
+
+# Label/Violence_Graphic
+# en: graphic violence
+25061843987689472	жестокое насилие
+
+# Label/Discrimination_Sexism
+# en: sexism
+25061924912590848	сексизм
+
+# Label/Discrimination_Racism
+# en: racism
+25062020840517632	расизм
+
+# Label/Discrimination_Homophobia
+# en: homophobia
+25062080764538880	гомофобия
+
+# Label/Discrimination_Other
+# en: discrimination
+25062178839949312	дискриминация
+
+# You were muted
+# en: You were muted for {0} minutes because VoicePatrol detected {1}
+25692087744118784	Тебе отключили микрофон на {0} мин. VoicePatrol обнаружил: {1}
+
+# Player was muted
+# en: {0} was muted by VoicePatrol
+25692438836723712	VoicePatrol отключил микрофон игроку {0}
+
+# Voice Patrol Mute Info
+# en: Muted by Voice Patrol\nMute expires in {0} minutes
+41792448515371008	Микрофон отключён Voice Patrol\nОсталось минут: {0}
+
+# Report Mute Info
+# en: Muted by Voice Patrol\nMute expires in {0} minutes
+41792495332192256	Микрофон отключён Voice Patrol\nОсталось минут: {0}
+
+# Voice Banned Info
+# en: You have been banned from voice chat.\nEmail bans@locomotiondevs.com if you want to appeal this ban.
+42057070308847616	Тебя забанили в голосовом чате.\nЧтобы обжаловать бан, напиши на bans@locomotiondevs.com.
+
+# Game Banned Info
+# en: You have been banned from online play.\nIf you think this is a mistake, restart the game first.\nIf you are still banned, email bans@locomotiondevs.com to appeal.
+85549662094147584	Тебя забанили в сетевой игре.\nЕсли считаешь, что это ошибка, сначала перезапусти игру.\nЕсли бан остался, напиши на bans@locomotiondevs.com, чтобы обжаловать.
+
+# Label/Custom
+# en: discrimination
+97526841633845248	дискриминация
+
+# Join
+# en: Join
+179367965308141568	Войти
+
+# In your lobby
+# en: In your lobby
+179368122921697280	В твоём лобби
+
+# Online
+# en: Online
+179369164061196288	В сети
+
+# Blocked
+# en: Blocked
+179369695081054208	Заблокирован

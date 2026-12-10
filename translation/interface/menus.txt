@@ -1,0 +1,328 @@
+# Главное меню, меню паузы, панели, прогресс и уровни
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Main Screen/Left Buttons/Quick Play Button/Text
+# en: QUICK PLAY
+1101292953321472	БЫСТРАЯ ИГРА
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Main Screen/Left Buttons/Party Button/Text
+# en: PARTY MENU
+1101343847006208	МЕНЮ ГРУППЫ
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Main Screen/Left Buttons/Singleplayer Button/Text
+# en: Singleplayer
+1101362939478016	Одиночная игра
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Main Screen/Right Buttons/Replay Tutorial Button/Text
+# en: REPLAY TUTORIAL
+1101419117985792	ПРОЙТИ ОБУЧЕНИЕ
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Main Screen/Right Buttons/Quit Button/Text
+# en: EXIT GAME
+1101437426122752	ВЫЙТИ ИЗ ИГРЫ
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Party Screen/Host Button/Text
+# en: HOST GAME
+1101505994604544	СОЗДАТЬ ИГРУ
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Party Screen/Join Button/Text
+# en: JOIN GAME
+1101567034310656	ВОЙТИ В ИГРУ
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Party Screen/Back Button/Text
+# en: BACK
+1101592372101120	НАЗАД
+
+# Select Element UI/Prefab Mode in Context/Select Element UI/Canvas/Text (TMP)
+# en: Element :
+1210508753944576	Стихия:
+
+# Main Structure/Prefab Mode in Context/Main Structure/Other/SM_Prop_Monitor_02/SM_Prop_Monitor_02_Screen/Canvas (1)/Text (TMP)
+# en: customize \nyour \nfighter
+1210831404974080	настрой \nсвоего \nбойца
+
+# Calibrate Height UI/Prefab Mode in Context/Calibrate Height UI/Canvas/Panel/Title
+# en: Calibrate Height
+1510761482862592	Калибровка роста
+
+# Calibrate Height UI/Prefab Mode in Context/Calibrate Height UI/Canvas/Panel/Use Metric
+# en: Use Metric
+1510783901417472	Сантиметры
+
+# Calibrate Height UI/Prefab Mode in Context/Calibrate Height UI/Canvas/Auto/Text (TMP)
+# en: Auto
+1510861126942720	Авто
+
+# Level UI/Prefab Mode in Context/Level UI/Canvas/Progression Layout/Section/Label Text
+# en: Just unlocked:
+1798410500227072	Только что открыто:
+
+# Level UI/Prefab Mode in Context/Level UI/Canvas/XP Bar/XP Text
+# en: XP
+2154492800188416	XP
+
+# Preset Box/Prefab Mode in Context/Preset Box/Empty Text
+# en: Empty
+2200995585507328	Пусто
+
+# Level #
+# en: Level {0}
+6255850931273728	Уровень {0}
+
+# Element Panel/Prefab Mode in Context/Element Panel/Top Bar/Title Text
+# en: Change Element
+6256428814090240	Сменить стихию
+
+# Element Rank Desc
+# en: Play matches, defeat opponents, and deal damage to rack up XP and unlock new <b>abilities</b> and <b>cosmetics</b>!
+6260292552409088	Играй, побеждай противников и наноси урон, чтобы копить опыт и открывать новые <b>способности</b> и <b>косметику</b>!
+
+# Mastery Rank Desc
+# en: As your combined element ranks increase, you unlock <b>techniques</b> at specific thresholds
+6260319932825600	Чем выше сумма рангов всех стихий, тем больше <b>техник</b> тебе открыто
+
+# XP Until Next Level
+# en: XP Until Next Level: {0}/{1}
+6262611599867904	Опыт до следующего уровня: {0}/{1}
+
+# Singleplayer Desc
+# en: The game is singleplayer. Return to the main menu to play multiplayer.
+6573836657410048	Это одиночная игра. Вернись в главное меню, чтобы играть по сети.
+
+# Not applicable
+# en: N/A
+6574428511453184	Н/Д
+
+# Main Menu
+# en: Main Menu
+6574852442341376	Главное меню
+
+# You
+# en: You
+6575448301944832	Ты
+
+# Left Panel/Prefab Mode in Context/Left Panel/Text Layout/FPS Row/Label Text
+# en: FPS
+6577325672415232	FPS
+
+# Left Panel/Prefab Mode in Context/Left Panel/Text Layout/Ping Row/Label Text
+# en: PING
+6577353795223552	ПИНГ
+
+# Left Panel/Prefab Mode in Context/Left Panel/Text Layout/Version Row/Label Text
+# en: Version
+6577370278838272	Версия
+
+# Left Panel/Prefab Mode in Context/Left Panel/Text Layout/Room Code Row/Label Text
+# en: Room Code
+6577385554493440	Код комнаты
+
+# Left Panel/Prefab Mode in Context/Left Panel/Host Row/Label Text
+# en: Host
+6577408551862272	Хост
+
+# Left Panel/Prefab Mode in Context/Left Panel/Session Row/Label Text
+# en: Session
+6577421092831232	Сессия
+
+# Quit Panel/Prefab Mode in Context/Quit Panel/Teleport Layout/Teleport Button/Text
+# en: Spawn Point
+6587176091828224	Точка появления
+
+# Level UI/Prefab Mode in Context/Level UI/Canvas/Open Window/Title Text
+# en: New Cosmetic!
+6983818221633536	Новая косметика!
+
+# Level UI/Prefab Mode in Context/Level UI/Canvas/Open Window/Button/Button Text
+# en: Open
+6983895698817024	Открыть
+
+# Level UI/Prefab Mode in Context/Level UI/Canvas/Receive Window/Title Text
+# en: You received:
+6983928494080000	Ты получаешь:
+
+# Level UI/Prefab Mode in Context/Level UI/Canvas/Receive Window/Button/Button Text
+# en: OK
+6984009779691520	OK
+
+# Rank Panel/Prefab Mode in Context/Rank Panel/Mastery Rank Button/Mastery Text
+# en: Mastery Rank
+7006524904226816	Ранг мастерства
+
+# Rank Panel/Prefab Mode in Context/Rank Panel/Current Level Layout/Current Level Text
+# en: Current Level:
+7318682967916544	Текущий уровень:
+
+# Quit Panel/Prefab Mode in Context/Quit Panel/Teleport Text
+# en: Teleport
+7319567877980160	Телепорт
+
+# Quit Panel/Prefab Mode in Context/Quit Panel/Exit Text
+# en: Exit
+7319600975233024	Выход
+
+# XP Bar/Prefab Mode in Context/XP Bar/Content/Level Up Text
+# en: Level up!
+7321458288541696	Новый уровень!
+
+# Mastery Rank Element Level
+# en: Mastery Rank {0}\\nElement Level {1}\\nRanked Rating {2}
+7400528946839552	Ранг мастерства {0}\\nУровень стихии {1}\\nРейтинг {2}
+
+# Pause Menu/Pause Menu/Offset/Canvas/Match XP Panel/Right Panel/Rank Panel/Unlocked/Unlocks Text
+# en: New unlocks:
+16793687418126336	Открыто новое:
+
+# Pause Menu/Pause Menu/Offset/Canvas/Match XP Panel/Right Panel/Exp Panel Pop Up
+# en: Press <color="yellow">Left A Button</color> or <color="yellow">Menu Button</color> to close
+17480683845238784	Нажми <color="yellow">левую кнопку A</color> или <color="yellow">кнопку меню</color>, чтобы закрыть
+
+# Pause Menu/Pause Menu/Offset/Canvas/Match XP Panel/Right Panel/Exp Panel Pop Up 1
+# en: Press <color="yellow">X Button</color> or <color="yellow">Menu Button</color> to close
+17480688266035200	Нажми <color="yellow">кнопку X</color> или <color="yellow">кнопку меню</color>, чтобы закрыть
+
+# Pause Menu/Pause Menu/Offset/Canvas/Match XP Panel/Right Panel/Exp Panel Pop Up 2
+# en: Press <color="yellow">Left Touchpad Up</color> or <color="yellow">Menu Button</color> to close
+17480692078657536	Нажми <color="yellow">вверх на левом тачпаде</color> или <color="yellow">кнопку меню</color>, чтобы закрыть
+
+# Main Menu/Main Menu/Canvas/Start Screen/Language Page/Text (TMP)
+# en: Language setting can be changed at any time under <color="yellow">Game</color> in the Pause Menu Settings
+18128162219540480	Язык можно сменить в любой момент: меню паузы, настройки, раздел <color="yellow">Игра</color>
+
+# Main Menu/Main Menu/Canvas/Start Screen/Height Page/Text (TMP)
+# en: Height can be changed at any time under <color="yellow">Height</color> in the Pause Menu Settings
+18128189914529792	Рост можно изменить в любой момент: меню паузы, настройки, раздел <color="yellow">Рост</color>
+
+# Main Menu/Main Menu/Canvas/Start Screen/Voice Chat Page/Text (TMP)
+# en: Voice Chat settings can be changed at any time under <color="yellow">Audio Settings</color> in the Pause Menu
+18128204892389376	Голосовой чат можно настроить в любой момент: меню паузы, настройки, раздел <color="yellow">Звук</color>
+
+# Main Menu/Main Menu/Canvas/Start Screen/Analytics Page/Text (TMP)
+# en: Analytics setting can be changed at any time under <color="yellow">Game</color> in the Pause Menu Settings
+18128236324503552	Отправку аналитики можно отключить в любой момент: меню паузы, настройки, раздел <color="yellow">Игра</color>
+
+# Main Menu/Main Menu/Canvas/Start Screen/Voice Chat Page/Title Text
+# en: Enable Voice Chat?
+18128247670095872	Включить голосовой чат?
+
+# Main Menu/Main Menu/Canvas/Start Screen/Analytics Page/Title Text
+# en: Send Analytics?
+18128319115870208	Отправлять аналитику?
+
+# Main Menu/Main Menu/Canvas/Start Screen/Language Page/Next Button/Text
+# en: NEXT
+18128578453880832	ДАЛЕЕ
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Start Screen/Analytics Page/Privacy Policy Text
+# en: Read our privacy poilcy on our website: https://www.locomotiondevs.com/privacy-policy
+18282247979712512	Политика конфиденциальности на нашем сайте: https://www.locomotiondevs.com/privacy-policy
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Start Screen/Voice Chat Page/Description Text
+# en: To protect players and prevent abuse, Elements Divided uses AI tools to record and analyze voice chat. Toxic behavior will result in a temporary or permanent ban from voice chat.
+24726562314567680	Чтобы защитить игроков и не допустить злоупотреблений, Elements Divided записывает и анализирует голосовой чат с помощью ИИ. Токсичное поведение ведёт к временному или постоянному бану в голосовом чате.
+
+# News
+# en: News
+24747786398777344	Новости
+
+# Element Panel/Prefab Mode in Context/Element Panel/Change Element Button/Change Element Text
+# en: Choose
+25508039570669568	Выбрать
+
+# Element Panel/Prefab Mode in Context/Element Panel/Configure Element Button/Configure Element Text
+# en: Configure
+25508051943866368	Настроить
+
+# Done
+# en: Done
+47557134581678080	Готово
+
+# AscendedMaster
+# en: Ascended Master
+58312375136600064	Повелитель стихий
+
+# Elemental Master Desc
+# en: One player wields all the elements at once with boosted stats! All other players must work together to bring them down!
+58312636668231680	Один игрок владеет всеми стихиями сразу и получает усиленные характеристики! Остальные должны объединиться, чтобы его одолеть!
+
+# You Are Master
+# en: You are the ascended master!
+58317313254277120	Ты — повелитель стихий!
+
+# Defeat Master
+# en: Defeat the ascended master!
+58317389380894720	Победи повелителя стихий!
+
+# Loading/Offset/Canvas/Panel/Text
+# en: Loading...
+62701114965278720	Загрузка...
+
+# Version
+# en: Version {0}
+66007194445639680	Версия {0}
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Disk Full Warning Screen/Text (TMP)
+# en: Error: Disk full or near full. Game may not save correctly. Please free up space on your device.
+69595985126801408	Ошибка: диск заполнен или почти заполнен. Игра может сохраняться некорректно. Освободи место на устройстве.
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Update Warning Screen/Text (TMP)
+# en: You are playing an out of date version of Elements Divided. Please update as soon as possible.
+69596060682993664	У тебя устаревшая версия Elements Divided. Обнови игру как можно скорее.
+
+# Review Chicken/Review Chicken/screen main menu mod/Text (TMP)
+# en: Please leave a review if you like our game!!!
+77984196517609472	Оставь отзыв, если тебе нравится наша игра!!!
+
+# Mastery Unlock
+# en: Reach mastery level {0} to unlock
+79770803176390656	Достигни уровня мастерства {0}, чтобы открыть
+
+# Menu Scene/Menu Scene/Streamer Screen/Offset/Canvas/Panel/Text
+# en: Streamer in main menu...
+88153306308198400	Стример в главном меню...
+
+# Coming Soon
+# en: Coming Soon!
+90728091701657600	Скоро!
+
+# Coming Soon December
+# en: Coming Soon December 2025
+92793935869341696	Скоро — декабрь 2025
+
+# Beta Warning
+# en: You might be on a beta version of the game. This version has a limited player base. If you think this is in error, please email contact@locomotiondevs.com.
+93558029895430144	Возможно, у тебя бета-версия игры. В этой версии мало игроков. Если считаешь, что это ошибка, напиши на contact@locomotiondevs.com.
+
+# Event/1 Year Popup
+# en: Happy 1 Year Anniversary! You've unlocked exclusive cosmetics and earn 2× XP for the duration of the event.
+159200000000000001	С первой годовщиной! Тебе открыта эксклюзивная косметика, а опыта на время события дают вдвое больше.
+
+# Menu Scene/Menu Scene/Main Menu/Canvas/Main Screen/Left Buttons/Friends Button/Friends Button
+# en: FRIENDS
+179361960595734528	ДРУЗЬЯ
+
+# Internet Error
+# en: Error: No internet connection.\\nPlease check your connection, then restart the game.
+179362416281698304	Ошибка: нет подключения к интернету.\\nПроверь соединение и перезапусти игру.
+
+# Tomahawk Error
+# en: Tomahawk Error: Unable to verify files.\nReinstall game, ensure your client is up to date, then try again later.\nIf you continue encountering errors, please email support@locomotiondevs.com
+179362925965131776	Ошибка Tomahawk: не удалось проверить файлы.\nПереустанови игру, убедись, что клиент обновлён, и попробуй позже.\nЕсли ошибки продолжаются, напиши на support@locomotiondevs.com
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Friends Screen/Friends Scroll View/Viewport/Content/Incoming Requests Section Title
+# en: Incoming Requests
+179366494374117376	Входящие заявки
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Friends Screen/Friends Scroll View/Viewport/Content/Outgoing Requests Section Title
+# en: Outgoing Requests
+179366517837053952	Исходящие заявки
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Friends Screen/Friends Scroll View/Viewport/Content/Blocks Section Title
+# en: Blocked Players
+179366553815793664	Заблокированные игроки
+
+# Main Menu/Prefab Mode in Context/Main Menu/Canvas/Friends Screen/Friends Scroll View/Viewport/Content/Friends Section Title
+# en: Friends
+179366613479768064	Друзья

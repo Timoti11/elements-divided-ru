@@ -1,0 +1,84 @@
+# Земля → Металл
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Metal Armor
+# en: Metal Armor
+100733862044680192	Металлическая броня
+
+# Metal Armor Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then push both hands apart to start summoning metal armor. Metal armor increases your speed but can be shattered.
+100734304044630016	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем разведи руки — тело покроется металлической бронёй. Она ускоряет тебя, но её можно разбить.
+
+# Hand MetalArmor
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then push both hands apart to start summoning metal armor. Metal armor increases your speed but can be shattered.
+128382734292140033	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем разведи руки — тело покроется металлической бронёй. Она ускоряет тебя, но её можно разбить.
+
+# Metal Blades
+# en: Metal Blades
+100734324697382912	Металлические клинки
+
+# Metal Blades Desc
+# en: While holding a boulder or a metal shard, pull it backwards towards your hand to form a metal blade. Hold <color=#F8EE50>Grip</color> to send it out a short distance to grab a surface. Throw it by releasing <color=#F8EE50>Trigger</color>.
+100734572526223360	С валуном или металлическим осколком в руке потяни его к себе — получится металлический клинок. Зажми <color=#F8EE50>Хват</color>, чтобы выстрелить им недалеко и зацепиться за поверхность, а чтобы метнуть, отпусти <color=#F8EE50>Курок</color>.
+
+# Hand MetalBlades
+# en: While holding a boulder or a metal shard, pull it backwards towards your hand to form a metal blade. Hold <color=#F8EE50>Palm Up</color> to send it out a short distance to grab a surface. Throw it by releasing <color=#F8EE50>Fist</color>.
+128382734292140034	С валуном или металлическим осколком в руке потяни его к себе — получится металлический клинок. Удерживай <color=#F8EE50>Ладонь вверх</color>, чтобы выстрелить им недалеко и зацепиться за поверхность, а чтобы метнуть, разожми <color=#F8EE50>Кулак</color>.
+
+# Metal Blast
+# en: Metal Blast
+100734585138495488	Металлический залп
+
+# Metal Blast Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then push both hands forward and release <color=#F8EE50>Trigger</color> to launch several metal shards.
+100734618864893952	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку. Затем выброси обе руки вперёд и отпусти <color=#F8EE50>Курок</color> — полетит веер металлических осколков.
+
+# Hand MetalBlast
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then push both hands forward and release <color=#F8EE50>Fist</color> to launch several metal shards.
+128382734292140035	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку. Затем выброси обе руки вперёд и разожми <color=#F8EE50>Кулак</color> — полетит веер металлических осколков.
+
+# Metal Shard
+# en: Metal Shard
+100734716931915776	Металлический осколок
+
+# Metal Shard Desc
+# en: Hold <color=#F8EE50> Trigger</color> with your hand in the air to summon a metal shard. Release <color=#F8EE50> Trigger</color> to throw. You can also summon metal shards by holding <color=#F8EE50>both Triggers</color> with your hands close together to start charging, then pushing one hand forward to shoot a metal shard.
+100734742533947392	Подними руку и зажми <color=#F8EE50>Курок</color> — появится металлический осколок. Чтобы метнуть, отпусти <color=#F8EE50>Курок</color>. Есть и другой способ: сведи ладони, зажми <color=#F8EE50>оба Курка</color> и выброси одну руку вперёд — она выстрелит осколком.
+
+# Hand MetalShard
+# en: Hold <color=#F8EE50> Fist</color> with your hand in the air to summon a metal shard. Release <color=#F8EE50> Fist</color> to throw. You can also summon metal shards by holding <color=#F8EE50>both Fists</color> with your hands close together to start charging, then pushing one hand forward to shoot a metal shard.
+128382734292140036	Подними руку и сожми <color=#F8EE50>Кулак</color> — появится металлический осколок. Чтобы метнуть, разожми <color=#F8EE50>Кулак</color>. Есть и другой способ: сведи ладони, сожми <color=#F8EE50>оба Кулака</color> и выброси одну руку вперёд — она выстрелит осколком.
+
+# Metal Whip
+# en: Metal Whips
+100734753606909952	Металлические хлысты
+
+# Metal Whip Desc
+# en: Hold both <color=#F8EE50>Triggers</color>, pointing the cursors in the air to summon metal whips. Hold corresponding <color=#F8EE50>Grips</color> to create a hook and send the whip forward. Attaching to anything will start reeling in the metal whip.
+100734776222597120	Направь курсоры в воздух и зажми оба <color=#F8EE50>Курка</color> — появятся металлические хлысты. Зажми <color=#F8EE50>Хват</color> на нужной руке, и хлыст с крюком вылетит вперёд. Зацепившись за что-нибудь, он начнёт наматываться обратно.
+
+# Hand MetalWhip
+# en: Hold both <color=#F8EE50>Fists</color>, pointing the cursors in the air to summon metal whips. Hold corresponding <color=#F8EE50>Palms Up</color> to create a hook and send the whip forward. Attaching to anything will start reeling in the metal whip.
+128382734292140037	Направь курсоры в воздух и сожми оба <color=#F8EE50>Кулака</color> — появятся металлические хлысты. Удерживай <color=#F8EE50>Ладонь вверх</color> на нужной руке, и хлыст с крюком вылетит вперёд. Зацепившись за что-нибудь, он начнёт наматываться обратно.
+
+# Metal Blade Rain
+# en: Metal Blade Rain
+189262726421114880	Дождь клинков
+
+# Metal Blade Rain Short Desc
+# en: Ground-targeted metal blade rain zone.
+189262726492418049	Дождь металлических клинков по области на земле.
+
+# Metal Blade Rain Desc
+# en: Channel both Grips to aim, then rain piercing metal blades over a large ground zone.
+189262726492418048	Удерживай оба Хвата, чтобы прицелиться, — и на большой участок земли обрушится дождь металлических клинков.
+
+# Metal Blade Rain Desc Index
+# en: Channel both Grips to aim, then rain piercing metal blades over a large ground zone.
+189262726492418050	Удерживай оба Хвата, чтобы прицелиться, — и на большой участок земли обрушится дождь металлических клинков.
+
+# Hand MetalBladeRain
+# en: Channel both Palms Up to aim, then rain piercing metal blades over a large ground zone.
+189262726492418051	Удерживай обе Ладони вверх, чтобы прицелиться, — и на большой участок земли обрушится дождь металлических клинков.

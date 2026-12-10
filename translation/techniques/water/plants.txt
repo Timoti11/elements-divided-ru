@@ -1,0 +1,84 @@
+# Вода → Растения
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Poison Needle
+# en: Poison Needle
+100770864374923264	Ядовитая игла
+
+# Poison Needle Desc
+# en: While holding a vine, press <color=#F8EE50>Grip</color> to fire a poison needle out of the end of the vine.
+100770918192037888	Когда в руке лоза, нажми <color=#F8EE50>Хват</color> — с её кончика сорвётся ядовитая игла.
+
+# Hand PlantsPoisonNeedle
+# en: While holding a vine, press <color=#F8EE50>Palm Up</color> to fire a poison needle out of the end of the vine.
+128382734292140038	Когда в руке лоза, поверни <color=#F8EE50>Ладонь вверх</color> — с её кончика сорвётся ядовитая игла.
+
+# Poison Spore
+# en: Poison Spore
+100771245591019520	Ядовитая спора
+
+# Poison Spore Desc
+# en: Press <color=#F8EE50>Trigger</color> while holding your hand to your opposite side to summon a poison spore. Poison spores can be thrown by releasing <color=#F8EE50>Trigger</color>. Poison spores will detonate when an opponent goes near them.
+100771269574049792	Заведи руку к противоположному боку и нажми <color=#F8EE50>Курок</color> — появится ядовитая спора. Чтобы метнуть её, отпусти <color=#F8EE50>Курок</color>. Спора взрывается, когда рядом оказывается противник.
+
+# Hand PlantsPoisonSpore
+# en: Press <color=#F8EE50>Fist</color> while holding your hand to your opposite side to summon a poison spore. Poison spores can be thrown by releasing <color=#F8EE50>Fist</color>. Poison spores will detonate when an opponent goes near them.
+128382734292140039	Заведи руку к противоположному боку и сожми <color=#F8EE50>Кулак</color> — появится ядовитая спора. Чтобы метнуть её, разожми <color=#F8EE50>Кулак</color>. Спора взрывается, когда рядом оказывается противник.
+
+# Plant Turret
+# en: Plant Turret
+100780251420213248	Растение-турель
+
+# Plant Turret Desc
+# en: Hold both <color=#F8EE50>Triggers</color> and point them underground, then pull up to summon a plant turret. Plant turrets automatically fire poison needles at nearby opponents.
+100780315005861888	Опусти оба курсора под землю, зажми оба <color=#F8EE50>Курка</color> и потяни руки вверх — вырастет растение-турель. Оно само стреляет ядовитыми иглами по противникам поблизости.
+
+# Hand PlantsTurret
+# en: Hold both <color=#F8EE50>Fists</color> and point them underground, then pull up to summon a plant turret. Plant turrets automatically fire poison needles at nearby opponents.
+128382734292140040	Опусти оба курсора под землю, сожми оба <color=#F8EE50>Кулака</color> и потяни руки вверх — вырастет растение-турель. Оно само стреляет ядовитыми иглами по противникам поблизости.
+
+# Plant Vine
+# en: Plant Vine
+100781176973082624	Лоза
+
+# Plant Vine Desc
+# en: Hold <color=#F8EE50>Trigger</color> and point the cursor underground to start charging a water geyser. Once the effect becomes plant-like, lifting up will summon a vine. Moving the end of the vine will leave a spiky trail behind it, dealing damage to any enemy that touches it. Release <color=#F8EE50>Trigger</color> to throw the vine in an arc.
+100781206559703040	Опусти курсор под землю и зажми <color=#F8EE50>Курок</color>, чтобы зарядить гейзер. Когда из земли полезет зелень, потяни руку вверх — вырастет лоза. Кончик лозы оставляет за собой шипастый след, который ранит всех, кто его коснётся. Отпусти <color=#F8EE50>Курок</color>, чтобы метнуть лозу по дуге.
+
+# Hand PlantsVineGrowth
+# en: Hold <color=#F8EE50>Fist</color> and point the cursor underground to start charging a water geyser. Once the effect becomes plant-like, lifting up will summon a vine. Moving the end of the vine will leave a spiky trail behind it, dealing damage to any enemy that touches it. Release <color=#F8EE50>Fist</color> to throw the vine in an arc.
+128382734292140041	Опусти курсор под землю и сожми <color=#F8EE50>Кулак</color>, чтобы зарядить гейзер. Когда из земли полезет зелень, потяни руку вверх — вырастет лоза. Кончик лозы оставляет за собой шипастый след, который ранит всех, кто его коснётся. Разожми <color=#F8EE50>Кулак</color>, чтобы метнуть лозу по дуге.
+
+# Vine Tentacles
+# en: Vine Tentacles
+100782009647284224	Щупальца-лозы
+
+# Vine Tentacles Desc
+# en: Hold both <color=#F8EE50>Triggers</color>, pointing the cursors in the air to summon vine tentacles. Hold corresponding <color=#F8EE50>Grips</color> to both grow the vines and to grab onto targets. The vine tentacles are stronger but slower than the water tentacles.
+100782041054232576	Направь курсоры в воздух и зажми оба <color=#F8EE50>Курка</color> — появятся щупальца-лозы. Зажми <color=#F8EE50>Хват</color> на нужной руке, чтобы лоза росла и хватала цель. Лозы сильнее водяных щупалец, но медленнее.
+
+# Hand PlantsVineTentacles
+# en: Hold both <color=#F8EE50>Fists</color>, pointing the cursors in the air to summon vine tentacles. Hold corresponding <color=#F8EE50>Palms Up</color> to both grow the vines and to grab onto targets. The vine tentacles are stronger but slower than the water tentacles.
+128382734292140042	Направь курсоры в воздух и сожми оба <color=#F8EE50>Кулака</color> — появятся щупальца-лозы. Удерживай <color=#F8EE50>Ладонь вверх</color> на нужной руке, чтобы лоза росла и хватала цель. Лозы сильнее водяных щупалец, но медленнее.
+
+# Leaf Tornado
+# en: Leaf Tornado
+181615359702167553	Торнадо из листьев
+
+# Leaf Tornado Short Desc
+# en: Summon a leaf tornado that wanders and damages nearby enemies.
+181615359702167555	Призови торнадо из листьев, которое блуждает и ранит врагов поблизости.
+
+# Leaf Tornado Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and point at the ground where you want it to appear. A leaf tornado will spawn and wander randomly, pulling in and damaging enemies.
+181615359702167554	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и укажи место на земле. Там поднимется торнадо из листьев: оно бродит само по себе, затягивает врагов и ранит их.
+
+# Leaf Tornado Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and point at the ground where you want it to appear. A leaf tornado will spawn and wander randomly, pulling in and damaging enemies.
+181615359702167556	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и укажи место на земле. Там поднимется торнадо из листьев: оно бродит само по себе, затягивает врагов и ранит их.
+
+# Hand PlantsLeafTornado
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at the ground where you want it to appear. A leaf tornado will spawn and wander randomly, pulling in and damaging enemies.
+128382734292140070	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и укажи место на земле. Там поднимется торнадо из листьев: оно бродит само по себе, затягивает врагов и ранит их.

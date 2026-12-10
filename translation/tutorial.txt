@@ -1,0 +1,212 @@
+# Обучение: подсказки на тренировке, экраны обучения
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Tutorial/Tutorial
+# en: Welcome to <color="yellow">Elements Divided</color>! Ready to claim victory in the elemental arena? First, you must learn the basics…
+53637586272256	Добро пожаловать в <color="yellow">Elements Divided</color>! Готов побеждать на арене стихий? Сначала освой основы…
+
+# Tutorial/Tutorial 1
+# en: <color="yellow">Punch</color> the target dummy with your <color="yellow">hands.</color> <color="yellow">Faster punches</color> cause <color="yellow">greater damage!</color>
+53646515945472	<color="yellow">Бей</color> по манекену <color="yellow">руками.</color> <color="yellow">Чем быстрее удар,</color> тем <color="yellow">больше урон!</color>
+
+# Tutorial/Tutorial 2
+# en: Press <color="yellow">both Grip Buttons</color> or hold hands in front of your face to block. A <color="yellow">perfect block</color> timed just right, nullifies all damage. <color="yellow">Block for five seconds!</color>
+53648470491136	Зажми <color="yellow">оба Хвата</color> (кнопки под средними пальцами) или держи руки перед лицом, чтобы блокировать. <color="yellow">Идеальный блок</color>, поставленный точно вовремя, гасит весь урон. <color="yellow">Продержи блок пять секунд!</color>
+
+# Tutorial/Tutorial 3
+# en: Hold <color="yellow">either Grip Button</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand.<color="yellow">Try dashing three times!</color>
+53652958396416	Зажми <color="yellow">любой Хват</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. <color="yellow">Сделай три рывка!</color>
+
+# Tutorial/Tutorial 4
+# en: <color="yellow">Choose an element</color> to focus on—this can be changed later. <color="yellow">Stay on the platform to confirm your selection.</color>
+53658109001728	<color="yellow">Выбери стихию</color>, с которой начнёшь — её можно сменить позже. <color="yellow">Стой на платформе, чтобы подтвердить выбор.</color>
+
+# Tutorial/Tutorial 5
+# en: <color="yellow">Leveling up</color> an element unlocks unique abilities! <color="yellow">Gain experience</color> in various ways, like <color="yellow">dealing damage to opponents.</color> Try <color="yellow">attacking the old master</color> to gain experience!
+53660654944256	<color="yellow">Повышение уровня</color> стихии открывает уникальные способности! <color="yellow">Опыт</color> дают за многое, например <color="yellow">за урон по противникам.</color> Попробуй <color="yellow">атаковать старого мастера</color>, чтобы получить опыт!
+
+# Tutorial/Tutorial 6
+# en: Now it's time for your final test, prepare to duel the old master!
+53673414017024	Пришло время последнего испытания — приготовься к дуэли со старым мастером!
+
+# Tutorial/Tutorial 7
+# en: Defeat the old master!
+53676652019712	Победи старого мастера!
+
+# Tutorial/Tutorial 8
+# en: Congratulations! <color="yellow">Exit through this door</color> to access the <color="yellow">main menu.</color> The elemental arena awaits!
+53679206350848	Поздравляем! <color="yellow">Выйди через эту дверь</color>, чтобы попасть в <color="yellow">главное меню.</color> Арена стихий ждёт!
+
+# Tutorial/Tutorial 9
+# en: Hold <color="yellow">Trigger,</color> aim toward the ground and pull up to summon a boulder. Hold the trigger longer underground to enhance the boulder. <color="yellow"> Release</color> the trigger with a <color="yellow">throwing gesture</color> to launch the boulder. <color="yellow">Momentum</color> determines damage. <color="yellow"> Destroy these two targets!</color>
+53684998684672	Наведи руку на землю, зажми <color="yellow">Курок</color> и потяни вверх, чтобы призвать валун. Чем дольше держишь курок под землёй, тем мощнее валун. <color="yellow">Отпусти</color> курок <color="yellow">с замахом</color>, чтобы метнуть валун. Урон зависит от <color="yellow">силы броска</color>. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 10
+# en: Hold <color="yellow">Trigger</color> to summon a water stream. Release triggers with a <color="yellow">throwing gesture</color> to launch, or <color="yellow">hold</color> it for close-range attacks. <color="yellow">Momentum</color> determines damage. <color="yellow">Destroy these two targets!</color> 
+53687540432896	Зажми <color="yellow">Курок</color>, чтобы призвать водный поток. Отпусти курок <color="yellow">с замахом</color>, чтобы метнуть его, или <color="yellow">удерживай</color> для атак вблизи. Урон зависит от <color="yellow">силы броска</color>. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 11
+# en: Hold <color="yellow">Trigger</color> to summon a fire bolt. <color="yellow">Release</color> the trigger with a <color="yellow">throwing gesture</color> to launch the fire bolt. <color="yellow">Destroy these two targets!</color>
+53689448841216	Зажми <color="yellow">Курок</color>, чтобы призвать огненный заряд. <color="yellow">Отпусти</color> курок <color="yellow">с замахом</color>, чтобы метнуть его. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 12
+# en: Hold <color="yellow">Trigger</color> to summon an air stream. <color="yellow">Release</color> the trigger with a <color="yellow">throwing gesture</color> to launch the stream. Hold the air stream longer to increase damage. <color="yellow">Destroy these two targets!</color>
+53691348860928	Зажми <color="yellow">Курок</color>, чтобы призвать воздушный поток. <color="yellow">Отпусти</color> курок <color="yellow">с замахом</color>, чтобы метнуть его. Чем дольше держишь поток, тем больше урон. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 13
+# en: Hold <color="yellow"> both Triggers,</color> aim toward the ground and pull up to summon an earth wall. Hold the trigger longer underground to strengthen the wall. <color="yellow">Destroy these two targets!</color>
+53693890609152	Наведи руки на землю, зажми <color="yellow">оба Курка</color> и потяни вверх, чтобы призвать каменную стену. Чем дольше держишь курки под землёй, тем прочнее стена. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 14
+# en: Hold <color="yellow">both Triggers,</color> aim toward the ground and pull up to summon a water wave. Hold the trigger longer underground to strengthen the wave. <color="yellow">Ride the wave</color> by holding it <color="yellow">beneath your feet,</color> or <color="yellow">launch it</color> by <color="yellow">pushing while releasing</color> both triggers. <color="yellow">Momentum</color> determines damage. <color="yellow">Destroy these two targets!</color>
+53696453328896	Наведи руки на землю, зажми <color="yellow">оба Курка</color> и потяни вверх, чтобы призвать волну. Чем дольше держишь курки под землёй, тем мощнее волна. <color="yellow">Катайся на волне</color>, удерживая её <color="yellow">под ногами,</color> или <color="yellow">запусти её</color>, <color="yellow">толкнув руками и отпустив</color> оба курка. Урон зависит от <color="yellow">силы толчка</color>. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 15
+# en: Hold <color="yellow"> both Triggers</color> with hands apart to charge flamethrowers. <color="yellow">Punch while holding Triggers</color> to unleash flames. <color="yellow">Destroy these two targets!</color>
+53699632611328	Зажми <color="yellow">оба Курка</color>, разведя руки, чтобы зарядить огнемёты. <color="yellow">Бей, удерживая Курки</color>, чтобы выпустить пламя. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 16
+# en: Hold <color="yellow">both Triggers apart</color> to summon an air shield that blocks damage and explodes when released. Hold both Triggers apart, bring your <color="yellow">hands together,</color> then <color="yellow">push</color> and <color="yellow">release triggers</color> to launch an air ball. <color="yellow">Destroy these two targets!</color>
+53701532631040	Зажми <color="yellow">оба Курка, разведя руки</color>, чтобы призвать воздушный щит: он блокирует урон и взрывается, когда его отпускаешь. Зажми оба Курка, разведя руки, <color="yellow">сведи руки вместе,</color> затем <color="yellow">толкни</color> и <color="yellow">отпусти курки</color>, чтобы запустить воздушное ядро. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial/Hints/Walking Hint
+# en: Move the <color="yellow">Left Joystick</color> to walk
+54549574762496	Наклоняй <color="yellow">левый стик</color>, чтобы ходить
+
+# Tutorial/Tutorial/Hints/Walking Hint 2
+# en: Use the <color="yellow">Left Touchpad</color> to walk
+54554905722880	Используй <color="yellow">левый тачпад</color>, чтобы ходить
+
+# Tutorial/Tutorial/Hints/Turning Hint
+# en: Move the <color="yellow">Right Joystick</color> to turn
+54909785784320	Наклоняй <color="yellow">правый стик</color>, чтобы поворачиваться
+
+# Tutorial/Tutorial/Hints/Turning Hint 2
+# en: Use the <color="yellow">Right Touchpad</color> to turn
+54913774567424	Используй <color="yellow">правый тачпад</color>, чтобы поворачиваться
+
+# Tutorial/Tutorial/Hints/Jumping Hint
+# en: Press the <color="yellow">Right A Button</color> to jump and press again in the air to double jump
+54941637328896	Нажми <color="yellow">кнопку A на правом контроллере</color>, чтобы прыгнуть. Нажми ещё раз в воздухе для двойного прыжка
+
+# Tutorial/Tutorial/Hints/Jumping Hint 1
+# en: Press the <color="yellow">A Button</color> to jump and press again in the air to double jump
+54944908886016	Нажми <color="yellow">кнопку A</color>, чтобы прыгнуть. Нажми ещё раз в воздухе для двойного прыжка
+
+# Tutorial/Tutorial/Hints/Jumping Hint 2
+# en: Press the <color="yellow">Right Touchpad Up</color> to jump and press again in the air to double jump
+54948213997568	Нажми <color="yellow">вверх на правом тачпаде</color>, чтобы прыгнуть. Нажми ещё раз в воздухе для двойного прыжка
+
+# Tutorial Screens/Prefab Mode in Context/Tutorial Screens/Canvas/Top Bar Layout/Basic Moves Button/Text
+# en: Basic
+1211119956312064	Основы
+
+# Tutorial Screens/Prefab Mode in Context/Tutorial Screens/Canvas/Top Bar Layout/Elemental Moves Button/Text
+# en: Elemental
+1211140382572544	Стихии
+
+# Tutorial Screens/Prefab Mode in Context/Tutorial Screens/Canvas/Top Bar Layout/Ultimate Moves Button/Text
+# en: Ultimate
+1211152835461120	Ульта
+
+# Tutorial Screens/Prefab Mode in Context/Tutorial Screens/Canvas/Content/Bottom Stats/Star Stat/Name Text
+# en: Power
+1430223187263488	Сила
+
+# Tutorial Screens/Prefab Mode in Context/Tutorial Screens/Canvas/Content/Bottom Stats/Star Stat/Name Text 1
+# en: Range
+1430243093430272	Дальность
+
+# Tutorial Screens/Prefab Mode in Context/Tutorial Screens/Canvas/Content/Bottom Stats/Star Stat/Name Text 2
+# en: Speed
+1430257010130944	Скорость
+
+# Block time
+# en: Block time
+1511614956617728	Время блока
+
+# seconds
+# en: seconds
+1511681352450048	сек.
+
+# Dashes
+# en: Dashes
+1511721101869056	Рывки
+
+# Targets destroyed
+# en: Targets destroyed
+1511856410116096	Мишеней уничтожено
+
+# Skip Tutorial
+# en: Skip Tutorial
+6574725837275136	Пропустить обучение
+
+# Play tutorial for #
+# en: Play tutorial for {0}?
+9495269331091456	Пройти обучение: {0}?
+
+# Index Dashing Tutorial
+# en: Hold <color="yellow">either B Button</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand.<color="yellow">Try dashing three times!</color>
+18117321977937920	Зажми <color="yellow">любую кнопку B</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. <color="yellow">Сделай три рывка!</color>
+
+# Tutorial UI/Prefab Mode in Context/Tutorial UI/Canvas (Screensaver)/Screensaver (1)/Text (TMP)
+# en: Tutorials
+25781588113932288	Обучение
+
+# Tutorial/Tutorial/Hints/Walking Hint 1
+# en: Point with <color="yellow">Left Hand</color> to walk
+128092165451988992	Укажи <color="yellow">левой рукой</color>, чтобы идти
+
+# Tutorial/Tutorial/Hints/Turning Hint 1
+# en: Point with <color="yellow">Right Hand</color> to turn
+128092181675556864	Укажи <color="yellow">правой рукой</color>, чтобы поворачиваться
+
+# Tutorial/Tutorial/Hints/Jumping Hint 3
+# en: Point with <color="yellow">Right Hand Up</color> to jump
+128092205570506752	Укажи <color="yellow">правой рукой вверх</color>, чтобы прыгнуть
+
+# Hand Dashing Tutorial
+# en: Hold <color="yellow">either Palm Up</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand.<color="yellow">Try dashing three times!</color>
+128104410093371392	Поверни <color="yellow">любую ладонь вверх</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. <color="yellow">Сделай три рывка!</color>
+
+# Hand Blocking Tutorial
+# en: Press <color="yellow">both Palms Up</color> or hold hands in front of your face to block. A <color="yellow">perfect block</color> timed just right, nullifies all damage. <color="yellow">Block for five seconds!</color>
+128104508491743232	Поверни <color="yellow">обе ладони вверх</color> или держи руки перед лицом, чтобы блокировать. <color="yellow">Идеальный блок</color>, поставленный точно вовремя, гасит весь урон. <color="yellow">Продержи блок пять секунд!</color>
+
+# Tutorial/Tutorial 17
+# en: Hold <color="yellow">Fist</color> aim toward the ground and pull up to summon a boulder. Hold fist longer underground to enhance the boulder. <color="yellow"> Release</color> fist with a <color="yellow">throwing gesture</color> to launch the boulder. <color="yellow">Momentum</color> determines damage. <color="yellow"> Destroy these two targets!</color>
+128682805999091712	Наведи руку на землю, сожми <color="yellow">Кулак</color> и потяни вверх, чтобы призвать валун. Чем дольше держишь кулак под землёй, тем мощнее валун. <color="yellow">Разожми</color> кулак <color="yellow">с замахом</color>, чтобы метнуть валун. Урон зависит от <color="yellow">силы броска</color>. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 18
+# en: Hold <color="yellow">Fist</color> to summon a water stream. Release fists with a <color="yellow">throwing gesture</color> to launch, or <color="yellow">hold</color> it for close-range attacks. <color="yellow">Momentum</color> determines damage. <color="yellow">Destroy these two targets!</color> 
+128682812940664832	Сожми <color="yellow">Кулак</color>, чтобы призвать водный поток. Разожми кулак <color="yellow">с замахом</color>, чтобы метнуть его, или <color="yellow">удерживай</color> для атак вблизи. Урон зависит от <color="yellow">силы броска</color>. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 19
+# en: Hold <color="yellow">Fist</color> to summon a fire bolt. <color="yellow">Release</color> the fist with a <color="yellow">throwing gesture</color> to launch the fire bolt. <color="yellow">Destroy these two targets!</color>
+128682815490801664	Сожми <color="yellow">Кулак</color>, чтобы призвать огненный заряд. <color="yellow">Разожми</color> кулак <color="yellow">с замахом</color>, чтобы метнуть его. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 20
+# en: Hold <color="yellow">Fist</color> to summon an air stream. <color="yellow">Release</color> the fist with a <color="yellow">throwing gesture</color> to launch the stream. Hold the air stream longer to increase damage. <color="yellow">Destroy these two targets!</color>
+128682818183544832	Сожми <color="yellow">Кулак</color>, чтобы призвать воздушный поток. <color="yellow">Разожми</color> кулак <color="yellow">с замахом</color>, чтобы метнуть его. Чем дольше держишь поток, тем больше урон. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 21
+# en: Hold <color="yellow"> both Fists,</color> aim toward the ground and pull up to summon an earth wall. Hold the Fist longer underground to strengthen the wall. <color="yellow">Destroy these two targets!</color>
+128682820138090496	Наведи руки на землю, сожми <color="yellow">оба Кулака</color> и потяни вверх, чтобы призвать каменную стену. Чем дольше держишь кулаки под землёй, тем прочнее стена. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 22
+# en: Hold <color="yellow">both Fists,</color> aim toward the ground and pull up to summon a water wave. Hold the Fist longer underground to strengthen the wave. <color="yellow">Ride the wave</color> by holding it <color="yellow">beneath your feet,</color> or <color="yellow">launch it</color> by <color="yellow">pushing while releasing</color> both fists. <color="yellow">Momentum</color> determines damage. <color="yellow">Destroy these two targets!</color>
+128682822780502016	Наведи руки на землю, сожми <color="yellow">оба Кулака</color> и потяни вверх, чтобы призвать волну. Чем дольше держишь кулаки под землёй, тем мощнее волна. <color="yellow">Катайся на волне</color>, удерживая её <color="yellow">под ногами,</color> или <color="yellow">запусти её</color>, <color="yellow">толкнув руками и разжав</color> оба кулака. Урон зависит от <color="yellow">силы толчка</color>. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 23
+# en: Hold <color="yellow"> both Fists</color> with hands apart to charge flamethrowers. <color="yellow">Punch while holding Fists</color> to unleash flames. <color="yellow">Destroy these two targets!</color>
+128682825410330624	Сожми <color="yellow">оба Кулака</color>, разведя руки, чтобы зарядить огнемёты. <color="yellow">Бей, не разжимая Кулаки</color>, чтобы выпустить пламя. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial 24
+# en: Hold <color="yellow">both Fists apart</color> to summon an air shield that blocks damage and explodes when released. Hold both Fists apart, bring your <color="yellow">hands together,</color> then <color="yellow">push</color> and <color="yellow">release Fists</color> to launch an air ball. <color="yellow">Destroy these two targets!</color>
+128682827318738944	Сожми <color="yellow">оба Кулака, разведя руки</color>, чтобы призвать воздушный щит: он блокирует урон и взрывается, когда его отпускаешь. Сожми оба Кулака, разведя руки, <color="yellow">сведи руки вместе,</color> затем <color="yellow">толкни</color> и <color="yellow">разожми Кулаки</color>, чтобы запустить воздушное ядро. <color="yellow">Уничтожь эти две мишени!</color>
+
+# Tutorial/Tutorial/Hints/Microgesture Hint
+# en: <color="yellow">Microgestures</color> with your <color="yellow">Thumbs</color> can also be used to walk, turn and jump!
+148276798722326528	Ходить, поворачиваться и прыгать можно и <color="yellow">микрожестами</color> <color="yellow">больших пальцев</color>!

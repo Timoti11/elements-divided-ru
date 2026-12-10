@@ -1,0 +1,352 @@
+# Кампания: миссии, сложность, сюжетные тексты по стихиям
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Mission 1
+# en: Opening
+1530347527782400	Начало
+
+# Mission 2
+# en: Cube Bot Assault
+1530408018034688	Атака куб-ботов
+
+# Mission 3
+# en: Under Construction
+1530455283646464	Идёт стройка
+
+# Mission 4
+# en: Space Battle
+1530469934350336	Космическая битва
+
+# Mission 5
+# en: The Shogun's Embers
+1530505229418496	Угли сёгуна
+
+# Mission 6
+# en: Battlebots
+1530516382072832	Битвы роботов
+
+# Mission 7
+# en: March of the Titans
+1530527262097408	Атака титанов
+
+# Mission 8
+# en: Besieged
+1530537861103616	В осаде
+
+# Mission 9
+# en: The Works
+1530548166508544	Завод
+
+# Mission 10
+# en: Arena in the Arena
+1530559960891392	Арена на арене
+
+# Easy
+# en: Easy
+1532518847660032	Легко
+
+# Medium
+# en: Normal
+1532533850685440	Средне
+
+# Hard
+# en: Hard
+1532547649945600	Сложно
+
+# Very Hard
+# en: Very Hard
+1532560560013312	Очень сложно
+
+# Impossible
+# en: Impossible
+1532575126831104	Невозможно
+
+# Easy Desc
+# en: A great starting point if you're new to Elements Divided. Enemies deal less damage.
+1532599139221504	Отличный старт, если ты новичок в Elements Divided. Враги наносят меньше урона.
+
+# Medium Desc
+# en: The average difficulty, good for players who are familiar with VR. Enemies have normal stats.
+1532623055142912	Средняя сложность, подходит игрокам, знакомым с VR. У врагов обычные характеристики.
+
+# Hard Desc
+# en: If you want more of a challenge. Enemies have lots more health and will attack in groups.
+1532679191707648	Для тех, кто хочет попотеть. У врагов намного больше здоровья, и они атакуют группами.
+
+# Very Hard Desc
+# en: For expert players only. Enemies move very fast and have increased health and damage.
+1532702696587264	Только для экспертов. Враги очень быстро двигаются, у них больше здоровья и урона.
+
+# Impossible Desc
+# en: Basically impossible. You will lose. Enemies have tons of stat bonuses and will attack relentlessly.
+1532719096315904	Практически невозможно. Ты проиграешь. У врагов куча бонусов к характеристикам, и они атакуют без передышки.
+
+# Survive # waves of enemies
+# en: Survive {0} waves of enemies.
+17486048502661120	Отбей волны врагов: {0}.
+
+# Cleared!
+# en: Cleared!
+50045253038030848	Пройдено!
+
+# Not Cleared
+# en: Not Cleared
+50045269282570240	Не пройдено
+
+# Campaign/Fire/Title
+# en: Fire in the Machine
+220347432075882496	Огонь в машине
+
+# Campaign/Fire/Description
+# en: SufferCorp's machines are tearing through the city. Fight through their operation and shut the reactor down.
+220347432327540736	Машины SufferCorp разносят город. Сорви их операцию и заглуши реактор.
+
+# Campaign/Fire/1/Lore
+# en: SufferCorp's machines are hurting people across Scifi City. Protect the residents and find out what the company is after.
+220347432327540737	Машины SufferCorp калечат людей по всему Городу будущего. Защити жителей и выясни, что нужно компании.
+
+# Campaign/Fire/2/Lore
+# en: That evidence made SufferCorp move fast. They locked you in the Octagon to keep you quiet. Fight your way out.
+220347432327540738	Улики заставили SufferCorp занервничать. Тебя заперли в Октагоне, чтобы ты молчал. Пробейся наружу.
+
+# Campaign/Fire/3/Lore
+# en: You escaped the Octagon and found the construction site feeding their machines. Tear it down before it spreads through the city.
+220347432327540739	Ты выбрался из Октагона и нашёл стройку, которая питает их машины. Снеси её, пока это не расползлось по городу.
+
+# Campaign/Fire/4/Lore
+# en: The site is down, but the power lines are still live. Find the portals feeding the reactor and shut them down.
+220347432327540740	Стройка уничтожена, но линии питания всё ещё под напряжением. Найди порталы, питающие реактор, и закрой их.
+
+# Campaign/Fire/5/Lore
+# en: The portals are closed. Reach the reactor core before SufferCorp can restore it, and destroy the core.
+220347432327540741	Порталы закрыты. Доберись до ядра реактора раньше, чем SufferCorp его восстановит, и уничтожь ядро.
+
+# Campaign/Water/Title
+# en: Undertow Conspiracy
+220347432327540742	Подводный заговор
+
+# Campaign/Water/Description
+# en: A robbery at the beach leads into SufferCorp's hidden conspiracy. Follow the trail and bring it into the open.
+220347432327540743	Ограбление на пляже выводит на тайный заговор SufferCorp. Иди по следу и вытащи всё на свет.
+
+# Campaign/Water/1/Lore
+# en: A robbery breaks out on Da Beach. Stop the thieves and search them for clues.
+220347432327540744	На Пляже началось ограбление. Останови воров и обыщи их в поисках улик.
+
+# Campaign/Water/2/Lore
+# en: The robbers fled with SufferCorp's help. Follow them through the streets before the trail goes cold.
+220347432327540745	Грабители сбежали с помощью SufferCorp. Преследуй их по улицам, пока след не остыл.
+
+# Campaign/Water/3/Lore
+# en: The trail ends at SufferCorp's parking structure. Raid the handoff and take their records.
+220347432327540746	След обрывается на парковке SufferCorp. Сорви передачу и забери их записи.
+
+# Campaign/Water/4/Lore
+# en: The records lead to SufferCorp's underground casino. Break its security and confront the people running the scheme.
+220347432327540747	Записи ведут в подпольное казино SufferCorp. Разнеси охрану и разберись с теми, кто заправляет схемой.
+
+# Campaign/Water/5/Lore
+# en: The casino was hiding SufferCorp's ultimate weapon. Face it on the Chessboard and drag the conspiracy into the open.
+220347432327540748	В казино прятали главное оружие SufferCorp. Сразись с ним на Шахматной доске и раскрой заговор.
+
+# Campaign/Earth/Title
+# en: Relics of the Living Desert
+220347432327540749	Реликвии живой пустыни
+
+# Campaign/Earth/Description
+# en: SufferCorp is hunting an ancient desert artifact. Protect the people in their path and keep the relic safe.
+220347432327540750	SufferCorp охотится за древним артефактом пустыни. Защити людей на их пути и сбереги реликвию.
+
+# Campaign/Earth/1/Lore
+# en: SufferCorp has attacked your desert outpost while hunting an ancient artifact. Hold Desert Tower and pick up the raiders' trail.
+220347432327540751	SufferCorp напала на твой пустынный аванпост в погоне за древним артефактом. Удержи Башню в пустыне и возьми след налётчиков.
+
+# Campaign/Earth/2/Lore
+# en: The raiders have left Desert Tower. Stop them before they cross the bridge into the desert.
+220347432327540752	Налётчики ушли из Башни в пустыне. Останови их, пока они не перешли мост в пустыню.
+
+# Campaign/Earth/3/Lore
+# en: You held the bridge, but the hunt continues. Protect the village in SufferCorp's path.
+220347432327540753	Мост удержан, но охота продолжается. Защити деревню на пути SufferCorp.
+
+# Campaign/Earth/4/Lore
+# en: The village points you toward the tombs. Break SufferCorp's fortress before they reach the burial grounds.
+220347432327540754	В деревне подсказали путь к гробницам. Разбей крепость SufferCorp, пока они не добрались до захоронений.
+
+# Campaign/Earth/5/Lore
+# en: The fortress has fallen, but SufferCorp has reached the tombs. Stop them from taking the artifact.
+220347432327540755	Крепость пала, но SufferCorp добралась до гробниц. Не дай им забрать артефакт.
+
+# Campaign/Air/Title
+# en: The Wind Against Steel
+220347432327540756	Ветер против стали
+
+# Campaign/Air/Description
+# en: SufferCorp is raiding the temples. Defend the shrines and drive their champions out.
+220347432327540757	SufferCorp грабит храмы. Защити святилища и прогони их чемпионов.
+
+# Campaign/Air/1/Lore
+# en: SufferCorp is raiding your shrine. Defend it and find out why they came.
+220347432327540758	SufferCorp грабит твоё святилище. Защити его и выясни, зачем они пришли.
+
+# Campaign/Air/2/Lore
+# en: Your shrine is safe, but the other temples are not. Help the defenders at Shogun.
+220347432327540759	Твоё святилище в безопасности, а другие храмы — нет. Помоги защитникам на Сёгуне.
+
+# Campaign/Air/3/Lore
+# en: The defenders at Shogun held, and the raiders' orders point to Quadrants. Follow them and find who is in charge.
+220347432327540760	Защитники на Сёгуне выстояли, а приказы налётчиков указывают на Квадранты. Иди по следу и выясни, кто главный.
+
+# Campaign/Air/4/Lore
+# en: The raiders' orders name SufferCorp's champions. Face them in the gladiator pits before you can reach the one in charge.
+220347432327540761	В приказах налётчиков названы чемпионы SufferCorp. Сразись с ними в гладиаторских ямах, чтобы добраться до главного.
+
+# Campaign/Air/5/Lore
+# en: The champions have fallen. Challenge the leader behind the raids in the Coliseum, in front of everyone.
+220347432327540762	Чемпионы пали. Брось вызов тому, кто стоит за набегами, в Колизее, на глазах у всех.
+
+# Preparing for Next Mission In
+# en: Preparing for Next Mission In
+220347432327540763	Следующая миссия через
+
+# Campaign/BossRush/Title
+# en: Boss Rush
+220347432327540764	Босс-раш
+
+# Campaign/BossRush/Description
+# en: Every boss stands against you at the same time. Defeat them all.
+220347432327540765	Все боссы выходят против тебя одновременно. Победи их всех.
+
+# Campaign/BossRush/1
+# en: Boss Rush
+220347432327540766	Босс-раш
+
+# Campaign/BossRush/1/Lore
+# en: Every boss stands against you at the same time. Defeat them all.
+220347432327540767	Все боссы выходят против тебя одновременно. Победи их всех.
+
+# Campaign/OldMaster/Title
+# en: The Old Master
+220347432327540768	Старый мастер
+
+# Campaign/OldMaster/Description
+# en: The old master has seen your power and wants to test it himself. This will be your hardest challenge yet...
+220347432327540769	Старый мастер увидел твою силу и хочет испытать её лично. Это будет твоё самое трудное испытание...
+
+# Campaign/OldMaster/1
+# en: The Old Master
+220347432327540770	Старый мастер
+
+# Campaign/OldMaster/1/Lore
+# en: The old master has seen your power and wants to test it himself. This will be your hardest challenge yet...
+220347432327540771	Старый мастер увидел твою силу и хочет испытать её лично. Это будет твоё самое трудное испытание...
+
+# New Campaign Unlocked
+# en: New Campaign Unlocked!
+220347432327540772	Открыта новая кампания!
+
+# Defeat the following enemies
+# en: Defeat the following enemies:
+220347432327540775	Победи следующих врагов:
+
+# Enemies remaining
+# en: {0:plural:{} enemy remaining|{} enemies remaining}
+220347432327540776	Осталось врагов: {0}
+
+# Campaign/Fire/1
+# en: Steel in the Streets
+300000000000000001	Сталь на улицах
+
+# Campaign/Fire/2
+# en: Caged for the Truth
+300000000000000002	В клетке за правду
+
+# Campaign/Fire/3
+# en: Before It Spreads
+300000000000000003	Пока не расползлось
+
+# Campaign/Fire/4
+# en: Cut the Feed
+300000000000000004	Перекрыть подачу
+
+# Campaign/Fire/5
+# en: The Exposed Core
+300000000000000005	Открытое ядро
+
+# Campaign/Fire/6
+# en: Trial of the Inquisitor
+300000000000000006	Суд инквизитора
+
+# Campaign/Water/1
+# en: Clues in the Sand
+300000000000000007	Улики в песке
+
+# Campaign/Water/2
+# en: Before It Goes Cold
+300000000000000008	Пока след не остыл
+
+# Campaign/Water/3
+# en: Seize the Records
+300000000000000009	Захватить записи
+
+# Campaign/Water/4
+# en: Break the House
+300000000000000010	Сорвать банк
+
+# Campaign/Water/5
+# en: The Hidden Weapon
+300000000000000011	Скрытое оружие
+
+# Campaign/Water/6
+# en: The Hunter's Trap
+300000000000000012	Ловушка охотника
+
+# Campaign/Earth/1
+# en: The Artifact's Trail
+300000000000000013	След артефакта
+
+# Campaign/Earth/2
+# en: Stop the Crossing
+300000000000000014	Остановить переправу
+
+# Campaign/Earth/3
+# en: In Their Path
+300000000000000015	На их пути
+
+# Campaign/Earth/4
+# en: The Open Dig
+300000000000000016	Открытые раскопки
+
+# Campaign/Earth/5
+# en: Guard the Relic
+300000000000000017	Защитить реликвию
+
+# Campaign/Earth/6
+# en: The Marshal's Judgment
+300000000000000018	Суд маршала
+
+# Campaign/Air/1
+# en: Why They Came
+300000000000000019	Зачем они пришли
+
+# Campaign/Air/2
+# en: The Other Temples
+300000000000000020	Другие храмы
+
+# Campaign/Air/3
+# en: The Raiders' Orders
+300000000000000021	Приказы налётчиков
+
+# Campaign/Air/4
+# en: The Champions
+300000000000000022	Чемпионы
+
+# Campaign/Air/5
+# en: Before the Public
+300000000000000023	На глазах у всех
+
+# Campaign/Air/6
+# en: The Last Smokestack
+300000000000000024	Последняя труба

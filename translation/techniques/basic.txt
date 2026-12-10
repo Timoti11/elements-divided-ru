@@ -1,0 +1,76 @@
+# Базовые приёмы: удар, блок, рывок, прыжок
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Block
+# en: Block
+1254798683193344	Блок
+
+# Block Short Desc
+# en: A simple block, when timed perfectly, can negate all damage.\n Successful blocks charge your ultimate meter.
+5596115483672576	Обычный блок. Если поставить его точно вовремя, он гасит весь урон. Успешные блоки заряжают шкалу ульты.
+
+# Block Desc
+# en: Hold both <color=#F8EE50>Grip</color> buttons or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster.
+1254807789027328	Чтобы блокировать, зажми оба <color=#F8EE50>Хвата</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее.
+
+# Block Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster.
+22932503572955136	Чтобы блокировать, зажми обе <color=#F8EE50>кнопки B</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее.
+
+# Hand BasicBlock
+# en: Hold both <color=#F8EE50>Palm Up</color> buttons or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster.
+128382734287945743	Чтобы блокировать, держи обе <color=#F8EE50>Ладони вверх</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее.
+
+# Dash
+# en: Dash
+1255828120584192	Рывок
+
+# Dash Short Desc
+# en: A simple dash skill with two charges that replenish over time.
+5597741455949824	Обычный рывок. Два заряда, восстанавливаются со временем.
+
+# Dash Desc
+# en: Hold <color=#F8EE50>Grip</color> on either hand and then push in a direction to quickly dash that way. Dashing has two charges that re-charge over time.
+1255862232858624	Зажми <color=#F8EE50>Хват</color> на любой руке и резко выброси её в нужную сторону — сделаешь рывок. Зарядов у рывка два, они восстанавливаются со временем.
+
+# Dash Desc Index
+# en: Hold <color=#F8EE50>B</color> on either hand and then push in a direction to quickly dash that way. Dashing has two charges that re-charge over time.
+22932524280233984	Зажми <color=#F8EE50>B</color> на любой руке и резко выброси её в нужную сторону — сделаешь рывок. Зарядов у рывка два, они восстанавливаются со временем.
+
+# Hand BasicDash
+# en: Hold <color=#F8EE50>Palm Up</color> on either hand and then push in a direction to quickly dash that way. Dashing has two charges that re-charge over time.
+128382734287945744	Удерживай <color=#F8EE50>Ладонь вверх</color> на любой руке и резко выброси её в нужную сторону — сделаешь рывок. Зарядов у рывка два, они восстанавливаются со временем.
+
+# Jump
+# en: Jump
+1256019091439616	Прыжок
+
+# Jump Short Desc
+# en: Do a jump, or trigger a double jump mid air.
+5598230100754432	Прыжок и двойной прыжок в воздухе.
+
+# Jump Desc
+# en: Press <color=#F8EE50>A</color> to jump and press again in the air\n to double jump. You can double jump once, and regain the ability after touching the ground.
+1256020454588416	Нажми <color=#F8EE50>A</color>, чтобы прыгнуть, и ещё раз в воздухе — для двойного прыжка. Двойной прыжок доступен один раз и восстанавливается, когда коснёшься земли.
+
+# Hand BasicJump
+# en: Press <color=#F8EE50>Right Pointer Finger Up</color> to jump and press again in the air\n to double jump. You can double jump once, and regain the ability after touching the ground.
+128382734287945745	Подними <color=#F8EE50>правый указательный палец вверх</color>, чтобы прыгнуть, и ещё раз в воздухе — для двойного прыжка. Двойной прыжок доступен один раз и восстанавливается, когда коснёшься земли.
+
+# Punch
+# en: Punch
+1256152734547968	Удар
+
+# Punch Short Desc
+# en: Punch in real life to punch in the game! No buttons needed.
+5598290398068736	Бей в реальности, чтобы бить в игре! Кнопки не нужны.
+
+# Punch Desc
+# en: Punch in real life to punch in the game! You don't need to press any buttons. Faster punches deal more damage. If you're lucky, you can punch incoming attacks out of the air!
+1256159869059072	Бей по-настоящему, и персонаж ударит в игре, кнопки не нужны. Чем быстрее удар, тем больше урон. Если повезёт, летящую в тебя атаку можно сбить кулаком прямо в воздухе!
+
+# Hand BasicPunch
+# en: Punch in real life to punch in the game! You don't need to press any buttons. Faster punches deal more damage. If you're lucky, you can punch incoming attacks out of the air!
+128382734287945746	Бей по-настоящему, и персонаж ударит в игре, кнопки не нужны. Чем быстрее удар, тем больше урон. Если повезёт, летящую в тебя атаку можно сбить кулаком прямо в воздухе!

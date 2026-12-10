@@ -1,0 +1,92 @@
+# Вода → Кровь
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Blood Bow
+# en: Blood Bow
+90406730760372224	Кровавый лук
+
+# Blood Bow Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then pull your right hand back to summon a bow and arrow. <color=#F8EE50>Release Trigger</color> on your right hand to shoot the arrow.
+90406761831776256	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку, затем отведи правую руку назад, будто натягиваешь тетиву, — появится лук со стрелой. <color=#F8EE50>Отпусти Курок</color> на правой руке, чтобы выстрелить.
+
+# Hand BloodBow
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then pull your right hand back to summon a bow and arrow. <color=#F8EE50>Release Fist</color> on your right hand to shoot the arrow.
+128382734287945747	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку, затем отведи правую руку назад, будто натягиваешь тетиву, — появится лук со стрелой. <color=#F8EE50>Разожми Кулак</color> на правой руке, чтобы выстрелить.
+
+# Blood Claws
+# en: Blood Claws
+90407305782673408	Кровавые когти
+
+# Blood Claws Desc
+# en: Press <color=#F8EE50>Trigger</color> while holding your hand to your opposite side to summon a blood claw. Blood claws can be thrown by releasing <color=#F8EE50>Trigger</color>.
+90407333406359552	Заведи руку к противоположному боку и нажми <color=#F8EE50>Курок</color> — появится кровавый коготь. Чтобы метнуть его, отпусти <color=#F8EE50>Курок</color>.
+
+# Hand BloodClaws
+# en: Press <color=#F8EE50>Fist</color> while holding your hand to your opposite side to summon a blood claw. Blood claws can be thrown by releasing <color=#F8EE50>Fist</color>.
+128382734287945748	Заведи руку к противоположному боку и сожми <color=#F8EE50>Кулак</color> — появится кровавый коготь. Чтобы метнуть его, разожми <color=#F8EE50>Кулак</color>.
+
+# Blood Control
+# en: Blood Control
+90407717084512256	Контроль крови
+
+# Blood Control Desc
+# en: Hold <color=#F8EE50>Trigger</color> with your hand in the air to start controlling blood. Move the blood effect over an enemy to grab them. Tap <color=#F8EE50>Grip</color> to siphon blood from a grabbed enemy, damaging them and reducing their stats for several seconds.
+90407742355193856	Подними руку и зажми <color=#F8EE50>Курок</color>, чтобы взять кровь под контроль. Наведи сгусток крови на врага, чтобы схватить его, и нажми <color=#F8EE50>Хват</color> — ты вытянешь из него кровь. Это ранит врага и на несколько секунд ослабит его.
+
+# Hand BloodControl
+# en: Hold <color=#F8EE50>Fist</color> with your hand in the air to start controlling blood. Move the blood effect over an enemy to grab them. Tap <color=#F8EE50>Palm Up</color> to siphon blood from a grabbed enemy, damaging them and reducing their stats for several seconds.
+128382734287945749	Подними руку и сожми <color=#F8EE50>Кулак</color>, чтобы взять кровь под контроль. Наведи сгусток крови на врага, чтобы схватить его, и поверни <color=#F8EE50>Ладонь вверх</color> — ты вытянешь из него кровь. Это ранит врага и на несколько секунд ослабит его.
+
+# Blood Grapple
+# en: Blood Grapple
+90408705392558080	Кровавый крюк
+
+# Blood Grapple Desc
+# en: While holding a blood claw, hold <color=#F8EE50>Grip</color> to shoot out a grappling hook. Release <color=#F8EE50>Grip</color> to stop grappling.
+90408708961910784	С кровавым когтем в руке зажми <color=#F8EE50>Хват</color> — коготь выстрелит крюком-кошкой. Отпусти <color=#F8EE50>Хват</color>, чтобы отцепиться.
+
+# Hand BloodGrapple
+# en: While holding a blood claw, hold <color=#F8EE50>Palm Up</color> to shoot out a grappling hook. Release <color=#F8EE50>Palm Up</color> to stop grappling.
+128382734287945750	С кровавым когтем в руке удерживай <color=#F8EE50>Ладонь вверх</color> — коготь выстрелит крюком-кошкой. Убери <color=#F8EE50>Ладонь вверх</color>, чтобы отцепиться.
+
+# Blood Laser
+# en: Blood Laser
+90408898196324352	Кровавый лазер
+
+# Blood Laser Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to start charging, then push your right hand forwards while still <color=#F8EE50>holding Trigger</color> to fire a blood laser.
+90408898791915520	Сведи ладони и <color=#F8EE50>зажми оба Курка</color>, чтобы начать зарядку. Затем вытяни правую руку вперёд, <color=#F8EE50>не отпуская Курка</color>, — выстрелит кровавый лазер.
+
+# Hand BloodLaser
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to start charging, then push your right hand forwards while still <color=#F8EE50>holding Fist</color> to fire a blood laser.
+128382734287945751	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color>, чтобы начать зарядку. Затем вытяни правую руку вперёд, <color=#F8EE50>не разжимая Кулака</color>, — выстрелит кровавый лазер.
+
+# Blood Orb
+# en: Blood Orb
+90409176538726400	Кровавая сфера
+
+# Blood Orb Desc
+# en: With your hands close together, <color=#F8EE50>hold both Triggers</color> to summon a blood orb. Throw and <color=#F8EE50>release Trigger</color> to launch the orb. The orb explodes on contact.
+90409197422166016	Сведи ладони и <color=#F8EE50>зажми оба Курка</color> — появится кровавая сфера. Замахнись и <color=#F8EE50>отпусти Курок</color>, чтобы её метнуть. При попадании сфера взрывается.
+
+# Hand BloodOrb
+# en: With your hands close together, <color=#F8EE50>hold both Fists</color> to summon a blood orb. Throw and <color=#F8EE50>release Fist</color> to launch the orb. The orb explodes on contact.
+128382734287945752	Сведи ладони и <color=#F8EE50>сожми оба Кулака</color> — появится кровавая сфера. Замахнись и <color=#F8EE50>разожми Кулак</color>, чтобы её метнуть. При попадании сфера взрывается.
+
+# Blood Rend
+# en: Blood Rend
+203948576129304958	Кровавый разрыв
+
+# Blood Rend Short Desc
+# en: Charge and unleash a sweeping blood rend along your aim.
+203948576129304960	Заряди и обрушь размашистый кровавый разрыв по линии прицела.
+
+# Blood Rend Desc
+# en: Hold both <color=#F8EE50>Grips</color> when ultimate meter is full and aim. Charge a stream of blood, then unleash a devastating blood rend along your aim.
+203948576129304959	Когда шкала ульты заполнится, зажми оба <color=#F8EE50>Хвата</color> и прицелься. Кровь соберётся в поток, а затем сокрушительный разрыв пройдёт по линии прицела.
+
+# Blood Rend Desc Index
+# en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim. Charge, then spray a blood rend along your aim to damage enemies.
+203948576129304961	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься. Кровь соберётся в поток, а затем разрыв пройдёт по линии прицела.
