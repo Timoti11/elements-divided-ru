@@ -320,7 +320,7 @@ namespace EDRu
         public static List<SerializedObject> Objects(byte[] d, out int dataOffset)
         {
             uint ver = Bin.BeU32(d, 8);
-            if (ver != 22) throw new InvalidDataException("неожиданная версия формата: " + ver);
+            if (ver != 22 && ver != 23) throw new InvalidDataException("неожиданная версия формата: " + ver);
             if (d[16] != 0) throw new InvalidDataException("неожиданный порядок байт");
             if (Bin.BeI64(d, 24) != d.Length) throw new InvalidDataException("неверный размер файла");
             dataOffset = (int)Bin.BeI64(d, 32);
@@ -338,7 +338,9 @@ namespace EDRu
                 p += 16;
                 if (tree)
                 {
-                    int nNodes = Bin.LeI32(d, p), strLen = Bin.LeI32(d, p + 4); p += 8 + nNodes * 32 + strLen;
+                    // С версии 23 (Unity 6) описание типа лежит одним блоком: хэш, размер блока, сам блок.
+                    if (ver >= 23) { p += 16; int size = Bin.LeI32(d, p); p += 4 + size; }
+                    else { int nNodes = Bin.LeI32(d, p), strLen = Bin.LeI32(d, p + 4); p += 8 + nNodes * 32 + strLen; }
                     int nDeps = Bin.LeI32(d, p); p += 4 + nDeps * 4;
                 }
             }

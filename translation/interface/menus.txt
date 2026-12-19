@@ -326,3 +326,39 @@
 # Main Menu/Prefab Mode in Context/Main Menu/Canvas/Friends Screen/Friends Scroll View/Viewport/Content/Friends Section Title
 # en: Friends
 179366613479768064	Друзья
+
+# Analytics Consent Description
+# en: Anonymous statistics about region, ping, language, element customization, wins/losses, etc. that helps us improve the game
+231017479802036224	Анонимная статистика о регионе, пинге, языке, настройке стихий, победах и поражениях и тому подобном. Она помогает нам улучшать игру
+
+# Terms of Service
+# en: Terms of Service
+231017479827202048	Условия использования
+
+# Keyboard/Space
+# en: Space
+231017502073790464	Пробел
+
+# Keyboard/Enter
+# en: Enter
+231017502094761984	Ввод
+
+# News Welcome
+# en: Welcome to Elements Divided!
+231017575193092096	Добро пожаловать в Elements Divided!
+
+# News Discord
+# en: Join our Discord to meet other players, talk to the devs, and help shape future content!
+231017575226646528	Заходи в наш Discord: знакомься с другими игроками, общайся с разработчиками и помогай делать новый контент!
+
+# Leave Session Warning
+# en: You will leave your current session.
+231017591836090368	Ты покинешь текущую сессию.
+
+# Pause Close Hint/4
+# en: Pinch with your <color="yellow">left palm facing you</color> to close
+231017620126670848	Поверни <color="yellow">левую ладонь к себе</color> и сведи пальцы, чтобы закрыть
+
+# Disk full, unable to save game
+# en: Disk full, unable to save game
+230977777799528501	Диск заполнен, не удалось сохранить игру

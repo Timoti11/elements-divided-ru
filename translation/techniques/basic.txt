@@ -12,16 +12,16 @@
 5596115483672576	Обычный блок. Если поставить его точно вовремя, он гасит весь урон. Успешные блоки заряжают шкалу ульты.
 
 # Block Desc
-# en: Hold both <color=#F8EE50>Grip</color> buttons or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster.
-1254807789027328	Чтобы блокировать, зажми оба <color=#F8EE50>Хвата</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее.
+# en: Hold both <color=#F8EE50>Grip</color> buttons or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster. Each blocked hit has a fixed amount of damage removed, so weak attacks are stopped completely while strong attacks still get partly through.
+1254807789027328	Чтобы блокировать, зажми оба <color=#F8EE50>Хвата</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее. От каждого заблокированного удара отнимается фиксированная часть урона, поэтому слабые атаки блок гасит полностью, а сильные всё равно частично проходят.
 
 # Block Desc Index
-# en: Hold both <color=#F8EE50>B buttons</color> or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster.
-22932503572955136	Чтобы блокировать, зажми обе <color=#F8EE50>кнопки B</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее.
+# en: Hold both <color=#F8EE50>B buttons</color> or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster. Each blocked hit has a fixed amount of damage removed, so weak attacks are stopped completely while strong attacks still get partly through.
+22932503572955136	Чтобы блокировать, зажми обе <color=#F8EE50>кнопки B</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее. От каждого заблокированного удара отнимается фиксированная часть урона, поэтому слабые атаки блок гасит полностью, а сильные всё равно частично проходят.
 
 # Hand BasicBlock
-# en: Hold both <color=#F8EE50>Palm Up</color> buttons or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster.
-128382734287945743	Чтобы блокировать, держи обе <color=#F8EE50>Ладони вверх</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее.
+# en: Hold both <color=#F8EE50>Palm Up</color> buttons or raise both hands\n up to face to start blocking. Blocking reduces damage and charges your ultimate meter when attacked. A perfect block, timed with an incoming attack, prevents all damage and charges your meter faster. Each blocked hit has a fixed amount of damage removed, so weak attacks are stopped completely while strong attacks still get partly through.
+128382734287945743	Чтобы блокировать, держи обе <color=#F8EE50>Ладони вверх</color> или подними руки к лицу. Блок снижает урон, а удары по блоку заряжают шкалу ульты. Идеальный блок, поставленный точно в момент удара, гасит весь урон и заряжает ульту быстрее. От каждого заблокированного удара отнимается фиксированная часть урона, поэтому слабые атаки блок гасит полностью, а сильные всё равно частично проходят.
 
 # Dash
 # en: Dash

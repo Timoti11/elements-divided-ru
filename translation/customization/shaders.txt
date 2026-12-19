@@ -1034,3 +1034,11 @@
 # Shader/Valhalla
 # en: Valhalla
 200051010324180992	Вальхалла
+
+# Shader/Halo Jimpie
+# en: Halo Jimpie
+245368796839456768	Halo Jimpie
+
+# Shader/EG Jimpie
+# en: EG Jimpie
+245369454246277120	EG Jimpie

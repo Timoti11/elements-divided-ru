@@ -1150,3 +1150,19 @@
 # MeshPart/Swimming Goggles Headgear
 # en: Swimming Goggles
 176171144234582016	Очки для плавания
+
+# MeshPart/Kitsune Mask 1
+# en: Kitsune Mask
+245370602625740800	Маска кицунэ
+
+# MeshPart/Kitsune Mask
+# en: Kitsune Mask Headgear
+245371890096713728	Маска кицунэ на макушке
+
+# MeshPart/Kitsune Mask Headgear 1
+# en: Kitsune Mask Headgear
+245375187713044480	Маска кицунэ на макушке
+
+# MeshPart/Kitsune Mask Headgear Headgear
+# en: Kitsune Mask
+245379538913374208	Маска кицунэ

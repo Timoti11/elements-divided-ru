@@ -248,8 +248,8 @@
 173932061491904512	Огненная детонация
 
 # Fire Detonation Desc
-# en: While holding a fire orb, tap <color=#F8EE50>Grip</color> to detonate all fire abilities you have previously summoned.
-173932089031704576	С огненной сферой в руках нажми <color=#F8EE50>Хват</color> — взорвётся всё огненное, что ты успел призвать.
+# en: While holding a fire orb, tap <color=#F8EE50>Grip</color> to detonate all fire abilities you have previously summoned, except arrows.
+173932089031704576	С огненной сферой в руках нажми <color=#F8EE50>Хват</color> — взорвётся всё огненное, что ты успел призвать, кроме стрел.
 
 # Fire Rain
 # en: Fire Rain

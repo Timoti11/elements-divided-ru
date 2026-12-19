@@ -86,3 +86,7 @@
 # Lava Eruption Desc Index
 # en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim at the ground. A volcanic eruption will spawn, damaging nearby enemies and launching lava shards in all directions.
 192837465018293850	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься в землю. Там начнётся извержение: оно ранит врагов рядом и разбрасывает во все стороны осколки лавы.
+
+# Hand LavaEruption
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point at the ground. A volcanic eruption will spawn, damaging nearby enemies and launching lava shards in all directions.
+128382734292140071	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и прицелься в землю. Там начнётся извержение: оно ранит врагов рядом и разбрасывает во все стороны осколки лавы.

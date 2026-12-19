@@ -1,0 +1,548 @@
+# Достижения: названия и условия
+#
+# Формат: над каждой строкой перевода её ключ в игре и английский оригинал.
+# Меняй только текст после табуляции в строке с числом. Подробности в README.md.
+
+# Achievement/airLevel15
+# en: Initiate of Air
+231017624857845760	Посвящённый воздуха
+
+# Achievement/airLevel15 Desc
+# en: Reach level 15 in Air
+231017624874622976	Прокачай воздух до 15-го уровня
+
+# Achievement/airLevel30
+# en: Novice of Air
+231017624887205888	Новичок воздуха
+
+# Achievement/airLevel30 Desc
+# en: Reach level 30 in Air
+231017624899788800	Прокачай воздух до 30-го уровня
+
+# Achievement/airLevel45
+# en: Apprentice of Air
+231017624916566016	Ученик воздуха
+
+# Achievement/airLevel45 Desc
+# en: Reach level 45 in Air
+231017624933343232	Прокачай воздух до 45-го уровня
+
+# Achievement/airLevel60
+# en: Disciple of Air
+231017624950120448	Последователь воздуха
+
+# Achievement/airLevel60 Desc
+# en: Reach level 60 in Air
+231017624966897664	Прокачай воздух до 60-го уровня
+
+# Achievement/airLevel80
+# en: Expert of Air
+231017624979480576	Знаток воздуха
+
+# Achievement/airLevel80 Desc
+# en: Reach level 80 in Air
+231017624992063488	Прокачай воздух до 80-го уровня
+
+# Achievement/airLevel100
+# en: Master of Air
+231017625004646400	Мастер воздуха
+
+# Achievement/airLevel100 Desc
+# en: Reach level 100 in Air
+231017625021423616	Прокачай воздух до 100-го уровня
+
+# Achievement/allAnimalsKOd
+# en: Foe to All
+231017625034006528	Враг всему живому
+
+# Achievement/allAnimalsKOd Desc
+# en: KO all the animals in the lobby once
+231017625050783744	Отправь в нокаут каждое животное в лобби хотя бы раз
+
+# Achievement/allAnimalsPet
+# en: Friend to All
+231017625063366656	Друг всему живому
+
+# Achievement/allAnimalsPet Desc
+# en: Pet all the animals in the Hub World at least once
+231017625084338176	Погладь каждое животное в лобби хотя бы раз
+
+# Achievement/allElements100
+# en: True Master
+231017625109504000	Истинный мастер
+
+# Achievement/allElements100 Desc
+# en: Reach level 100 in all elements
+231017625172418560	Прокачай все стихии до 100-го уровня
+
+# Achievement/allMissionsBeaten
+# en: Gladiator
+231017625302441984	Гладиатор
+
+# Achievement/allMissionsBeaten Desc
+# en: Clear all co-op missions
+231017625323413504	Пройди все кооперативные миссии
+
+# Achievement/allTrials
+# en: True Champion
+231017625344385024	Истинный чемпион
+
+# Achievement/allTrials Desc
+# en: Complete all 4 trials
+231017625361162240	Пройди все 4 испытания
+
+# Achievement/chickenBossDefeated
+# en: Winner, Winner
+231017625373745152	Курица на обед
+
+# Achievement/chickenBossDefeated Desc
+# en: Defeat the chicken boss
+231017625390522368	Победи гигантскую курицу
+
+# Achievement/earthLevel15
+# en: Initiate of Earth
+231017625407299584	Посвящённый земли
+
+# Achievement/earthLevel15 Desc
+# en: Reach level 15 in Earth
+231017625419882496	Прокачай землю до 15-го уровня
+
+# Achievement/earthLevel30
+# en: Novice of Earth
+231017625436659712	Новичок земли
+
+# Achievement/earthLevel30 Desc
+# en: Reach level 30 in Earth
+231017625453436928	Прокачай землю до 30-го уровня
+
+# Achievement/earthLevel45
+# en: Apprentice of Earth
+231017625470214144	Ученик земли
+
+# Achievement/earthLevel45 Desc
+# en: Reach level 45 in Earth
+231017625482797056	Прокачай землю до 45-го уровня
+
+# Achievement/earthLevel60
+# en: Disciple of Earth
+231017625495379968	Последователь земли
+
+# Achievement/earthLevel60 Desc
+# en: Reach level 60 in Earth
+231017625516351488	Прокачай землю до 60-го уровня
+
+# Achievement/earthLevel80
+# en: Expert of Earth
+231017625528934400	Знаток земли
+
+# Achievement/earthLevel80 Desc
+# en: Reach level 80 in Earth
+231017625541517312	Прокачай землю до 80-го уровня
+
+# Achievement/earthLevel100
+# en: Master of Earth
+231017625554100224	Мастер земли
+
+# Achievement/earthLevel100 Desc
+# en: Reach level 100 in Earth
+231017625570877440	Прокачай землю до 100-го уровня
+
+# Achievement/fiftyDeaths
+# en: Grounded
+231017625608626176	Поверженный
+
+# Achievement/fiftyDeaths Desc
+# en: Be KO'd 50 times
+231017625726066688	Попади в нокаут 50 раз
+
+# Achievement/fiftyKOs
+# en: KO Collector
+231017625742843904	Коллекционер нокаутов
+
+# Achievement/fiftyKOs Desc
+# en: KO 50 players
+231017625759621120	Отправь в нокаут 50 игроков
+
+# Achievement/fiftyMeleeAttacks
+# en: What elements?
+231017625776398336	Какие ещё стихии?
+
+# Achievement/fiftyMeleeAttacks Desc
+# en: Hit other players 50 times with the swords
+231017625801564160	Ударь других игроков мечами 50 раз
+
+# Achievement/fiftyRobots
+# en: Loose Screws
+231017625809952768	Винтики полетели
+
+# Achievement/fiftyRobots Desc
+# en: Destroy 50 enemies in co-op
+231017625830924288	Уничтожь 50 врагов в кооперативе
+
+# Achievement/fireLevel15
+# en: Initiate of Fire
+231017625839312896	Посвящённый огня
+
+# Achievement/fireLevel15 Desc
+# en: Reach level 15 in Fire
+231017625851895808	Прокачай огонь до 15-го уровня
+
+# Achievement/fireLevel30
+# en: Novice of Fire
+231017625872867328	Новичок огня
+
+# Achievement/fireLevel30 Desc
+# en: Reach level 30 in Fire
+231017625885450240	Прокачай огонь до 30-го уровня
+
+# Achievement/fireLevel45
+# en: Apprentice of Fire
+231017625898033152	Ученик огня
+
+# Achievement/fireLevel45 Desc
+# en: Reach level 45 in Fire
+231017625910616064	Прокачай огонь до 45-го уровня
+
+# Achievement/fireLevel60
+# en: Disciple of Fire
+231017625927393280	Последователь огня
+
+# Achievement/fireLevel60 Desc
+# en: Reach level 60 in Fire
+231017625939976192	Прокачай огонь до 60-го уровня
+
+# Achievement/fireLevel80
+# en: Expert of Fire
+231017625956753408	Знаток огня
+
+# Achievement/fireLevel80 Desc
+# en: Reach level 80 in Fire
+231017625973530624	Прокачай огонь до 80-го уровня
+
+# Achievement/fireLevel100
+# en: Master of Fire
+231017625990307840	Мастер огня
+
+# Achievement/fireLevel100 Desc
+# en: Reach level 100 in Fire
+231017626011279360	Прокачай огонь до 100-го уровня
+
+# Achievement/fireMageBeaten
+# en: Extinguished
+231017626137108480	Потушен
+
+# Achievement/fireMageBeaten Desc
+# en: Defeat the Fire Mage Boss
+231017626162274304	Победи огненного мага
+
+# Achievement/fireMageImpossibleBeaten
+# en: Ashes to Ashes
+231017626183245824	Прах к праху
+
+# Achievement/fireMageImpossibleBeaten Desc
+# en: Defeat the Fire Mage Boss on Impossible
+231017626204217344	Победи огненного мага на сложности «Невозможно»
+
+# Achievement/firstKO
+# en: First Strike
+231017626216800256	Первый удар
+
+# Achievement/firstKO Desc
+# en: Get your first KO against another player
+231017626233577472	Впервые отправь в нокаут другого игрока
+
+# Achievement/firstTrial
+# en: Unyielding
+231017626246160384	Несгибаемый
+
+# Achievement/firstTrial Desc
+# en: Win 10 public matches with the Trial Of Fortitude technique equipped
+231017626267131904	Выиграй 10 открытых матчей с техникой «Испытание стойкости»
+
+# Achievement/firstWin
+# en: First of Many
+231017626283909120	Первая из многих
+
+# Achievement/firstWin Desc
+# en: Win your first match against other players
+231017626300686336	Выиграй свой первый матч против других игроков
+
+# Achievement/fiveHundredJumps
+# en: Master of Momentum
+231017626317463552	Мастер инерции
+
+# Achievement/fiveHundredJumps Desc
+# en: Jump 500 times
+231017626330046464	Прыгни 500 раз
+
+# Achievement/fourthTrial
+# en: Training Weights
+231017626346823680	Тренировочный вес
+
+# Achievement/fourthTrial Desc
+# en: Win 10 public matches with the Trial of Speed technique equipped
+231017626376183808	Выиграй 10 открытых матчей с техникой «Испытание скорости»
+
+# Achievement/frostGolemBeaten
+# en: Icebreaker
+231017626388766720	Ледокол
+
+# Achievement/frostGolemBeaten Desc
+# en: Defeat the Frost Golem Boss
+231017626409738240	Победи ледяного голема
+
+# Achievement/frostGolemHardBeaten
+# en: Overrun
+231017626426515456	Напролом
+
+# Achievement/frostGolemHardBeaten Desc
+# en: Defeat the Frost Golem on Hard or higher
+231017626464264192	Победи ледяного голема на сложности «Сложно» или выше
+
+# Achievement/frostGolemImpossibleBeaten
+# en: Winter's End
+231017626602676224	Конец зимы
+
+# Achievement/frostGolemImpossibleBeaten Desc
+# en: Defeat the Frost Golem on Impossible
+231017626619453440	Победи ледяного голема на сложности «Невозможно»
+
+# Achievement/hundredAnimalsPet
+# en: Love These Little Guys
+231017626644619264	Обожаю этих малышей
+
+# Achievement/hundredAnimalsPet Desc
+# en: Pet any animals 100 times
+231017626661396480	Погладь животных 100 раз
+
+# Achievement/hundredRobots
+# en: Pile of Scrap
+231017626678173696	Груда металлолома
+
+# Achievement/hundredRobots Desc
+# en: Destroy 100 enemies in co-op
+231017626699145216	Уничтожь 100 врагов в кооперативе
+
+# Achievement/impossibleBeaten
+# en: Against All Odds
+231017626711728128	Вопреки всему
+
+# Achievement/impossibleBeaten Desc
+# en: Clear a mission on impossible difficulty
+231017626736893952	Пройди миссию на сложности «Невозможно»
+
+# Achievement/killedBySword
+# en: Wait a second, that's not an element!
+231017626762059776	Стоп, это же не стихия!
+
+# Achievement/killedBySword Desc
+# en: Get KO'd by a player using swords
+231017626778836992	Попади в нокаут от мечей другого игрока
+
+# Achievement/mechBeaten
+# en: Shutdown
+231017626791419904	Отключение
+
+# Achievement/mechBeaten Desc
+# en: Defeat the Mech Boss
+231017626808197120	Победи мех-босса
+
+# Achievement/mechImpossibleBeaten
+# en: Rust in Pieces
+231017626829168640	Ржавей с миром
+
+# Achievement/mechImpossibleBeaten Desc
+# en: Defeat the Mech Boss on Impossible
+231017626845945856	Победи мех-босса на сложности «Невозможно»
+
+# Achievement/secondTrial
+# en: Unshackled
+231017626862723072	Без оков
+
+# Achievement/secondTrial Desc
+# en: Win 10 public matches with the Trial Of Weakness technique equipped
+231017626887888896	Выиграй 10 открытых матчей с техникой «Испытание слабости»
+
+# Achievement/techniqueSelected
+# en: Change in Tactics
+231017626904666112	Смена тактики
+
+# Achievement/techniqueSelected Desc
+# en: Equip a different technique
+231017626942414848	Экипируй другую технику
+
+# Achievement/tenHoursFacialHair
+# en: 5 O'Clock Shadow
+231017627064049664	Лёгкая небритость
+
+# Achievement/tenHoursFacialHair Desc
+# en: Wear facial hair for ten hours
+231017627080826880	Проходи с растительностью на лице десять часов
+
+# Achievement/tenThousandDamage
+# en: Ten Thousand Cuts
+231017627101798400	Тысяча порезов
+
+# Achievement/tenThousandDamage Desc
+# en: Deal 10,000 damage
+231017627118575616	Нанеси 10 000 урона
+
+# Achievement/tenThousandSteps
+# en: Footsteps of Fate
+231017627135352832	Шаги судьбы
+
+# Achievement/tenThousandSteps Desc
+# en: Take 10,000 steps
+231017627152130048	Сделай 10 000 шагов
+
+# Achievement/tenWins
+# en: Rising Star
+231017627168907264	Восходящая звезда
+
+# Achievement/tenWins Desc
+# en: Win 10 matches
+231017627181490176	Выиграй 10 матчей
+
+# Achievement/thirdTrial
+# en: One Punch
+231017627202461696	Ванпанч
+
+# Achievement/thirdTrial Desc
+# en: Win 10 public matches with the Trial Of Fists technique equipped
+231017627227627520	Выиграй 10 открытых матчей с техникой «Испытание кулаков»
+
+# Achievement/thirtyWins
+# en: Arena Authority
+231017627248599040	Хозяин арены
+
+# Achievement/thirtyWins Desc
+# en: Win 30 matches
+231017627265376256	Выиграй 30 матчей
+
+# Achievement/threeHundredRobots
+# en: Sea of Rust
+231017627277959168	Море ржавчины
+
+# Achievement/threeHundredRobots Desc
+# en: Destroy 300 enemies in co-op
+231017627303124992	Уничтожь 300 врагов в кооперативе
+
+# Achievement/totalLevel10
+# en: Mastery Rank 10
+231017627319902208	Ранг мастерства 10
+
+# Achievement/totalLevel10 Desc
+# en: Reach mastery rank 10
+231017627336679424	Достигни ранга мастерства 10
+
+# Achievement/totalLevel20
+# en: Mastery Rank 20
+231017627357650944	Ранг мастерства 20
+
+# Achievement/totalLevel20 Desc
+# en: Reach mastery rank 20
+231017627374428160	Достигни ранга мастерства 20
+
+# Achievement/totalLevel50
+# en: Mastery Rank 50
+231017627433148416	Ранг мастерства 50
+
+# Achievement/totalLevel50 Desc
+# en: Reach mastery rank 50
+231017627563171840	Достигни ранга мастерства 50
+
+# Achievement/totalLevel100
+# en: Mastery Rank 100
+231017627571560448	Ранг мастерства 100
+
+# Achievement/totalLevel100 Desc
+# en: Reach mastery rank 100
+231017627592531968	Достигни ранга мастерства 100
+
+# Achievement/totalLevel200
+# en: Mastery Rank 200
+231017627609309184	Ранг мастерства 200
+
+# Achievement/totalLevel200 Desc
+# en: Reach mastery rank 200
+231017627626086400	Достигни ранга мастерства 200
+
+# Achievement/tutorialComplete
+# en: First Step to Greatness
+231017627638669312	Первый шаг к величию
+
+# Achievement/tutorialComplete Desc
+# en: Complete the tutorial
+231017627655446528	Пройди обучение
+
+# Achievement/twentyThousandDamage
+# en: Double Down
+231017627668029440	Ставки удвоены
+
+# Achievement/twentyThousandDamage Desc
+# en: Deal 20,000 damage
+231017627680612352	Нанеси 20 000 урона
+
+# Achievement/twoHundredRobots
+# en: Junkyard
+231017627697389568	Свалка
+
+# Achievement/twoHundredRobots Desc
+# en: Destroy 200 enemies in co-op
+231017627718361088	Уничтожь 200 врагов в кооперативе
+
+# Achievement/ultimateSelected
+# en: Ultimate Destruction
+231017627739332608	Абсолютное разрушение
+
+# Achievement/ultimateSelected Desc
+# en: Equip a different ultimate ability
+231017627756109824	Экипируй другую ульту
+
+# Achievement/waterLevel15
+# en: Initiate of Water
+231017627772887040	Посвящённый воды
+
+# Achievement/waterLevel15 Desc
+# en: Reach level 15 in Water
+231017627789664256	Прокачай воду до 15-го уровня
+
+# Achievement/waterLevel30
+# en: Novice of Water
+231017627802247168	Новичок воды
+
+# Achievement/waterLevel30 Desc
+# en: Reach level 30 in Water
+231017627827412992	Прокачай воду до 30-го уровня
+
+# Achievement/waterLevel45
+# en: Apprentice of Water
+231017627860967424	Ученик воды
+
+# Achievement/waterLevel45 Desc
+# en: Reach level 45 in Water
+231017627986796544	Прокачай воду до 45-го уровня
+
+# Achievement/waterLevel60
+# en: Disciple of Water
+231017628003573760	Последователь воды
+
+# Achievement/waterLevel60 Desc
+# en: Reach level 60 in Water
+231017628020350976	Прокачай воду до 60-го уровня
+
+# Achievement/waterLevel80
+# en: Expert of Water
+231017628032933888	Знаток воды
+
+# Achievement/waterLevel80 Desc
+# en: Reach level 80 in Water
+231017628045516800	Прокачай воду до 80-го уровня
+
+# Achievement/waterLevel100
+# en: Master of Water
+231017628066488320	Мастер воды
+
+# Achievement/waterLevel100 Desc
+# en: Reach level 100 in Water
+231017628083265536	Прокачай воду до 100-го уровня

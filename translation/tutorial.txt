@@ -16,8 +16,8 @@
 53648470491136	Зажми <color="yellow">оба Хвата</color> (кнопки под средними пальцами) или держи руки перед лицом, чтобы блокировать. <color="yellow">Идеальный блок</color>, поставленный точно вовремя, гасит весь урон. <color="yellow">Продержи блок пять секунд!</color>
 
 # Tutorial/Tutorial 3
-# en: Hold <color="yellow">either Grip Button</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand.<color="yellow">Try dashing three times!</color>
-53652958396416	Зажми <color="yellow">любой Хват</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. <color="yellow">Сделай три рывка!</color>
+# en: Hold <color="yellow">either Grip Button</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand. Dashing also lets you <color="yellow">break free from some grabs</color>. <color="yellow">Try dashing three times!</color>
+53652958396416	Зажми <color="yellow">любой Хват</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. Рывок также помогает <color="yellow">вырваться из некоторых захватов</color>. <color="yellow">Сделай три рывка!</color>
 
 # Tutorial/Tutorial 4
 # en: <color="yellow">Choose an element</color> to focus on—this can be changed later. <color="yellow">Stay on the platform to confirm your selection.</color>
@@ -148,8 +148,8 @@
 9495269331091456	Пройти обучение: {0}?
 
 # Index Dashing Tutorial
-# en: Hold <color="yellow">either B Button</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand.<color="yellow">Try dashing three times!</color>
-18117321977937920	Зажми <color="yellow">любую кнопку B</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. <color="yellow">Сделай три рывка!</color>
+# en: Hold <color="yellow">either B Button</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand. Dashing also lets you <color="yellow">break free from some grabs</color>. <color="yellow">Try dashing three times!</color>
+18117321977937920	Зажми <color="yellow">любую кнопку B</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. Рывок также помогает <color="yellow">вырваться из некоторых захватов</color>. <color="yellow">Сделай три рывка!</color>
 
 # Tutorial UI/Prefab Mode in Context/Tutorial UI/Canvas (Screensaver)/Screensaver (1)/Text (TMP)
 # en: Tutorials
@@ -168,8 +168,8 @@
 128092205570506752	Укажи <color="yellow">правой рукой вверх</color>, чтобы прыгнуть
 
 # Hand Dashing Tutorial
-# en: Hold <color="yellow">either Palm Up</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand.<color="yellow">Try dashing three times!</color>
-128104410093371392	Поверни <color="yellow">любую ладонь вверх</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. <color="yellow">Сделай три рывка!</color>
+# en: Hold <color="yellow">either Palm Up</color> and thrust your hand to dash. You get <color="yellow">two dashes</color> that <color="yellow">recharge over time,</color> shown on your right hand. Dashing also lets you <color="yellow">break free from some grabs</color>. <color="yellow">Try dashing three times!</color>
+128104410093371392	Поверни <color="yellow">любую ладонь вверх</color> и сделай выпад рукой, чтобы сделать рывок. У тебя <color="yellow">два рывка</color>, они <color="yellow">восстанавливаются со временем</color> — заряд виден на правой руке. Рывок также помогает <color="yellow">вырваться из некоторых захватов</color>. <color="yellow">Сделай три рывка!</color>
 
 # Hand Blocking Tutorial
 # en: Press <color="yellow">both Palms Up</color> or hold hands in front of your face to block. A <color="yellow">perfect block</color> timed just right, nullifies all damage. <color="yellow">Block for five seconds!</color>

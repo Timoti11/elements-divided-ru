@@ -136,12 +136,12 @@
 1538001562157056	Раунд закончился вничью!
 
 # Player Wins Round
-# en: wins the round!
-1538056515928064	побеждает в раунде!
+# en: {0} wins the round!
+1538056515928064	{0} побеждает в раунде!
 
 # Round
-# en: Round
-1538106897907712	Раунд
+# en: Round {0}
+1538106897907712	Раунд {0}
 
 # Cleared
 # en: cleared
@@ -569,3 +569,103 @@
 # Play/Back
 # en: Back
 300000000000000105	Назад
+
+# Waiting for the host or half the lobby to ready up
+# en: Waiting for the host or half the lobby to ready up
+230977775232614400	Ждём хоста или готовности половины лобби
+
+# Waiting for more players to join
+# en: Waiting for more players to join
+230977775282946049	Ждём, пока зайдут ещё игроки
+
+# Players must be on at least two teams
+# en: Players must be on at least two teams
+230977775324889090	Игроки должны быть хотя бы в двух командах
+
+# A board needs two players to start
+# en: A board needs two players to start
+230977775366832131	Для старта на площадке нужно два игрока
+
+# At least one player must not be spectating
+# en: At least one player must not be spectating
+230977775408775172	Хотя бы один игрок не должен быть зрителем
+
+# Loadout can only be changed in the hub
+# en: Loadout can only be changed in the hub
+230977775446523909	Набор приёмов можно менять только в лобби
+
+# Hidden
+# en: Hidden
+230977775488466950	Скрыт
+
+# Unranked
+# en: Unranked
+230977775534604295	Без рейтинга
+
+# Searching for a match ({0}/{1})
+# en: Searching for a match ({0}/{1})
+230977776868392997	Поиск матча ({0}/{1})
+
+# Inactive: returning to the main menu in {0} seconds
+# en: Inactive: returning to the main menu in {0} seconds
+230977777149411370	Нет активности: возврат в главное меню через {0} сек.
+
+# A match is in progress. You're spectating and will join the next one.
+# en: A match is in progress. You're spectating and will join the next one.
+230977777208131627	Идёт матч. Пока ты зритель, а в следующем сыграешь.
+
+# Respawning in: {0} seconds
+# en: Respawning in: {0} seconds
+230977777262657580	Возрождение через {0} сек.
+
+# You have the enemy flag!
+# en: You have the enemy flag!
+230977777325572141	Вражеский флаг у тебя!
+
+# Your flag returned to base!
+# en: Your flag returned to base!
+230977777384292398	Твой флаг вернулся на базу!
+
+# Your flag has been taken!
+# en: Your flag has been taken!
+230977777443012655	Твой флаг захвачен!
+
+# Enemy flag returned to base.
+# en: Enemy flag returned to base.
+230977777501732912	Вражеский флаг вернулся на базу.
+
+# Enemy flag taken!
+# en: Enemy flag taken!
+230977777560453169	Вражеский флаг захвачен!
+
+# Stage {0}/{1}
+# en: Stage {0}/{1}
+230977777623367730	Этап {0}/{1}
+
+# {0} (Gen {1})
+# en: {0} (Gen {1})
+230977777740808244	{0} (пок. {1})
+
+# Mode Vote
+# en: Mode Vote
+231017524295213056	Голосование за режим
+
+# Map Vote
+# en: Map Vote
+231017524316184576	Голосование за карту
+
+# Join our ranked Discord!
+# en: Join our ranked Discord!
+231017524332961792	Заходи в наш рейтинговый Discord!
+
+# Ranked Mode Vote Help
+# en: (Default Rounds, 2 votes needed to change)
+231017524358127616	(по умолчанию раунды, для смены нужно 2 голоса)
+
+# Click to join team
+# en: Click to join team
+231017559091159040	Нажми, чтобы вступить в команду
+
+# Stage/Chessboard1v1
+# en: Chessboard 1v1
+231017599624912896	Шахматная доска 1 на 1

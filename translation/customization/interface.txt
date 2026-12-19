@@ -190,3 +190,7 @@
 # Event Unlock
 # en: Available only during a special event
 159200000000000002	Доступно только во время особого события
+
+# Campaign Unlock
+# en: Beat {0} on {1} or harder
+159200000000000003	Пройди «{0}» на сложности «{1}» или выше
