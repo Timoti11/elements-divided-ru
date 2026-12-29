@@ -166,3 +166,147 @@
 # Blocked
 # en: Blocked
 179369695081054208	Заблокирован
+
+# Add Friend
+# en: Add Friend
+230977775576547336	Добавить в друзья
+
+# Remove Friend
+# en: Remove Friend
+230977775622684681	Удалить из друзей
+
+# Accept Friend
+# en: Accept Friend
+230977775668822026	Принять в друзья
+
+# Cancel Friend Request
+# en: Cancel Friend Request
+230977775710765067	Отменить заявку
+
+# Kick (Private Lobbies Only)
+# en: Kick (Private Lobbies Only)
+230977775752708108	Выгнать (только в закрытом лобби)
+
+# Tap Again to Confirm
+# en: Confirm?
+230977775798845453	Точно?
+
+# In lobby {0}
+# en: In lobby {0}
+230977775840788494	В лобби {0}
+
+# In the hub
+# en: In the hub
+230977775878537231	В лобби
+
+# In a match
+# en: In a match
+230977775920480272	В матче
+
+# Incoming friend request
+# en: Incoming friend request
+230977775958229009	Входящая заявка
+
+# Outgoing friend request
+# en: Outgoing friend request
+230977776000172050	Исходящая заявка
+
+# Remove
+# en: Remove
+230977776042115091	Удалить
+
+# Accept
+# en: Accept
+230977776084058132	Принять
+
+# Decline
+# en: Decline
+230977776126001173	Отклонить
+
+# Cancel
+# en: Cancel
+230977776167944214	Отменить
+
+# Loading friends...
+# en: Loading friends...
+230977776209887255	Загрузка друзей...
+
+# No friends yet. Add friends from the player list in a lobby.
+# en: No friends yet. Add friends from the player list in a lobby.
+230977776251830296	Друзей пока нет. Добавляй их из списка игроков в лобби.
+
+# Friend request sent to {0}.
+# en: Friend request sent to {0}.
+230977776297967641	Заявка в друзья отправлена игроку {0}.
+
+# Accepted friend request from {0}.
+# en: Accepted friend request from {0}.
+230977776339910682	Заявка от игрока {0} принята.
+
+# Declined friend request from {0}.
+# en: Declined friend request from {0}.
+230977776386048027	Заявка от игрока {0} отклонена.
+
+# Cancelled friend request to {0}.
+# en: Cancelled friend request to {0}.
+230977776423796764	Заявка игроку {0} отменена.
+
+# Removed {0} from friends.
+# en: Removed {0} from friends.
+230977776469934109	Игрок {0} удалён из друзей.
+
+# {0} sent you a friend request.
+# en: {0} sent you a friend request.
+230977776507682846	{0} хочет добавить тебя в друзья.
+
+# {0} is now your friend.
+# en: {0} is now your friend.
+230977776553820191	{0} теперь у тебя в друзьях.
+
+# Something went wrong with the friends service. Please try again.
+# en: Something went wrong with the friends service. Please try again.
+230977776599957536	С сервисом друзей что-то пошло не так. Попробуй ещё раз.
+
+# The friends service is still loading. Please try again shortly.
+# en: The friends service is still loading. Please try again shortly.
+230977776646094881	Сервис друзей ещё загружается. Попробуй чуть позже.
+
+# You were kicked from the lobby by the host.
+# en: You were kicked from the lobby by the host.
+230977776692232226	Хост выгнал тебя из лобби.
+
+# You were returned to the main menu for being inactive.
+# en: You were returned to the main menu for being inactive.
+230977776750952483	Тебя вернули в главное меню из-за неактивности.
+
+# You lost connection to the lobby.
+# en: You lost connection to the lobby.
+230977776809672740	Связь с лобби потеряна.
+
+# Couldn't sign in. Please check your connection and try again.
+# en: Couldn't sign in. Please check your connection and try again.
+230977776927113254	Не удалось войти. Проверь подключение и попробуй снова.
+
+# Couldn't connect to the lobby. Please check your connection and try again.
+# en: Couldn't connect to the lobby. Please check your connection and try again.
+230977776981639207	Не удалось подключиться к лобби. Проверь подключение и попробуй снова.
+
+# Couldn't find a lobby with that code. It may have closed or be full.
+# en: Couldn't find a lobby with that code. It may have closed or be full.
+230977777040359464	Лобби с таким кодом не найдено. Возможно, оно закрылось или заполнено.
+
+# That lobby code isn't valid. Lobby codes are 6 digits.
+# en: That lobby code isn't valid. Lobby codes are 6 digits.
+230977777090691113	Неверный код лобби. Код состоит из 6 цифр.
+
+# Friends Help
+# en: Click on a player in the lobby panel to add them as a friend.
+231017496470200320	Чтобы добавить игрока в друзья, нажми на него в панели лобби.
+
+# Report Reason Prompt
+# en: What did this player do wrong?
+231017595363500032	Что нарушил этот игрок?
+
+# Report Sent
+# en: Player report has been sent to VoicePatrol. Thank you for helping keep our community welcoming and safe for all players!
+231017595388665856	Жалоба на игрока отправлена в VoicePatrol. Спасибо, что помогаешь сохранять наше сообщество дружелюбным и безопасным!

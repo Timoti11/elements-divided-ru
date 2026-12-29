@@ -350,3 +350,139 @@
 # Campaign/Air/6
 # en: The Last Smokestack
 300000000000000024	Последняя труба
+
+# Enemy Count/Capsule Drone
+# en: {0} capsule drone
+230977778416091136	Капсульный дрон: {0}
+
+# Enemy Count Plural/Capsule Drone
+# en: {0} capsule drones
+230977778462228481	Капсульные дроны: {0}
+
+# Enemy Count/Energy Ball Drone
+# en: {0} energy ball drone
+230977778508365826	Дрон с энергошаром: {0}
+
+# Enemy Count Plural/Energy Ball Drone
+# en: {0} energy ball drones
+230977778550308867	Дроны с энергошаром: {0}
+
+# Enemy Count/Sniper Drone
+# en: {0} sniper drone
+230977778592251908	Дрон-снайпер: {0}
+
+# Enemy Count Plural/Sniper Drone
+# en: {0} sniper drones
+230977778638389253	Дроны-снайперы: {0}
+
+# Enemy Count/Missile Crawler
+# en: {0} missile crawler
+230977778684526598	Ракетный краулер: {0}
+
+# Enemy Count Plural/Missile Crawler
+# en: {0} missile crawlers
+230977778726469639	Ракетные краулеры: {0}
+
+# Enemy Count/Assault Walker
+# en: {0} assault walker
+230977778768412680	Штурмовой шагоход: {0}
+
+# Enemy Count Plural/Assault Walker
+# en: {0} assault walkers
+230977778818744329	Штурмовые шагоходы: {0}
+
+# Enemy Count/Bomber Orb
+# en: {0} bomber orb
+230977778864881674	Сфера-бомбардировщик: {0}
+
+# Enemy Count Plural/Bomber Orb
+# en: {0} bomber orbs
+230977778911019019	Сферы-бомбардировщики: {0}
+
+# Enemy Count/Plasma Mech
+# en: {0} plasma mech
+230977778957156364	Плазменный мех: {0}
+
+# Enemy Count Plural/Plasma Mech
+# en: {0} plasma mechs
+230977778999099405	Плазменные мехи: {0}
+
+# Enemy Count/Flamer Mech
+# en: {0} flamer mech
+230977779041042446	Мех-огнемётчик: {0}
+
+# Enemy Count Plural/Flamer Mech
+# en: {0} flamer mechs
+230977779087179791	Мехи-огнемётчики: {0}
+
+# Enemy Count/Machine Gunner
+# en: {0} machine gunner
+230977779129122832	Пулемётчик: {0}
+
+# Enemy Count Plural/Machine Gunner
+# en: {0} machine gunners
+230977779171065873	Пулемётчики: {0}
+
+# Enemy Count/Subelement Specialist
+# en: {0} subelement specialist
+230977779213008914	Специалист по подстихиям: {0}
+
+# Enemy Count Plural/Subelement Specialist
+# en: {0} subelement specialists
+230977779259146259	Специалисты по подстихиям: {0}
+
+# Enemy Count/Ice Golem Boss
+# en: {0} Ice Golem
+230977779305283604	Ледяной голем: {0}
+
+# Enemy Count Plural/Ice Golem Boss
+# en: {0} Ice Golems
+230977779351420949	Ледяные големы: {0}
+
+# Enemy Count/Fire Mage Boss
+# en: {0} Fire Mage
+230977779397558294	Огненный маг: {0}
+
+# Enemy Count Plural/Fire Mage Boss
+# en: {0} Fire Mages
+230977779439501335	Огненные маги: {0}
+
+# Enemy Count/Mech Boss
+# en: {0} Mech Boss
+230977779481444376	Мех-босс: {0}
+
+# Enemy Count Plural/Mech Boss
+# en: {0} Mech Bosses
+230977779523387417	Мех-боссы: {0}
+
+# Enemy Count/Chicken Boss
+# en: {0} Giant Chicken
+230977779565330458	Гигантская курица: {0}
+
+# Enemy Count Plural/Chicken Boss
+# en: {0} Giant Chickens
+230977779611467803	Гигантские курицы: {0}
+
+# Enemy Count/Bloodbloom Boss
+# en: {0} Bloodbloom
+230977779649216540	Кровоцвет: {0}
+
+# Enemy Count Plural/Bloodbloom Boss
+# en: {0} Bloodblooms
+230977779691159581	Кровоцветы: {0}
+
+# Enemy Count/Cube Bot
+# en: {0} cube bot
+230977779733102622	Куб-бот: {0}
+
+# Enemy Count Plural/Cube Bot
+# en: {0} cube bots
+230977779775045663	Куб-боты: {0}
+
+# Enemy Count/Old Master Boss
+# en: {0} Old Master
+230977779821183008	Старый мастер: {0}
+
+# Enemy Count Plural/Old Master Boss
+# en: {0} Old Masters
+230977779867320353	Старые мастера: {0}

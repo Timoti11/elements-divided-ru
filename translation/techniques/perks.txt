@@ -240,8 +240,8 @@
 42111372389871616	Абсолютный ноль
 
 # Technique/AbsoluteZero Desc
-# en: 
-42111372389871617	
+# en: [+]Ice moves deal +15% damage
+42111372389871617	[+]Ледяные приёмы наносят +15% урона
 
 # Technique/HealingBlows
 # en: Healing Blows
@@ -384,8 +384,8 @@
 42164536472334336	Шаг по воздуху
 
 # Technique/AirStepping Desc
-# en: [+]+100% dash charges\n[+]+25% dash recharge rate\n[+]While dashing, take -30% damage\n[-]-50% dash duration
-42164536526860288	[+]+100% зарядов рывка\n[+]+25% к скорости восстановления рывка\n[+]Во время рывка получаешь на 30% меньше урона\n[-]-50% длительности рывка
+# en: [+]+100% dash charges\n[+]+50% dash recharge rate\n[-]-33% dash duration
+42164536526860288	[+]+100% зарядов рывка\n[+]+50% к скорости восстановления рывка\n[-]-33% длительности рывка
 
 # Technique/Whirlwind
 # en: Whirlwind

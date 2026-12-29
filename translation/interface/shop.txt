@@ -70,3 +70,7 @@
 # IAP/United Pack Desc
 # en: Master all four elements with this bundle of the Earth, Water, Fire, and Air packs!
 130629044131426304	Овладей всеми четырьмя стихиями с комплектом из наборов земли, воды, огня и воздуха!
+
+# Cosmetic Packs
+# en: Cosmetic Packs
+231017358485987328	Наборы косметики

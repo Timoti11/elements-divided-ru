@@ -207,6 +207,10 @@
 # en: 한국어
 2164897618509824	한국어
 
+# Chinese (Simplified)
+# en: 简体中文
+17484839805571073	简体中文
+
 # Left Hand
 # en: Left Hand
 2166067653165056	Левая рука
@@ -474,3 +478,23 @@
 # Spectator Flight Follows Look Direction
 # en: Spectator Flight Follows Look Direction
 228335746287665152	Полёт зрителя по взгляду
+
+# Show Kill Feed
+# en: Show Kill Feed
+243200072995569664	Лента нокаутов
+
+# LIV (Disables Space Warp, Lower Performance)
+# en: LIV (Disables Space Warp, Lower Performance)
+230939399536246784	LIV (без Space Warp, ниже FPS)
+
+# Play Hub World Music During Combat
+# en: Play Hub World Music During Combat
+230941733628674048	Музыка лобби в бою
+
+# Hold B/Y to Block
+# en: Hold B/Y to Block
+230964481486749696	Блок на B/Y
+
+# Comfort Vignette While Moving
+# en: Comfort Vignette While Moving
+230964481537081345	Виньетка при движении

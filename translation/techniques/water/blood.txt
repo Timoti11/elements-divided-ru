@@ -90,3 +90,7 @@
 # Blood Rend Desc Index
 # en: Hold both <color=#F8EE50>B buttons</color> when ultimate meter is full and aim. Charge, then spray a blood rend along your aim to damage enemies.
 203948576129304961	Когда шкала ульты заполнится, зажми обе <color=#F8EE50>кнопки B</color> и прицелься. Кровь соберётся в поток, а затем разрыв пройдёт по линии прицела.
+
+# Hand BloodRend
+# en: Hold both <color=#F8EE50>Palms Up</color> when ultimate meter is full and point. Charge a stream of blood, then unleash a devastating blood rend along your aim.
+128382734292140072	Когда шкала ульты заполнится, держи обе <color=#F8EE50>Ладони вверх</color> и прицелься. Кровь соберётся в поток, а затем сокрушительный разрыв пройдёт по линии прицела.
